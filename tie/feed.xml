@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Fri, 27 Nov 2026 17:00:23 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:00:22 -0800</lastBuildDate>
+    <item>
+      <title>Rising thresholds for frontier model releases and external evaluation</title>
+      <link>https://aaronzhang.ai/tie/2026-11-30</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 17:00:22 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Model launches need built-in gates: frontier vendors are incorporating safety evidence into release schedules, and product teams should predefine permission and fallback rules&lt;/li&gt;&lt;li&gt;Agent competition takes place in collaboration interfaces: in-document execution, rollback and approval will affect paid adoption more than one-off generation&lt;/li&gt;&lt;li&gt;Cost changes are more frequent: signals of pricing and usage adjustments are appearing in concentration, and quota monitoring should be a default product capability&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Agent engineering emphasizes portable skills and persistent memory</title>
       <link>https://aaronzhang.ai/tie/2026-11-27</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-20</guid>
       <pubDate>Tue, 20 Oct 2026 17:00:25 -0700</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Non-NVIDIA inference is becoming more viable: PyTorch inference teams should include cross-accelerator benchmarks in cost and supply decisions&lt;/li&gt;&lt;li&gt;Specialized workflows are being brought in-house by model vendors: general-purpose model companies are filling out execution paths in high-value domains, and products need to retain data and experience differentiation&lt;/li&gt;&lt;li&gt;More real-time voice options are available: model choices for voice interaction are expanding, making measured latency and per-call costs more necessary&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lightweight coding models compete on performance and price</title>
-      <link>https://aaronzhang.ai/tie/2026-10-19</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 17:00:33 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Default models will be tiered by task, as the cost advantage for high-frequency coding and batch agent tasks grows, routing capability will directly affect product gross margin&lt;/li&gt;&lt;li&gt;External execution needs built-in reversal, as agents begin shopping and accessing enterprise tools, permission boundaries and human escalation paths must come before scaling&lt;/li&gt;&lt;li&gt;More audio and video signals this period, 5 new signals are concentrated in stereo, multilingual lip sync, and audio models&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

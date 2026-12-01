@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>AI Daily — 2026-11-27</title>
-<meta name="description" content="Several open-source tools provide cross-session memory and skill libraries, and Pydantic AI has released Pax, a pluggable terminal coding agent.">
+<title>AI Daily — 2026-11-30</title>
+<meta name="description" content="OpenAI has proposed capability thresholds and safety evidence, while Anthropic has reportedly delayed training for its next-generation model and expanded its sa">
 <link rel="canonical" href="https://aaronzhang.ai/tie/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aaronzhang.ai">
-<meta property="og:title" content="AI Daily — 2026-11-27">
-<meta property="og:description" content="Several open-source tools provide cross-session memory and skill libraries, and Pydantic AI has released Pax, a pluggable terminal coding agent.">
+<meta property="og:title" content="AI Daily — 2026-11-30">
+<meta property="og:description" content="OpenAI has proposed capability thresholds and safety evidence, while Anthropic has reportedly delayed training for its next-generation model and expanded its sa">
 <meta property="og:url" content="https://aaronzhang.ai/tie/">
 <meta property="og:image" content="https://aaronzhang.ai/card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -49,24 +49,24 @@
 
   <div class="tiegrid">
   <article class="tie">
-    <p class="crumb"><span class="here">Today</span> <span class="sep">&middot;</span> 2026-11-27</p>
+    <p class="crumb"><span class="here">Today</span> <span class="sep">&middot;</span> 2026-11-30</p>
     <h1>AI Daily</h1>
     <p class="dek">Three trends a day, each bound to a quoted source. Machine-produced over
     93 sources; nothing hand-picked. <a href="/tie/how-it-works">How it works</a>.</p>
 
-    <p class="runbar"><span class="live"></span> <b>~2 min read</b>
-      &middot; covering 24&ndash;27 November &middot; updated weekdays, 17:10 Pacific</p>
+    <p class="runbar"><span class="live"></span> <b>~3 min read</b>
+      &middot; covering 27&ndash;30 November &middot; updated weekdays, 17:10 Pacific</p>
 
     <div class="ribbon">
-      <p><span class="lbl">Deadlines</span> <a href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026" rel="nofollow noopener"><b>3d</b> Gemini 2.5 API automatic routing</a> <span class="sep">·</span> <a href="https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50" rel="nofollow noopener"><b>4d</b> EU AI Act obligations take effect</a> <span class="sep">·</span> <a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/" rel="nofollow noopener"><b>11d</b> Tidal ban on fully generated AI music</a> <a class="more" href="#deadlines">see all 6 &rarr;</a></p>
+      <p><span class="lbl">Deadlines</span> <a href="https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50" rel="nofollow noopener"><b>1d</b> EU AI Act obligations take effect</a> <span class="sep">·</span> <a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/" rel="nofollow noopener"><b>8d</b> Tidal ban on fully AI-generated music</a> <span class="sep">·</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener"><b>31d</b> Anthropic vulnerability disclosure deadline</a> <a class="more" href="#deadlines">see all 6 &rarr;</a></p>
     </div>
 
     <section class="lead">
       <h2 id="the-read">The read</h2>
       <ul>
-        <li>Agent reliability depends on external layers: memory, business semantics and verifiable results are becoming key conditions for products to complete tasks <a class="xref" href="#t1">#1</a> <a class="xref" href="#t2">#2</a> <a class="xref" href="#t3">#3</a></li>
-        <li>Verification interfaces become a product differentiator: for independently verifiable tasks, build the evidence chain and recovery process into the workflow <a class="xref" href="#t1">#1</a> <a class="xref" href="#t3">#3</a></li>
-        <li>The tool ecosystem continues to expand: MCP, data tools and vertical agent frameworks show 5 new signals </li>
+        <li>Model launches need built-in gates: frontier vendors are incorporating safety evidence into release schedules, and product teams should predefine permission and fallback rules <a class="xref" href="#t1">#1</a></li>
+        <li>Agent competition takes place in collaboration interfaces: in-document execution, rollback and approval will affect paid adoption more than one-off generation <a class="xref" href="#t3">#3</a></li>
+        <li>Cost changes are more frequent: signals of pricing and usage adjustments are appearing in concentration, and quota monitoring should be a default product capability </li>
       </ul>
     </section>
 
@@ -74,83 +74,89 @@
       &middot; <b>0</b> monitoring</p>
 
     <article class="trend major" id="t1">
-      <p class="rank"><span class="tag">#1 MAJOR</span> <span>Developer experience</span></p>
-      <h2 id="agent-engineering-emphasizes-portable-skills-and-persistent-memory">Agent engineering emphasizes portable skills and persistent memory</h2>
-      <p class="stage"><b>Medium impact</b>
-        <span>·</span> <span>No company statement yet &mdash; 3 press</span></p>
-      <p class="body">Several open-source tools provide cross-session memory and skill libraries, and Pydantic AI has released Pax, a pluggable terminal coding agent.</p>
-      <p class="sowhat"><span class="lbl">Why this matters</span>Design skill packages and session memory as replaceable layers to avoid locking workflows into a single model or coding assistant. Evaluate based on task completion rates and recovery capability.</p>
+      <p class="rank"><span class="tag">#1 MAJOR</span> <span>Safety &amp; governance</span></p>
+      <h2 id="rising-thresholds-for-frontier-model-releases-and-external-evaluation">Rising thresholds for frontier model releases and external evaluation</h2>
+      <p class="stage"><b>High impact</b>
+        <span>·</span> <span>Well sourced &mdash; 1 company, 2 independent</span></p>
+      <p class="body">OpenAI has proposed capability thresholds and safety evidence, while Anthropic has reportedly delayed training for its next-generation model and expanded its safety team.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Make the launch conditions for model replacement, tool permissions and high-risk tasks into auditable release thresholds, rather than relying only on vendor statements. Vendor availability and capability ceilings may fluctuate, so critical processes should retain fallback paths across multiple models.</p>
       <details>
         <summary>Evidence &middot; 3</summary>
-      <div class="ev t3">
-        <p class="ev-h"><span class="tier">Press</span>
-          <span class="used">· it&#x27;s spreading</span>
-          <a href="https://github.com/thedotmack/claude-mem" rel="nofollow noopener">github.com</a></p>
-        <p class="quote">&ldquo;Persistent Context Across Sessions for Every Agent&rdquo;</p>
-      </div>
-      <div class="ev t3">
-        <p class="ev-h"><span class="tier">Press</span>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
           <span class="used">· it happened</span>
-          <a href="https://pydantic.dev/articles/pax-harness-beta" rel="nofollow noopener">pydantic.dev</a></p>
-        <p class="quote">&ldquo;一切皆插件，支持 --agent 接入自定义 Pydantic AI Agent&rdquo;</p>
+          <a href="https://openai.com/index/people-must-remain-in-control-of-the-future" rel="nofollow noopener">openai.com</a></p>
+        <p class="quote">&ldquo;OpenAI proposes a starting point for shared AI safety standards&rdquo;</p>
       </div>
-      <div class="ev t3">
-        <p class="ev-h"><span class="tier">Press</span>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it&#x27;s spreading</span>
+          <a href="https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;OpenAI is calling for common standards in developing superintelligence.&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
           <span class="used">· why it matters</span>
-          <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="nofollow noopener">platform.claude.com</a></p>
-        <p class="quote">&ldquo;Custom Skills let you package domain expertise and organizational knowledge.&rdquo;</p>
+          <a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;delaying pretraining of its next generation of models by at least six weeks&rdquo;</p>
       </div>
       </details>
     </article>
     <article class="trend watch" id="t2">
-      <p class="rank"><span class="tag">#2 WATCH</span> <span>Enterprise deployment</span></p>
-      <h2 id="enterprise-agents-add-a-business-semantics-layer">Enterprise agents add a business semantics layer</h2>
+      <p class="rank"><span class="tag">#2 WATCH</span> <span>Regional &amp; geopolitical</span></p>
+      <h2 id="nvidia-tightens-chip-export-compliance-and-tracking">NVIDIA tightens chip export compliance and tracking</h2>
       <p class="stage"><b>Medium impact</b>
-        <span>·</span> <span>No company statement yet &mdash; 1 independent, 1 press</span></p>
-      <p class="body">Reports say OpenAI is building the Athena semantic layer for ChatGPT Work to unify business metric definitions and reduce data agent guesswork.</p>
-      <p class="sowhat"><span class="lbl">Why this matters</span>For agents that work with business data, make metric definitions and permissions product-layer capabilities first. Model upgrades cannot replace this determinism.</p>
+        <span>·</span> <span>No company statement yet &mdash; 3 press</span></p>
+      <p class="body">NVIDIA has expanded its national security and export control compliance program, while media reports say it has also strengthened tracking and investigations into the flow of related servers.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>If a product depends on GPU supply from specific regions, include regional capacity, distributor channels and alternative compute capacity in procurement and service continuity plans. Cost models need to allow for deployment delays caused by compliance reviews and supply disruptions.</p>
       <details>
-        <summary>Evidence &middot; 2</summary>
-      <div class="ev t2">
-        <p class="ev-h"><span class="tier">Independent</span>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
           <span class="used">· it happened</span>
-          <a href="https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork" rel="nofollow noopener">the-decoder.com</a></p>
-        <p class="quote">&ldquo;OpenAI&#x27;s data agent in ChatGPT Work still isn&#x27;t accurate enough.&rdquo;</p>
+          <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" rel="nofollow noopener">nvidianews.nvidia.com</a></p>
+        <p class="quote">&ldquo;NVIDIA Announces Expanded National Security and Export Controls Compliance Programs&rdquo;</p>
       </div>
       <div class="ev t3">
         <p class="ev-h"><span class="tier">Press</span>
           <span class="used">· why it matters</span>
-          <a href="https://zhidx.com/p/614219.html" rel="nofollow noopener">zhidx.com</a></p>
-        <p class="quote">&ldquo;OpenAI要给GPT做个“翻译官”，让智能体更懂业务&rdquo;</p>
+          <a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements" rel="nofollow noopener">techcrunch.com</a></p>
+        <p class="quote">&ldquo;Nvidia tightens chip controls with new hires and tracking requirements&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it&#x27;s spreading</span>
+          <a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia" rel="nofollow noopener">techcrunch.com</a></p>
+        <p class="quote">&ldquo;Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.&rdquo;</p>
       </div>
       </details>
     </article>
     <article class="trend watch" id="t3">
-      <p class="rank"><span class="tag">#3 WATCH</span> <span>Research breakthroughs</span></p>
-      <h2 id="verifiable-mathematical-reasoning-becomes-a-test-of-capability">Verifiable mathematical reasoning becomes a test of capability</h2>
+      <p class="rank"><span class="tag">#3 WATCH</span> <span>Enterprise deployment</span></p>
+      <h2 id="office-suites-embed-agents-into-document-workflows">Office suites embed agents into document workflows</h2>
       <p class="stage"><b>Medium impact</b>
-        <span>·</span> <span>No company statement yet &mdash; 3 independent</span></p>
-      <p class="body">Discussion around AI mathematical proofs focuses on the speed of proof generation and the importance of formal verification with Lean and Mathlib.</p>
-      <p class="sowhat"><span class="lbl">Why this matters</span>In high-value tasks that can be formally verified, product opportunities depend more on verification workbenches and evidence presentation than on whether a model gets the answer right in one attempt. Include human review time and reproducibility in evaluation.</p>
+        <span>·</span> <span>No company statement yet &mdash; 3 press</span></p>
+      <p class="body">Amazon has launched Docs, Sheets and Slides with agents, competing directly for the collaboration software entry point with Microsoft and Google.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Products should not treat generated content alone as the selling point. Task execution, reversible edits and multi-person approval will determine whether agents can enter everyday work. First quantify human review time and automation completion rates for each workflow, then decide whether to charge per seat or per task.</p>
       <details>
         <summary>Evidence &middot; 3</summary>
-      <div class="ev t2">
-        <p class="ev-h"><span class="tier">Independent</span>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
           <span class="used">· it happened</span>
-          <a href="https://thezvi.wordpress.com/2026/11/25/claude-and-levent-alpoge-prove-the-riemann-hypothesis" rel="nofollow noopener">thezvi.wordpress.com</a></p>
-        <p class="quote">&ldquo;The Lean and Mathlib communities have verified that the proof is correc&rdquo;</p>
+          <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google" rel="nofollow noopener">techcrunch.com</a></p>
+        <p class="quote">&ldquo;Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google&rdquo;</p>
       </div>
-      <div class="ev t2">
-        <p class="ev-h"><span class="tier">Independent</span>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
           <span class="used">· why it matters</span>
-          <a href="https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it" rel="nofollow noopener">the-decoder.com</a></p>
-        <p class="quote">&ldquo;AI&#x27;s recent math breakthroughs matter far be&rdquo;</p>
+          <a href="https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides" rel="nofollow noopener">theverge.com</a></p>
+        <p class="quote">&ldquo;Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows&rdquo;</p>
       </div>
-      <div class="ev t2">
-        <p class="ev-h"><span class="tier">Independent</span>
-          <span class="used">· it&#x27;s spreading</span>
-          <a href="https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them" rel="nofollow noopener">latent.space</a></p>
-        <p class="quote">&ldquo;Math Proofs Are Landing Faster Than We Can Read Them&rdquo;</p>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· creator_relevance</span>
+          <a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents" rel="nofollow noopener">arstechnica.com</a></p>
+        <p class="quote">&ldquo;AI agents can make edits, leave comments on documents, spreadsheets, presentations.&rdquo;</p>
       </div>
       </details>
     </article>
@@ -159,63 +165,73 @@
     <section class="mod">
       <h3 id="since-last-issue">Since last issue</h3>
       <ul class="bullets">
-        <li>All 6 key trends from the previous issue have dropped off the list this issue.</li>
-        <li>Gemini 2.5 API automatic routing has 3 days remaining.</li>
+        <li>Export controls disrupting AI server supply in Southeast Asia remain in this issue.</li>
+        <li>Gemini 2.5 API automatic routing has 0 days remaining.</li>
       </ul>
     </section>
 
 
     <section class="also">
-      <h3 id="also-worth-knowing">Also worth knowing &middot; 21</h3>
+      <h3 id="also-worth-knowing">Also worth knowing &middot; 26</h3>
       <p class="sub">Everything else that made the cut today but was not big enough to lead.
       Grouped by desk, open only what you need.</p>
       <details class="cat" id="deadlines">
         <summary><span class="cname">Deadlines ahead</span><span class="cn">6</span></summary>
         <div class="rows">
-        <div class="r"><p class="t"><span class="dd">3d</span> <a href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026" rel="nofollow noopener">Gemini 2.5 API automatic routing</a> &middot; 2026-12-01</p><p class="n">Gemini 2.5 Pro and 2.5 Flash can no longer be selected in Google AI Studio. API requests will be automatically routed starting December 1. Source</p></div>
-        <div class="r"><p class="t"><span class="dd">4d</span> <a href="https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50" rel="nofollow noopener">EU AI Act obligations take effect</a> &middot; 2026-12-02</p><p class="n">Two sets of EU AI Act obligations will take effect on December 2. Product teams involved in the EU market need to check compliance requirements. Source</p></div>
-        <div class="r"><p class="t"><span class="dd">11d</span> <a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/" rel="nofollow noopener">Tidal ban on fully generated AI music</a> &middot; 2026-12-09</p><p class="n">Tidal will ban fully generated AI music on December 9. Reports also say AI-assisted creation remains acceptable. Source</p></div>
-        <div class="r"><p class="t"><span class="dd">34d</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener">Anthropic vulnerability disclosure deadline</a> &middot; 2027-01-01</p><p class="n">The disclosure window for high-severity and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source</p></div>
-        <div class="r"><p class="t"><span class="dd">215d</span> <a href="https://www.ithome.com/0/966/272.htm" rel="nofollow noopener">Mandatory national standard for L3/L4 takes effect</a> &middot; 2027-07-01</p><p class="n">Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are proposed to take effect on July 1, 2027, covering Safety Case, human-machine handover</p></div>
-        <div class="r"><p class="t"><span class="dd">215d</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener">China L3/L4 safety national standard takes effect</a> &middot; 2027-07-01</p><p class="n">The mandatory national standard &quot;Safety Requirements for Autonomous Driving Systems of Intelligent Connected Vehicles&quot; is proposed to take effect on July 1, 2027. Related autonomou</p></div>
+        <div class="r"><p class="t"><span class="dd">Noned</span> <a href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026" rel="nofollow noopener">Gemini 2.5 API automatic routing</a> &middot; 2026-12-01</p><p class="n">Gemini 2.5 Pro and 2.5 Flash can no longer be selected in Google AI Studio, and API requests will be automatically routed starting December 1. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">1d</span> <a href="https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50" rel="nofollow noopener">EU AI Act obligations take effect</a> &middot; 2026-12-02</p><p class="n">Two sets of EU AI Act obligations will take effect on December 2. Product teams serving the EU market need to check the compliance requirements. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">8d</span> <a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/" rel="nofollow noopener">Tidal ban on fully AI-generated music</a> &middot; 2026-12-09</p><p class="n">Tidal will ban fully AI-generated music on December 9. Reports also say AI-assisted creation will remain acceptable. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">31d</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener">Anthropic vulnerability disclosure deadline</a> &middot; 2027-01-01</p><p class="n">The disclosure window for high-risk and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">212d</span> <a href="https://www.ithome.com/0/966/272.htm" rel="nofollow noopener">Mandatory national standard for L3/L4 takes effect</a> &middot; 2027-07-01</p><p class="n">Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are proposed to take effect starting July 1, 2027, covering Safety Case, human-machine ha</p></div>
+        <div class="r"><p class="t"><span class="dd">212d</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener">China L3/L4 safety national standard takes effect</a> &middot; 2027-07-01</p><p class="n">The mandatory national standard &quot;Safety Requirements for Autonomous Driving Systems of Intelligent Connected Vehicles&quot; is proposed to take effect starting July 1, 2027. Relevant au</p></div>
+        </div>
+      </details>
+      <details class="cat" id="pricing">
+        <summary><span class="cname">Pricing &amp; cost</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&amp;utm_medium=article" rel="nofollow noopener">封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了</a></p><p class="n">Check AI coding subscription price increases and account suspension rules</p><p class="m">InfoQ 中国</p></div>
+        <div class="r"><p class="t"><a href="https://llm-stats.com/llm-updates" rel="nofollow noopener">AI Updates Today (November 2026) – Latest AI Model…</a></p><p class="n">Track API pricing and version changes for each model</p><p class="m">Llm-Stats</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">MAI Cyber 2 Flash</a></p><p class="n">Scan vulnerabilities and generate remediation recommendations</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://36kr.com/p/4092029315299968?f=rss" rel="nofollow noopener">36氪2026年度价值IP名册重磅发布</a></p><p class="n">Watch changes in concentration of private-market funding</p><p class="m">36Kr</p></div>
+        <div class="r"><p class="t"><a href="https://docs.grok.com/developers/models" rel="nofollow noopener">Grok models &amp; pricing | SpaceXSI Docs</a></p><p class="n">Compare pricing and use cases across Grok models</p><p class="m">Grok</p></div>
         </div>
       </details>
       <details class="cat" id="media">
         <summary><span class="cname">Audio, video &amp; speech</span><span class="cn">5</span></summary>
         <div class="rows">
-        <div class="r"><p class="t"><a href="https://x.com/OpenBMB/status/2126308118741323853" rel="nofollow noopener">OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Inte…</a></p><p class="n">Generate full-duplex voice and video interactions</p><p class="m">X: 面壁智能 OpenBMB</p></div>
-        <div class="r"><p class="t"><a href="https://zhidx.com/p/615139.html" rel="nofollow noopener">颤抖吧剪辑师！你豆姐能直接操控剪映了！</a></p><p class="n">Use natural language to drive video editing</p><p class="m">智东西 Zhidx</p></div>
-        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/wizstar?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Wizstar R1</a></p><p class="n">Generate short videos using reference materials</p><p class="m">Product Hunt · AI</p></div>
-        <div class="r"><p class="t"><a href="https://zhidx.com/p/614968.html" rel="nofollow noopener">DeepSeek的账本来了！聊天多少钱，一目了然</a></p><p class="n">View estimated costs for each conversation turn</p><p class="m">智东西 Zhidx</p></div>
-        <div class="r"><p class="t"><a href="https://help.aliyun.com/zh/model-studio/newly-released-models" rel="nofollow noopener">模型上架与更新-大模型服务平台百炼-阿里云_大模型服务平台百炼(Model Studio)-大模型服…</a></p><p class="n">Handle multimodal and agent tasks</p><p class="m">Aliyun</p></div>
+        <div class="r"><p class="t"><a href="https://openai.com/business/customer-stories/netomi-2026" rel="nofollow noopener">Netomi unlocks the agentic web for the enterprise</a></p><p class="n">Generate personalized digital experiences for enterprise customers</p><p class="m">OpenAI</p></div>
+        <div class="r"><p class="t"><a href="https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with" rel="nofollow noopener">My AI video stack: 5 workflows with Gemini 4 Neon…</a></p><p class="n">Turn recordings and articles into short videos</p><p class="m">Lenny&#x27;s Newsletter</p></div>
+        <div class="r"><p class="t"><a href="https://www.nodeloc.com/en/t/120113" rel="nofollow noopener">Alibaba Launches Real-Time Voice Model Qwen-Audio-…</a></p><p class="n">Build real-time voice customer service and simultaneous interpretation applications</p><p class="m">Nodeloc</p></div>
+        <div class="r"><p class="t"><a href="https://zhidx.com/p/615370.html" rel="nofollow noopener">实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白</a></p><p class="n">Turn spoken language into usable written copy</p><p class="m">智东西 Zhidx</p></div>
+        <div class="r"><p class="t"><a href="https://zhidx.com/p/615566.html" rel="nofollow noopener">4B！小米开源灵感球背后模型，一句话圈图还能推理</a></p><p class="n">Identify and segment targets in images with one sentence</p><p class="m">智东西 Zhidx</p></div>
         </div>
       </details>
       <details class="cat" id="tools">
         <summary><span class="cname">Tools &amp; skills worth a look</span><span class="cn">5</span></summary>
         <div class="rows">
-        <div class="r"><p class="t"><a href="https://github.com/SwankyMan88/ithaca" rel="nofollow noopener">SwankyMan88/ithaca</a></p><p class="n">Run multimodal AI locally on Windows</p><p class="m">GitHub · topic:awesome-llm</p></div>
-        <div class="r"><p class="t"><a href="https://github.com/tt-a1i/archify" rel="nofollow noopener">tt-a1i/archify</a></p><p class="n">Turn plans or code into interactive diagrams</p><p class="m">GitHub · topic:claude-skills</p></div>
-        <div class="r"><p class="t"><a href="https://github.com/KbWen/agentic-os" rel="nofollow noopener">KbWen/agentic-os</a></p><p class="n">Constrain AI coding workflows with evidence</p><p class="m">GitHub · topic:cursor-rules</p></div>
-        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/depost-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Depost AI</a></p><p class="n">Plan and ghostwrite monthly LinkedIn content</p><p class="m">Product Hunt · AI</p></div>
-        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/contral?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Contral</a></p><p class="n">Have coding agents self-check and explain</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/code-yeongyu/oh-my-openagent" rel="nofollow noopener">code-yeongyu/oh-my-openagent</a></p><p class="n">Use prompts to orchestrate graph engineering tasks in batches</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/nanocoai/nanoclaw" rel="nofollow noopener">nanocoai/nanoclaw</a></p><p class="n">Self-host an always-on multi-channel AI assistant</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/sergebulaev/linkedin-skills" rel="nofollow noopener">sergebulaev/linkedin-skills</a></p><p class="n">Generate LinkedIn posts and comments in the terminal</p><p class="m">GitHub · topic:awesome-claude</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">fastn</a></p><p class="n">Customize built-in SaaS integrations for customers</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">MAI Cyber 2 Flash</a></p><p class="n">Scan vulnerabilities and generate remediation recommendations</p><p class="m">Product Hunt · AI</p></div>
         </div>
       </details>
       <details class="cat" id="frameworks">
         <summary><span class="cname">Agent frameworks</span><span class="cn">5</span></summary>
         <div class="rows">
-        <div class="r"><p class="t"><a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/" rel="nofollow noopener">datasette-mcp 0.4</a></p><p class="n">Adapt to the new Datasette interface</p><p class="m">Simon Willison</p></div>
-        <div class="r"><p class="t"><a href="https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/" rel="nofollow noopener">How Clay Builds GTM Agents — Jeff Barg, Head of AI</a></p><p class="n">Unify internal and external GTM agent calls</p><p class="m">Latent Space</p></div>
-        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/depost-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Depost AI</a></p><p class="n">Plan and ghostwrite monthly LinkedIn content</p><p class="m">Product Hunt · AI</p></div>
-        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/periscope-4?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Periscope</a></p><p class="n">Package screen tasks as APIs</p><p class="m">Product Hunt · AI</p></div>
-        <div class="r"><p class="t"><a href="https://x.com/_philschmid/status/2125945282072297794" rel="nofollow noopener">Philipp Schmid 撰文解释为何在 Skills 与 CLI 兴起后仍更看好 MCP</a></p><p class="n">Validate frequent cross-team adoption of MCP</p><p class="m">X: Philipp Schmid（Google DeepMind 开发者体验）</p></div>
+        <div class="r"><p class="t"><a href="https://latent.space/p/canva/" rel="nofollow noopener">How Canva Competes in the AI Era: Models, Evals &amp;…</a></p><p class="n">Connect image models and iterate through feedback evaluation</p><p class="m">Latent Space</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">fastn</a></p><p class="n">Customize built-in SaaS integrations for customers</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/adject?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Adject 3.0</a></p><p class="n">Automatically complete product data and listing assets</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://trendoday.com/hacker-news/story/50685265-show-hn-appstore-for-your-ai-that-also-checks-for-malware" rel="nofollow noopener">Show HN: Appstore for your AI (that also checks fo…</a></p><p class="n">Add malicious code detection for AI plugins</p><p class="m">Trendoday</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/flohoeller/affectui" rel="nofollow noopener">flohoeller/affectui</a></p><p class="n">Use components to display agent trajectories and approval flows</p><p class="m">GitHub Trending</p></div>
         </div>
       </details>
     </section>
 
-    <p class="tiefoot">Read 446 stories across
+    <p class="tiefoot">Read 420 stories across
       93 sources today and published 3.
       <a href="/tie/archive">Archive</a> &middot;
-      <a href="/tie/2026-11-27.json">This issue as data</a> &middot;
+      <a href="/tie/2026-11-30.json">This issue as data</a> &middot;
       <a href="/tie/sources">What it reads</a></p>
   </article>
 
@@ -232,9 +248,9 @@
       <h2>On this page</h2>
       <nav class="toc">
         <a href="#the-read">The read</a>
-        <a href="#agent-engineering-emphasizes-portable-skills-and-persistent-memory">Agent engineering emphasizes portable skills and persistent memory</a>
-        <a href="#enterprise-agents-add-a-business-semantics-layer">Enterprise agents add a business semantics layer</a>
-        <a href="#verifiable-mathematical-reasoning-becomes-a-test-of-capability">Verifiable mathematical reasoning becomes a test of capability</a>
+        <a href="#rising-thresholds-for-frontier-model-releases-and-external-evaluation">Rising thresholds for frontier model releases and external evaluation</a>
+        <a href="#nvidia-tightens-chip-export-compliance-and-tracking">NVIDIA tightens chip export compliance and tracking</a>
+        <a href="#office-suites-embed-agents-into-document-workflows">Office suites embed agents into document workflows</a>
         <a href="#since-last-issue">Since last issue</a>
         <a href="#also-worth-knowing">Also worth knowing</a>
       </nav>

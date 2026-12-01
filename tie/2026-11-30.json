@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-30",
+  "executed_at": "2026-12-01T01:00:22.867588Z",
+  "run_id": "2026-11-28-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-11-28T12:00:22.867552+11:00",
+    "to": "2026-12-01T12:00:22.867552+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-01T12:00:22.867552+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "a97d00bb5726f71c",
+      "run_trend_id": "GLOBAL_20261201_SAFETY_AND_GOVERNANCE_FRONTIER_RELEASE_GATES",
+      "name": "Rising thresholds for frontier model releases and external evaluation",
+      "category": "safety_and_governance",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "accelerating",
+      "impact_level": "high",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "OpenAI has proposed capability thresholds and safety evidence, while Anthropic has reportedly delayed training for its next-generation model and expanded its safety team.",
+      "attention_driver": "Safety responsibility for improving model capabilities and release schedules has become a subject of public competition among labs.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "quote": "OpenAI proposes a starting point for shared AI safety standards",
+          "claim": "Supports that OpenAI has publicly proposed shared safety standards.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
+          "quote": "OpenAI is calling for common standards in developing superintelligence.",
+          "claim": "Supports rising industry attention to common safety standards.",
+          "source_tier": "independent_validation",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+          "quote": "delaying pretraining of its next generation of models by at least six weeks",
+          "claim": "Supports that frontier labs are incorporating safety review into model training and release schedules.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-11-30T14:55:18Z",
+      "last_signal_update": "2026-11-30T21:17:40Z",
+      "so_what": "Make the launch conditions for model replacement, tool permissions and high-risk tasks into auditable release thresholds, rather than relying only on vendor statements. Vendor availability and capability ceilings may fluctuate, so critical processes should retain fallback paths across multiple models."
+    },
+    {
+      "canonical_id": "e8fc40816836d9b3",
+      "run_trend_id": "GLOBAL_20261201_REGIONAL_AND_GEOPOLITICAL_NVIDIA_EXPORT_COMPLIANCE",
+      "name": "NVIDIA tightens chip export compliance and tracking",
+      "category": "regional_and_geopolitical",
+      "primary_region": "全球",
+      "secondary_regions": [
+        "美国",
+        "中国"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "high",
+      "summary": "NVIDIA has expanded its national security and export control compliance program, while media reports say it has also strengthened tracking and investigations into the flow of related servers.",
+      "attention_driver": "Compliance costs and supply continuity risks are rising for the cross-border movement of high-end compute capacity.",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "quote": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+          "claim": "Supports that NVIDIA has announced an expanded export control compliance program.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+          "quote": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "claim": "Supports reports that compliance enforcement includes personnel and tracking requirements.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+          "quote": "Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+          "claim": "Supports that greater attention is being paid to the cross-border flow of servers.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-11-29T18:28:11Z",
+      "last_signal_update": "2026-11-30T16:15:45Z",
+      "so_what": "If a product depends on GPU supply from specific regions, include regional capacity, distributor channels and alternative compute capacity in procurement and service continuity plans. Cost models need to allow for deployment delays caused by compliance reviews and supply disruptions."
+    },
+    {
+      "canonical_id": "5b65ccdc8687a80c",
+      "run_trend_id": "GLOBAL_20261201_ENTERPRISE_DEPLOYMENT_AGENTIC_PRODUCTIVITY_SUITES",
+      "name": "Office suites embed agents into document workflows",
+      "category": "enterprise_deployment",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "Amazon has launched Docs, Sheets and Slides with agents, competing directly for the collaboration software entry point with Microsoft and Google.",
+      "attention_driver": "Documents, spreadsheets and presentations are high-frequency collaboration interfaces where agents can edit and comment.",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "quote": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "claim": "Supports Amazon's entry into competition for agent-native office software.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "quote": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows",
+          "claim": "Supports that the new office suite covers documents, spreadsheets and presentations.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+          "quote": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+          "claim": "Supports that agents are positioned as active executors in collaborative content.",
+          "source_tier": "attention",
+          "used_for": "creator_relevance"
+        }
+      ],
+      "first_detected": "2026-11-30T13:14:30Z",
+      "last_signal_update": "2026-11-30T20:13:36Z",
+      "so_what": "Products should not treat generated content alone as the selling point. Task execution, reversible edits and multi-person approval will determine whether agents can enter everyday work. First quantify human review time and automation completion rates for each workflow, then decide whether to charge per seat or per task."
+    }
+  ],
+  "watch_list": [],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 66,
+    "signals_raw": 423,
+    "signals_accepted": 420,
+    "clusters_total": 264,
+    "clusters_synthesized": 120,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 1,
+      "anthropic": 1,
+      "apple": 4,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_latent_space": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "ars_technica_ai": 5,
+      "arxiv": 20,
+      "brave_search_ai": 104,
+      "crunchbase_news": 1,
+      "ec_digital_strategy": 1,
+      "eetimes": 7,
+      "exponential_view": 3,
+      "github": 9,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 13,
+      "github_cursor_rules": 5,
+      "google": 6,
+      "hn": 9,
+      "huggingface_blog": 5,
+      "ieee_spectrum_ai": 1,
+      "import_ai": 1,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 1,
+      "kr36_ai": 20,
+      "latent_space": 4,
+      "lennys_newsletter": 4,
+      "meta": 2,
+      "microsoft": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 4,
+      "nextplatform": 2,
+      "nvidia": 2,
+      "one_useful_thing": 1,
+      "openai": 3,
+      "producthunt": 20,
+      "qbitai": 10,
+      "rundown_ai": 1,
+      "semianalysis": 1,
+      "sequoia_blog": 1,
+      "servethehome": 3,
+      "simon_willison": 6,
+      "stratechery": 1,
+      "techcrunch_ai": 17,
+      "the_decoder": 10,
+      "tldr_ai": 1,
+      "verge_ai": 9,
+      "wired_ai": 3,
+      "x_adityaag": 1,
+      "x_amasad": 2,
+      "x_garrytan": 3,
+      "x_levie": 1,
+      "x_nikunj": 2,
+      "x_petergyang": 3,
+      "x_rauchg": 2,
+      "x_swyx": 3,
+      "x_thenanyu": 1,
+      "x_trq212": 1,
+      "x_zarazhangrui": 1,
+      "youtube_ai": 10,
+      "zh_podcast_guigu101": 1,
+      "zhidx": 7,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d22f4852810ccef9",
+    "prompt_hash": "42c458cbe45b80ec"
+  },
+  "insights": [
+    {
+      "text": "Model launches need built-in gates: frontier vendors are incorporating safety evidence into release schedules, and product teams should predefine permission and fallback rules",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "Agent competition takes place in collaboration interfaces: in-document execution, rollback and approval will affect paid adoption more than one-off generation",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "text": "Cost changes are more frequent: signals of pricing and usage adjustments are appearing in concentration, and quota monitoring should be a default product capability",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "Export controls disrupting AI server supply in Southeast Asia remain in this issue.",
+    "Gemini 2.5 API automatic routing has 0 days remaining."
+  ],
+  "countdowns": [
+    {
+      "title": "Gemini 2.5 API automatic routing",
+      "kind": "Deprecation",
+      "effective_date": "2026-12-01",
+      "days_left": null,
+      "description": "Gemini 2.5 Pro and 2.5 Flash can no longer be selected in Google AI Studio, and API requests will be automatically routed starting December 1. Source",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026"
+    },
+    {
+      "title": "EU AI Act obligations take effect",
+      "kind": "Policy",
+      "effective_date": "2026-12-02",
+      "days_left": 1,
+      "description": "Two sets of EU AI Act obligations will take effect on December 2. Product teams serving the EU market need to check the compliance requirements. Source",
+      "url": "https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50"
+    },
+    {
+      "title": "Tidal ban on fully AI-generated music",
+      "kind": "Policy",
+      "effective_date": "2026-12-09",
+      "days_left": 8,
+      "description": "Tidal will ban fully AI-generated music on December 9. Reports also say AI-assisted creation will remain acceptable. Source",
+      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+    },
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 31,
+      "description": "The disclosure window for high-risk and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "Mandatory national standard for L3/L4 takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 212,
+      "description": "Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are proposed to take effect starting July 1, 2027, covering Safety Case, human-machine handover and risk handling requirements. Source",
+      "url": "https://www.ithome.com/0/966/272.htm"
+    },
+    {
+      "title": "China L3/L4 safety national standard takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 212,
+      "description": "The mandatory national standard \"Safety Requirements for Autonomous Driving Systems of Intelligent Connected Vehicles\" is proposed to take effect starting July 1, 2027. Relevant autonomous driving products need to prepare for safety market access and compliance validation. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "pricing": [
+      {
+        "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+        "note": "Check AI coding subscription price increases and account suspension rules",
+        "source": "infoq_ai_zh",
+        "why": "",
+        "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article"
+      },
+      {
+        "title": "AI Updates Today (November 2026) – Latest AI Model…",
+        "note": "Track API pricing and version changes for each model",
+        "source": "Llm-Stats",
+        "why": "",
+        "url": "https://llm-stats.com/llm-updates"
+      },
+      {
+        "title": "MAI Cyber 2 Flash",
+        "note": "Scan vulnerabilities and generate remediation recommendations",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "36氪2026年度价值IP名册重磅发布",
+        "note": "Watch changes in concentration of private-market funding",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4092029315299968?f=rss"
+      },
+      {
+        "title": "Grok models & pricing | SpaceXSI Docs",
+        "note": "Compare pricing and use cases across Grok models",
+        "source": "Grok",
+        "why": "",
+        "url": "https://docs.grok.com/developers/models"
+      }
+    ],
+    "media": [
+      {
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "note": "Generate personalized digital experiences for enterprise customers",
+        "source": "openai_blog",
+        "why": "",
+        "url": "https://openai.com/business/customer-stories/netomi-2026"
+      },
+      {
+        "title": "My AI video stack: 5 workflows with Gemini 4 Neon…",
+        "note": "Turn recordings and articles into short videos",
+        "source": "lennys_newsletter",
+        "why": "",
+        "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+      },
+      {
+        "title": "Alibaba Launches Real-Time Voice Model Qwen-Audio-…",
+        "note": "Build real-time voice customer service and simultaneous interpretation applications",
+        "source": "Nodeloc",
+        "why": "",
+        "url": "https://www.nodeloc.com/en/t/120113"
+      },
+      {
+        "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
+        "note": "Turn spoken language into usable written copy",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/615370.html"
+      },
+      {
+        "title": "4B！小米开源灵感球背后模型，一句话圈图还能推理",
+        "note": "Identify and segment targets in images with one sentence",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/615566.html"
+      }
+    ],
+    "tools": [
+      {
+        "title": "code-yeongyu/oh-my-openagent",
+        "note": "Use prompts to orchestrate graph engineering tasks in batches",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (71,230 ⭐), matches your interests in \"agent / code / prompt\" · View",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent"
+      },
+      {
+        "title": "nanocoai/nanoclaw",
+        "note": "Self-host an always-on multi-channel AI assistant",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (31,193 ⭐), matches your interests in \"agent / claude / code\" · View",
+        "url": "https://github.com/nanocoai/nanoclaw"
+      },
+      {
+        "title": "sergebulaev/linkedin-skills",
+        "note": "Generate LinkedIn posts and comments in the terminal",
+        "source": "github_awesome_claude",
+        "why": "GitHub topic:awesome-claude featured repository (6,312 ⭐), matches your interests in \"claude / code / skill\" · View",
+        "url": "https://github.com/sergebulaev/linkedin-skills"
+      },
+      {
+        "title": "fastn",
+        "note": "Customize built-in SaaS integrations for customers",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 174 votes · 35 comments, matches your interests in \"agent / agents / ide\" · View",
+        "url": "https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "MAI Cyber 2 Flash",
+        "note": "Scan vulnerabilities and generate remediation recommendations",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 135 votes · 2 comments, matches your interests in \"code / ide / model\" · View",
+        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "How Canva Competes in the AI Era: Models, Evals &…",
+        "note": "Connect image models and iterate through feedback evaluation",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/canva/"
+      },
+      {
+        "title": "fastn",
+        "note": "Customize built-in SaaS integrations for customers",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Adject 3.0",
+        "note": "Automatically complete product data and listing assets",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/adject?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Show HN: Appstore for your AI (that also checks fo…",
+        "note": "Add malicious code detection for AI plugins",
+        "source": "Trendoday",
+        "why": "",
+        "url": "https://trendoday.com/hacker-news/story/50685265-show-hn-appstore-for-your-ai-that-also-checks-for-malware"
+      },
+      {
+        "title": "flohoeller/affectui",
+        "note": "Use components to display agent trajectories and approval flows",
+        "source": "github_trending",
+        "why": "",
+        "url": "https://github.com/flohoeller/affectui"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "incidents"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-3764d03d82b8261e",
+    "evidence_rewritten:GLOBAL_2-24ada5127632e228",
+    "evidence_rewritten:GLOBAL_2-1a4470e69328f8e8",
+    "critic_missed:cluster-7f275edb337b081d",
+    "risk:regulatory_political:GLOBAL_2-1a4470e69328f8e8"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}
