@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Mon, 30 Nov 2026 17:00:22 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:00:24 -0800</lastBuildDate>
+    <item>
+      <title>NVIDIA and SpaceX announce orbital computing platform</title>
+      <link>https://aaronzhang.ai/tie/2026-12-01</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:24 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Model substitutability is becoming a production constraint: open-weight licensing and tool compatibility directly affect agent path selection&lt;/li&gt;&lt;li&gt;Data authorization must be separate from service retention: separating training opt-outs from history retention is becoming a control for personal data products&lt;/li&gt;&lt;li&gt;More audio and video interaction signals: this issue includes 5 signals related to audio, video and speech models&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Rising thresholds for frontier model releases and external evaluation</title>
       <link>https://aaronzhang.ai/tie/2026-11-30</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-21</guid>
       <pubDate>Wed, 21 Oct 2026 17:00:33 -0700</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Security agents need controls by default: models can now discover high-severity vulnerabilities, so evidence trails and human review should be part of product workflows&lt;/li&gt;&lt;li&gt;Multi-model access becomes a configuration issue: cloud aggregation lowers the barrier to trials, making task-level evaluation and cost routing more important&lt;/li&gt;&lt;li&gt;Inference costs still face volatility pressure: GPU supply and open-source inference optimisation are appearing at the same time, so pricing needs flexibility&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Greater accelerator substitutability for PyTorch inference</title>
-      <link>https://aaronzhang.ai/tie/2026-10-20</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 17:00:25 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Non-NVIDIA inference is becoming more viable: PyTorch inference teams should include cross-accelerator benchmarks in cost and supply decisions&lt;/li&gt;&lt;li&gt;Specialized workflows are being brought in-house by model vendors: general-purpose model companies are filling out execution paths in high-value domains, and products need to retain data and experience differentiation&lt;/li&gt;&lt;li&gt;More real-time voice options are available: model choices for voice interaction are expanding, making measured latency and per-call costs more necessary&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

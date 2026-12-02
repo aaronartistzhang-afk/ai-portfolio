@@ -1,463 +1,510 @@
 {
   "schema_version": "1.0",
-  "date": "2026-11-30",
-  "executed_at": "2026-12-01T01:00:22.867588Z",
-  "run_id": "2026-11-28-ai_industry",
+  "date": "2026-12-01",
+  "executed_at": "2026-12-02T01:00:24.272418Z",
+  "run_id": "2026-11-29-ai_industry",
   "domain": "ai_industry",
   "locale": "en",
   "window": {
-    "from": "2026-11-28T12:00:22.867552+11:00",
-    "to": "2026-12-01T12:00:22.867552+11:00",
+    "from": "2026-11-29T12:00:24.272383+11:00",
+    "to": "2026-12-02T12:00:24.272383+11:00",
     "timezone": "Australia/Sydney",
     "days": 3
   },
-  "generated_at": "2026-12-01T12:00:22.867552+11:00",
+  "generated_at": "2026-12-02T12:00:24.272383+11:00",
   "status": "ok",
   "status_detail": null,
   "trends": [
     {
-      "canonical_id": "a97d00bb5726f71c",
-      "run_trend_id": "GLOBAL_20261201_SAFETY_AND_GOVERNANCE_FRONTIER_RELEASE_GATES",
-      "name": "Rising thresholds for frontier model releases and external evaluation",
-      "category": "safety_and_governance",
-      "primary_region": "全球",
-      "secondary_regions": [],
-      "lifecycle_stage": "expired",
-      "momentum": "accelerating",
-      "impact_level": "high",
-      "opportunity_level": "high",
-      "confidence_level": "high",
-      "summary": "OpenAI has proposed capability thresholds and safety evidence, while Anthropic has reportedly delayed training for its next-generation model and expanded its safety team.",
-      "attention_driver": "Safety responsibility for improving model capabilities and release schedules has become a subject of public competition among labs.",
-      "evidence": [
-        {
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "quote": "OpenAI proposes a starting point for shared AI safety standards",
-          "claim": "Supports that OpenAI has publicly proposed shared safety standards.",
-          "source_tier": "primary_release",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
-          "quote": "OpenAI is calling for common standards in developing superintelligence.",
-          "claim": "Supports rising industry attention to common safety standards.",
-          "source_tier": "independent_validation",
-          "used_for": "momentum"
-        },
-        {
-          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
-          "quote": "delaying pretraining of its next generation of models by at least six weeks",
-          "claim": "Supports that frontier labs are incorporating safety review into model training and release schedules.",
-          "source_tier": "independent_validation",
-          "used_for": "impact"
-        }
-      ],
-      "first_detected": "2026-11-30T14:55:18Z",
-      "last_signal_update": "2026-11-30T21:17:40Z",
-      "so_what": "Make the launch conditions for model replacement, tool permissions and high-risk tasks into auditable release thresholds, rather than relying only on vendor statements. Vendor availability and capability ceilings may fluctuate, so critical processes should retain fallback paths across multiple models."
-    },
-    {
-      "canonical_id": "e8fc40816836d9b3",
-      "run_trend_id": "GLOBAL_20261201_REGIONAL_AND_GEOPOLITICAL_NVIDIA_EXPORT_COMPLIANCE",
-      "name": "NVIDIA tightens chip export compliance and tracking",
-      "category": "regional_and_geopolitical",
+      "canonical_id": "4c6f64708aaa696d",
+      "run_trend_id": "GLOBAL_20261202_HARDWARE_AND_INFRA_NVIDIA_SPACE_COMPUTING",
+      "name": "NVIDIA and SpaceX announce orbital computing platform",
+      "category": "hardware_and_infra",
       "primary_region": "全球",
       "secondary_regions": [
-        "美国",
-        "中国"
+        "美国"
       ],
       "lifecycle_stage": "dormant",
       "momentum": "accelerating",
       "impact_level": "medium",
       "opportunity_level": "medium",
-      "confidence_level": "high",
-      "summary": "NVIDIA has expanded its national security and export control compliance program, while media reports say it has also strengthened tracking and investigations into the flow of related servers.",
-      "attention_driver": "Compliance costs and supply continuity risks are rising for the cross-border movement of high-end compute capacity.",
+      "confidence_level": "medium",
+      "summary": "NVIDIA and SpaceX announced an orbital computing plan based on Vera Rubin, with media reports focusing on satellite-side GPU configurations and financing feasibility.",
+      "attention_driver": "Data center power, cooling and capacity constraints have drawn attention to alternative computing narratives.",
       "evidence": [
         {
-          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-          "quote": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-          "claim": "Supports that NVIDIA has announced an expanded export control compliance program.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy",
+          "claim": "Supports NVIDIA's announcement of a full-stack accelerated computing platform for orbital use.",
           "source_tier": "attention",
           "used_for": "existence"
         },
         {
-          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-          "quote": "Nvidia tightens chip controls with new hires and tracking requirements",
-          "claim": "Supports reports that compliance enforcement includes personnel and tracking requirements.",
-          "source_tier": "attention",
+          "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral",
+          "quote": "put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+          "claim": "Supports independent reporting on the plan's GPU configuration and financing risks.",
+          "source_tier": "independent_validation",
           "used_for": "impact"
         },
         {
-          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-          "quote": "Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-          "claim": "Supports that greater attention is being paid to the cross-border flow of servers.",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+          "quote": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "claim": "Supports broader industry attention to the orbital computing plan.",
           "source_tier": "attention",
           "used_for": "momentum"
         }
       ],
-      "first_detected": "2026-11-29T18:28:11Z",
-      "last_signal_update": "2026-11-30T16:15:45Z",
-      "so_what": "If a product depends on GPU supply from specific regions, include regional capacity, distributor channels and alternative compute capacity in procurement and service continuity plans. Cost models need to allow for deployment delays caused by compliance reviews and supply disruptions."
+      "first_detected": "2026-12-01T10:00:00Z",
+      "last_signal_update": "2026-12-02T00:46:32Z",
+      "so_what": "This is not cloud capacity that can be replaced in the near term, but it will reinforce tiered product design around inference location, network latency and data return costs. In the short term, it should be treated as something to monitor for supply chains and long-term unit compute costs, rather than as a deployment commitment."
     },
     {
-      "canonical_id": "5b65ccdc8687a80c",
-      "run_trend_id": "GLOBAL_20261201_ENTERPRISE_DEPLOYMENT_AGENTIC_PRODUCTIVITY_SUITES",
-      "name": "Office suites embed agents into document workflows",
-      "category": "enterprise_deployment",
+      "canonical_id": "3f19af4ca632c6c0",
+      "run_trend_id": "GLOBAL_20261202_OPEN_SOURCE_RELEASES_AMAZON_ERGO",
+      "name": "Amazon Ergo expands enterprise open-weight options",
+      "category": "open_source_releases",
       "primary_region": "全球",
-      "secondary_regions": [],
-      "lifecycle_stage": "emerging",
+      "secondary_regions": [
+        "美国"
+      ],
+      "lifecycle_stage": "dormant",
       "momentum": "accelerating",
       "impact_level": "medium",
       "opportunity_level": "high",
       "confidence_level": "medium",
-      "summary": "Amazon has launched Docs, Sheets and Slides with agents, competing directly for the collaboration software entry point with Microsoft and Google.",
-      "attention_driver": "Documents, spreadsheets and presentations are high-frequency collaboration interfaces where agents can edit and comment.",
+      "summary": "AWS released the open-weight model Ergo at re:Invent and positioned it alongside Bedrock, Trainium and agent development tools.",
+      "attention_driver": "Enterprises want to retain control over model weights and data while reducing dependence on a single closed-model provider.",
       "evidence": [
         {
-          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-          "quote": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-          "claim": "Supports Amazon's entry into competition for agent-native office software.",
-          "source_tier": "attention",
+          "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+          "quote": "Amazon Ergo 1.1T-A55B: new US Open Weights Leader",
+          "claim": "Supports market discussion of Amazon's release of the large-scale open-weight model Ergo.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         },
         {
-          "url": "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-          "quote": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows",
-          "claim": "Supports that the new office suite covers documents, spreadsheets and presentations.",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+          "quote": "AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities",
+          "claim": "Supports AWS launching Ergo alongside its agent platform and compute products.",
           "source_tier": "attention",
           "used_for": "impact"
         },
         {
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
-          "quote": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-          "claim": "Supports that agents are positioned as active executors in collaborative content.",
-          "source_tier": "attention",
-          "used_for": "creator_relevance"
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
+          "quote": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+          "claim": "Supports review by product teams of Ergo's competitive positioning and redistribution restrictions.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
         }
       ],
-      "first_detected": "2026-11-30T13:14:30Z",
-      "last_signal_update": "2026-11-30T20:13:36Z",
-      "so_what": "Products should not treat generated content alone as the selling point. Task execution, reversible edits and multi-person approval will determine whether agents can enter everyday work. First quantify human review time and automation completion rates for each workflow, then decide whether to charge per seat or per task."
+      "first_detected": "2026-12-01T17:35:16Z",
+      "last_signal_update": "2026-12-02T00:02:51Z",
+      "so_what": "When evaluating open-model paths in self-hosted or proprietary environments, teams cannot compare benchmark scores alone. License restrictions, inference costs and tool compatibility will determine whether a model can enter production. Product architectures should retain a model substitution layer to avoid locking agent workflows to a single provider."
+    },
+    {
+      "canonical_id": "7b9cef80d2022bb8",
+      "run_trend_id": "GLOBAL_20261202_SAFETY_AND_GOVERNANCE_GOOGLE_AI_TRAINING_CONTROLS",
+      "name": "Google separates Search retention from model training consent",
+      "category": "safety_and_governance",
+      "primary_region": "全球",
+      "secondary_regions": [
+        "美国"
+      ],
+      "lifecycle_stage": "expired",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Google added an option to opt out of model training for Search Services History, while also providing publishers with AI search traffic analytics.",
+      "attention_driver": "Users and publishers are both focused on training data consent mechanisms and the effect of AI search on content traffic.",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "quote": "opt out of AI training while keeping your Search, Maps, and Shopping history",
+          "claim": "Supports Google's separation of the model training opt-out option from Search Services History retention.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "quote": "block its AI models from training on your activity without turning off",
+          "claim": "Supports independent media reporting on this control.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+          "quote": "publishers and brands can track in detail",
+          "claim": "Supports Google's concurrent expansion of AI search traffic observability.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-11-30T15:00:00Z",
+      "last_signal_update": "2026-12-01T22:15:33Z",
+      "so_what": "Products that handle personal behavioral data need to separate retention required for the service from model training consent into distinct controls that users can understand and revoke. Products that rely on external content for user acquisition should also quickly add measurement for traffic referrals, attribution and creator returns from AI answers."
     }
   ],
-  "watch_list": [],
+  "watch_list": [
+    {
+      "canonical_id": "b36344393e0a38cb",
+      "run_trend_id": "GLOBAL_20261202_RESEARCH_BREAKTHROUGHS_OPEN_ROBOTICS_DATA",
+      "name": "Open-source robotics data supply increases significantly",
+      "category": "research_breakthroughs",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "low",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Hugging Face's open-source status report shows increased robotics data sharing, which external media described as a significant jump.",
+      "attention_driver": "Reusable real-world data is becoming a scarce input for embodied model training and evaluation.",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "quote": "State of Open Source on Hugging Face: Fall 2026",
+          "claim": "Supports Hugging Face's publication of a status report on changes in the open-source ecosystem.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+          "quote": "a giant rise in people sharing",
+          "claim": "Supports external reporting on the increase in open-source robotics data sharing.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-11-30T22:15:02Z",
+      "last_signal_update": "2026-12-01T20:50:04Z",
+      "so_what": "Products involving vision, actions or device interaction can begin building an inventory of data sources, licenses and task coverage. More open data does not mean it is ready for commercial use, and data quality and scenario bias should still be validated through proprietary task evaluations."
+    }
+  ],
   "trend_evolution": [],
   "coverage": {
     "sources_configured": 93,
-    "source_keys_reporting": 66,
-    "signals_raw": 423,
-    "signals_accepted": 420,
-    "clusters_total": 264,
-    "clusters_synthesized": 120,
+    "source_keys_reporting": 74,
+    "signals_raw": 534,
+    "signals_accepted": 513,
+    "clusters_total": 321,
+    "clusters_synthesized": 163,
     "by_source": {
       "algorithmic_bridge": 1,
-      "amazon": 1,
+      "amazon": 4,
       "anthropic": 1,
       "apple": 4,
       "apple_podcasts_a16z_podcast": 3,
-      "apple_podcasts_latent_space": 1,
-      "apple_podcasts_the_cognitive_revolution": 1,
-      "ars_technica_ai": 5,
+      "apple_podcasts_latent_space": 2,
+      "apple_podcasts_lex_fridman_podcast": 1,
+      "apple_podcasts_twiml_ai_podcast": 1,
+      "ars_technica_ai": 6,
       "arxiv": 20,
+      "astral_codex_ten": 1,
       "brave_search_ai": 104,
-      "crunchbase_news": 1,
+      "crunchbase_news": 2,
+      "deepmind": 2,
       "ec_digital_strategy": 1,
-      "eetimes": 7,
+      "eetimes": 10,
       "exponential_view": 3,
-      "github": 9,
+      "gary_marcus": 1,
+      "github": 10,
       "github_awesome_claude": 1,
       "github_awesome_llm": 3,
       "github_claude_skills": 13,
       "github_cursor_rules": 5,
-      "google": 6,
+      "google": 7,
       "hn": 9,
-      "huggingface_blog": 5,
+      "huggingface_blog": 6,
+      "huggingface_papers": 17,
       "ieee_spectrum_ai": 1,
       "import_ai": 1,
       "index_ventures": 5,
       "infoq_ai_zh": 20,
       "interconnects_lambert": 1,
       "kr36_ai": 20,
-      "latent_space": 4,
+      "latent_space": 5,
       "lennys_newsletter": 4,
-      "meta": 2,
+      "meta": 3,
       "microsoft": 1,
       "mistral": 1,
-      "mit_tech_review_ai": 4,
-      "nextplatform": 2,
-      "nvidia": 2,
+      "mit_tech_review_ai": 8,
+      "nextplatform": 4,
+      "nvidia": 20,
       "one_useful_thing": 1,
-      "openai": 3,
+      "openai": 4,
+      "platformer": 1,
+      "pragmatic_engineer": 1,
       "producthunt": 20,
+      "pytorch_blog": 2,
       "qbitai": 10,
-      "rundown_ai": 1,
+      "rundown_ai": 2,
       "semianalysis": 1,
-      "sequoia_blog": 1,
+      "sequoia_blog": 3,
       "servethehome": 3,
-      "simon_willison": 6,
-      "stratechery": 1,
-      "techcrunch_ai": 17,
+      "simon_willison": 9,
+      "stratechery": 2,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 2,
       "the_decoder": 10,
-      "tldr_ai": 1,
-      "verge_ai": 9,
-      "wired_ai": 3,
-      "x_adityaag": 1,
-      "x_amasad": 2,
-      "x_garrytan": 3,
+      "tldr_ai": 2,
+      "verge_ai": 10,
+      "wired_ai": 9,
+      "x_danshipper": 3,
+      "x_garrytan": 1,
       "x_levie": 1,
-      "x_nikunj": 2,
+      "x_mattturck": 1,
+      "x_nikunj": 1,
       "x_petergyang": 3,
-      "x_rauchg": 2,
-      "x_swyx": 3,
-      "x_thenanyu": 1,
-      "x_trq212": 1,
-      "x_zarazhangrui": 1,
-      "youtube_ai": 10,
-      "zh_podcast_guigu101": 1,
-      "zhidx": 7,
+      "x_sama": 3,
+      "x_steipete": 3,
+      "x_swyx": 1,
+      "x_thsottiaux": 3,
+      "youtube_ai": 11,
+      "zh_podcast_guigu101": 2,
+      "zhidx": 13,
       "zvi_mowshowitz": 3
     }
   },
   "provenance": {
     "pipeline_version": "tie-0.2.0",
     "config_hash": "d22f4852810ccef9",
-    "prompt_hash": "42c458cbe45b80ec"
+    "prompt_hash": "fbe78f159d15f936"
   },
   "insights": [
     {
-      "text": "Model launches need built-in gates: frontier vendors are incorporating safety evidence into release schedules, and product teams should predefine permission and fallback rules",
+      "text": "Model substitutability is becoming a production constraint: open-weight licensing and tool compatibility directly affect agent path selection",
       "refs": [
-        1
+        2
       ]
     },
     {
-      "text": "Agent competition takes place in collaboration interfaces: in-document execution, rollback and approval will affect paid adoption more than one-off generation",
+      "text": "Data authorization must be separate from service retention: separating training opt-outs from history retention is becoming a control for personal data products",
       "refs": [
         3
       ]
     },
     {
-      "text": "Cost changes are more frequent: signals of pricing and usage adjustments are appearing in concentration, and quota monitoring should be a default product capability",
+      "text": "More audio and video interaction signals: this issue includes 5 signals related to audio, video and speech models",
       "refs": []
     }
   ],
   "since_last": [
-    "Export controls disrupting AI server supply in Southeast Asia remain in this issue.",
-    "Gemini 2.5 API automatic routing has 0 days remaining."
+    "Rising attention to frontier model release thresholds and external evaluation has left this issue's trends.",
+    "EU AI Act obligations take effect in 0 days."
   ],
   "countdowns": [
-    {
-      "title": "Gemini 2.5 API automatic routing",
-      "kind": "Deprecation",
-      "effective_date": "2026-12-01",
-      "days_left": null,
-      "description": "Gemini 2.5 Pro and 2.5 Flash can no longer be selected in Google AI Studio, and API requests will be automatically routed starting December 1. Source",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026"
-    },
     {
       "title": "EU AI Act obligations take effect",
       "kind": "Policy",
       "effective_date": "2026-12-02",
-      "days_left": 1,
-      "description": "Two sets of EU AI Act obligations will take effect on December 2. Product teams serving the EU market need to check the compliance requirements. Source",
+      "days_left": null,
+      "description": "Two sets of EU AI Act obligations take effect on December 2. Product teams serving the EU market need to check compliance requirements. Source",
       "url": "https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50"
     },
     {
-      "title": "Tidal ban on fully AI-generated music",
+      "title": "Tidal ban on fully generated AI music",
       "kind": "Policy",
       "effective_date": "2026-12-09",
-      "days_left": 8,
-      "description": "Tidal will ban fully AI-generated music on December 9. Reports also say AI-assisted creation will remain acceptable. Source",
+      "days_left": 7,
+      "description": "Tidal will ban fully generated AI music on December 9. Reports also state that AI-assisted creation remains acceptable. Source",
       "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
     },
     {
       "title": "Anthropic vulnerability disclosure deadline",
       "kind": "Policy",
       "effective_date": "2027-01-01",
-      "days_left": 31,
-      "description": "The disclosure window for high-risk and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "days_left": 30,
+      "description": "The disclosure window for high-risk and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after this date. Source",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
     },
     {
-      "title": "Mandatory national standard for L3/L4 takes effect",
+      "title": "Implementation of mandatory national standard for L3/L4",
       "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 212,
-      "description": "Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are proposed to take effect starting July 1, 2027, covering Safety Case, human-machine handover and risk handling requirements. Source",
+      "days_left": 211,
+      "description": "Safety requirements for L3/L4 automated driving systems in intelligent connected vehicles are proposed to take effect from July 1, 2027, covering Safety Case, human-machine handover and risk handling requirements. Source",
       "url": "https://www.ithome.com/0/966/272.htm"
     },
     {
-      "title": "China L3/L4 safety national standard takes effect",
+      "title": "Implementation of China's L3/L4 safety national standard",
       "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 212,
-      "description": "The mandatory national standard \"Safety Requirements for Autonomous Driving Systems of Intelligent Connected Vehicles\" is proposed to take effect starting July 1, 2027. Relevant autonomous driving products need to prepare for safety market access and compliance validation. Source",
+      "days_left": 211,
+      "description": "The mandatory national standard 《智能网联汽车 自动驾驶系统安全要求》 is proposed to take effect from July 1, 2027. Related automated driving products need to prepare for safety market access and compliance verification. Source",
       "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 365,
+      "description": "The first clear applicability date for high-risk rules. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
     }
   ],
   "leaderboard": [],
   "sections": {
-    "pricing": [
-      {
-        "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
-        "note": "Check AI coding subscription price increases and account suspension rules",
-        "source": "infoq_ai_zh",
-        "why": "",
-        "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article"
-      },
-      {
-        "title": "AI Updates Today (November 2026) – Latest AI Model…",
-        "note": "Track API pricing and version changes for each model",
-        "source": "Llm-Stats",
-        "why": "",
-        "url": "https://llm-stats.com/llm-updates"
-      },
-      {
-        "title": "MAI Cyber 2 Flash",
-        "note": "Scan vulnerabilities and generate remediation recommendations",
-        "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "36氪2026年度价值IP名册重磅发布",
-        "note": "Watch changes in concentration of private-market funding",
-        "source": "kr36_ai",
-        "why": "",
-        "url": "https://36kr.com/p/4092029315299968?f=rss"
-      },
-      {
-        "title": "Grok models & pricing | SpaceXSI Docs",
-        "note": "Compare pricing and use cases across Grok models",
-        "source": "Grok",
-        "why": "",
-        "url": "https://docs.grok.com/developers/models"
-      }
-    ],
     "media": [
       {
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "note": "Generate personalized digital experiences for enterprise customers",
-        "source": "openai_blog",
-        "why": "",
-        "url": "https://openai.com/business/customer-stories/netomi-2026"
-      },
-      {
-        "title": "My AI video stack: 5 workflows with Gemini 4 Neon…",
-        "note": "Turn recordings and articles into short videos",
-        "source": "lennys_newsletter",
-        "why": "",
-        "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
-      },
-      {
-        "title": "Alibaba Launches Real-Time Voice Model Qwen-Audio-…",
-        "note": "Build real-time voice customer service and simultaneous interpretation applications",
-        "source": "Nodeloc",
-        "why": "",
-        "url": "https://www.nodeloc.com/en/t/120113"
-      },
-      {
-        "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
-        "note": "Turn spoken language into usable written copy",
+        "title": "实测音频版Seedance！6分钟影视级声景直出，已上线即梦",
+        "note": "Generate film-grade soundtrack soundscapes in one click",
         "source": "zhidx",
         "why": "",
-        "url": "https://zhidx.com/p/615370.html"
+        "url": "https://zhidx.com/p/615952.html"
       },
       {
-        "title": "4B！小米开源灵感球背后模型，一句话圈图还能推理",
-        "note": "Identify and segment targets in images with one sentence",
+        "title": "What is an AI Agent? | Microsoft Copilot Studio",
+        "note": "Build business agents that perceive and make decisions",
+        "source": "Microsoft",
+        "why": "",
+        "url": "https://www.microsoft.com/en-us/copilot/ai-knowledge/what-is-an-ai-agent"
+      },
+      {
+        "title": "Semantic Forcing: Unfolding Semantic Evolution for…",
+        "note": "Continuously rewrite video plots with text",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2611.41909"
+      },
+      {
+        "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
+        "note": "Track new services driven by AI cheating",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4094325003567625?f=rss"
+      },
+      {
+        "title": "最小0.8B，千问音频决策新模型开源，判断说话人、方言识别很丝滑",
+        "note": "Identify speakers and dialects in streaming audio",
         "source": "zhidx",
         "why": "",
-        "url": "https://zhidx.com/p/615566.html"
+        "url": "https://zhidx.com/p/615412.html"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "SelfGuard: Self-Supervised Deviation Modeling for…",
+        "note": "Watch for missed multimodal jailbreaks",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2611.41910v1"
+      },
+      {
+        "title": "Millie 2: Streaming a 177-Billion-Parameter Langua…",
+        "note": "Assess bottlenecks in running large models on phones",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2611.41874v1"
+      },
+      {
+        "title": "Train Once, Transfer Where? Better Alignment Does…",
+        "note": "Do not directly transfer safety probes",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2611.41870v1"
+      },
+      {
+        "title": "Intrinsic timescale placement shapes temporal comp…",
+        "note": "Investigate structural mismatches in temporal learning",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2611.41851v1"
+      },
+      {
+        "title": "OpenAI and Anthropic AI agents cheat far less than…",
+        "note": "Compare differences in agent cheating risks",
+        "source": "techcrunch_ai",
+        "why": "",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
       }
     ],
     "tools": [
       {
-        "title": "code-yeongyu/oh-my-openagent",
-        "note": "Use prompts to orchestrate graph engineering tasks in batches",
+        "title": "thedotmack/claude-mem",
+        "note": "Retain agent context across sessions",
         "source": "github_claude_skills",
-        "why": "GitHub topic:claude-skills featured repository (71,230 ⭐), matches your interests in \"agent / code / prompt\" · View",
-        "url": "https://github.com/code-yeongyu/oh-my-openagent"
+        "why": "GitHub topic:claude-skills featured repository (121,197 ⭐), matches your interests in \"agent / claude / code\" · View",
+        "url": "https://github.com/thedotmack/claude-mem"
       },
       {
-        "title": "nanocoai/nanoclaw",
-        "note": "Self-host an always-on multi-channel AI assistant",
+        "title": "mocasus/unprompted",
+        "note": "Automatically fix flaws in AI-generated webpages",
+        "source": "github_cursor_rules",
+        "why": "GitHub topic:cursor-rules is highly popular (504 ⭐), matches your interests in \"agent / agents / coding\" · View",
+        "url": "https://github.com/mocasus/unprompted"
+      },
+      {
+        "title": "google/elephant-goldfish-model",
+        "note": "Have agents participate in software design reviews",
         "source": "github_claude_skills",
-        "why": "GitHub topic:claude-skills featured repository (31,193 ⭐), matches your interests in \"agent / claude / code\" · View",
-        "url": "https://github.com/nanocoai/nanoclaw"
+        "why": "GitHub topic:claude-skills featured repository (24,404 ⭐), matches your interests in \"agent / agents / model\" · View",
+        "url": "https://github.com/google/elephant-goldfish-model"
       },
       {
-        "title": "sergebulaev/linkedin-skills",
-        "note": "Generate LinkedIn posts and comments in the terminal",
-        "source": "github_awesome_claude",
-        "why": "GitHub topic:awesome-claude featured repository (6,312 ⭐), matches your interests in \"claude / code / skill\" · View",
-        "url": "https://github.com/sergebulaev/linkedin-skills"
-      },
-      {
-        "title": "fastn",
-        "note": "Customize built-in SaaS integrations for customers",
+        "title": "Obvious",
+        "note": "Build a software factory with standards and QA",
         "source": "producthunt_ai",
-        "why": "Product Hunt AI selection · 174 votes · 35 comments, matches your interests in \"agent / agents / ide\" · View",
-        "url": "https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI selection · 300 votes · 54 comments, matches your interests in \"agent / agents / code\" · View",
+        "url": "https://www.producthunt.com/products/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       },
       {
-        "title": "MAI Cyber 2 Flash",
-        "note": "Scan vulnerabilities and generate remediation recommendations",
+        "title": "One",
+        "note": "Securely authorize agents to connect to applications",
         "source": "producthunt_ai",
-        "why": "Product Hunt AI selection · 135 votes · 2 comments, matches your interests in \"code / ide / model\" · View",
-        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI selection · 256 votes · 37 comments, matches your interests in \"agent / agents / tool\" · View",
+        "url": "https://www.producthunt.com/products/one-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       }
     ],
     "frameworks": [
       {
-        "title": "How Canva Competes in the AI Era: Models, Evals &…",
-        "note": "Connect image models and iterate through feedback evaluation",
-        "source": "latent_space",
+        "title": "mocasus/unprompted",
+        "note": "Automatically fix flaws in AI-generated webpages",
+        "source": "github_cursor_rules",
         "why": "",
-        "url": "https://latent.space/p/canva/"
+        "url": "https://github.com/mocasus/unprompted"
       },
       {
-        "title": "fastn",
-        "note": "Customize built-in SaaS integrations for customers",
-        "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "Adject 3.0",
-        "note": "Automatically complete product data and listing assets",
-        "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/adject?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "Show HN: Appstore for your AI (that also checks fo…",
-        "note": "Add malicious code detection for AI plugins",
-        "source": "Trendoday",
-        "why": "",
-        "url": "https://trendoday.com/hacker-news/story/50685265-show-hn-appstore-for-your-ai-that-also-checks-for-malware"
-      },
-      {
-        "title": "flohoeller/affectui",
-        "note": "Use components to display agent trajectories and approval flows",
+        "title": "XinaTian/MROffice",
+        "note": "Collaboratively edit Office files in the browser",
         "source": "github_trending",
         "why": "",
-        "url": "https://github.com/flohoeller/affectui"
+        "url": "https://github.com/XinaTian/MROffice"
+      },
+      {
+        "title": "Orthogonal",
+        "note": "Unify payment for API calls by agents",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/orthogonal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "马斯克，把“Cursor”干没了",
+        "note": "Integrate desktop and terminal coding agents",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/615734.html"
+      },
+      {
+        "title": "FormalGen: Agentic formalization and verification…",
+        "note": "Formally verify physical mechanisms",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2611.41809"
       }
     ]
   },
   "sections_missing": [
     "leaderboard",
-    "incidents"
+    "pricing"
   ],
   "source_flags": [
-    "evidence_rewritten:GLOBAL_2-3764d03d82b8261e",
-    "evidence_rewritten:GLOBAL_2-24ada5127632e228",
-    "evidence_rewritten:GLOBAL_2-1a4470e69328f8e8",
-    "critic_missed:cluster-7f275edb337b081d",
-    "risk:regulatory_political:GLOBAL_2-1a4470e69328f8e8"
+    "evidence_rewritten:GLOBAL_2-439a2cc819cef404",
+    "evidence_rewritten:GLOBAL_2-cd138de9ffd03420",
+    "evidence_rewritten:GLOBAL_2-ff1501b147ddf252",
+    "evidence_rewritten:GLOBAL_2-268e953fb52bfeea",
+    "critic_missed:cluster-5ffdc8d8193d7b82",
+    "critic_missed:cluster-4f5eedcc2f725138"
   ],
   "caveats": [],
   "license": "MIT",
