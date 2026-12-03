@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-02",
+  "executed_at": "2026-12-03T01:00:21.781184Z",
+  "run_id": "2026-11-30-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-11-30T12:00:21.781159+11:00",
+    "to": "2026-12-03T12:00:21.781159+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-03T12:00:21.781159+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "b427ff91c5e95287",
+      "run_trend_id": "GLOBAL_20261203_AUDIO_VIDEO_AND_VOICE_GEMINI_4_LIVE",
+      "name": "Gemini 4 Live drives an upgrade in real-time voice interaction",
+      "category": "audio_video_and_voice",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "Google released Gemini 4 Live and Gemini 4 Live Translate, with third-party reports highlighting faster real-time audio performance.",
+      "attention_driver": "Real-time voice and translation capabilities have become a new competitive interface for assistant products.",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+          "quote": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+          "claim": "Confirms that Google has released two real-time audio models.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
+          "quote": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate.",
+          "claim": "Confirms that the release has been verified by independent media.",
+          "source_tier": "independent_validation",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+          "quote": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "claim": "Confirms that market discussion is focused on improved real-time voice performance.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-02T17:00:00Z",
+      "last_signal_update": "2026-12-02T19:43:05Z",
+      "so_what": "Voice assistants should make low latency, interruptibility, and continuous cross-language conversation part of the core experience, rather than treating voice only as an input method. End-to-end response time and correction costs should be evaluated early with real tasks."
+    },
+    {
+      "canonical_id": "ec8b3f6e062bfb4d",
+      "run_trend_id": "GLOBAL_20261203_ENTERPRISE_DEPLOYMENT_OPENAI_WORKFLOW_AGENTS",
+      "name": "OpenAI connects enterprise workflows to ChatGPT and Dots",
+      "category": "enterprise_deployment",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "OpenAI expanded its Salesforce and AWS partnerships, and expanded Dots' proactive assistant capabilities to ChatGPT Plus users.",
+      "attention_driver": "Model providers are competing for entry points into business systems and ongoing task flows.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "quote": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots",
+          "claim": "Confirms that OpenAI connects Salesforce business workflows to ChatGPT and Dots.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "quote": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production",
+          "claim": "Confirms that OpenAI is also expanding its AWS partnership for enterprise production deployment.",
+          "source_tier": "primary_release",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+          "quote": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "claim": "Confirms that Dots distribution is expanding to ChatGPT Plus users.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-01T16:30:00Z",
+      "last_signal_update": "2026-12-02T14:35:00Z",
+      "so_what": "Enterprise AI products will differ more in authorized workflow connections, context boundaries, and failure fallbacks than in model selection alone. Approval, recordkeeping, and ownership of outcomes for high-frequency actions should be defined first, to avoid mistaking a chat entry point for a complete product."
+    },
+    {
+      "canonical_id": "4c6f64708aaa696d",
+      "run_trend_id": "GLOBAL_20261203_HARDWARE_AND_INFRA_AGENT_INFERENCE_CAPACITY",
+      "name": "Cloud providers and chipmakers increase agent inference supply",
+      "category": "hardware_and_infra",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "AWS announced an in-house inference system and additional NVIDIA GPU plans, while NVIDIA and Cerebras also announced a low-latency inference partnership.",
+      "attention_driver": "Agents' long-chain calls have made throughput, latency, and cost per task central areas of infrastructure competition.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028",
+          "quote": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs",
+          "claim": "Confirms that AWS is investing in both an in-house inference system and expanded NVIDIA compute capacity.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+          "quote": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "claim": "Confirms that Vera Rubin has entered general availability on AWS EC2.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+          "quote": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+          "claim": "Confirms that chipmakers are making low-latency agent inference a partnership priority.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-01T10:00:00Z",
+      "last_signal_update": "2026-12-02T12:41:00Z",
+      "so_what": "Change model cost accounting to measure completed tasks and response latency, rather than looking only at price per million tokens. For high-frequency agent workflows, reserve multi-provider inference routing and fallback strategies."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "b0080cbe961226f5",
+      "run_trend_id": "GLOBAL_20261203_REGULATION_AND_POLICY_EU_NUDIFICATION_BAN",
+      "name": "EU ban on AI nudification applications begins to apply",
+      "category": "regulation_and_policy",
+      "primary_region": "欧盟",
+      "secondary_regions": [
+        "全球"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "The EU AI Act ban on AI applications that generate non-consensual intimate content has begun to apply.",
+      "attention_driver": "Image generation products face clearer regional content restrictions and enforcement requirements.",
+      "evidence": [
+        {
+          "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+          "quote": "AI Act ban on nudification apps starts applying",
+          "claim": "Confirms that the EU ban on AI nudification applications has begun to apply.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "quote": "",
+          "claim": "Confirms that the rule applies to AI systems that generate non-consensual intimate content.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-02T11:09:23Z",
+      "last_signal_update": "2026-12-02T12:00:00Z",
+      "so_what": "Teams that provide realistic person generation or editing capabilities should verify geoblocking, report handling, and audit records in user flows for the EU. Product rules need to cover input, generation, and distribution, and cannot rely only on content moderation after publication."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 75,
+    "signals_raw": 576,
+    "signals_accepted": 546,
+    "clusters_total": 330,
+    "clusters_synthesized": 170,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 5,
+      "anthropic": 1,
+      "apple": 4,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_latent_space": 2,
+      "apple_podcasts_lex_fridman_podcast": 1,
+      "apple_podcasts_twiml_ai_podcast": 1,
+      "apple_podcasts_y_combinator_startup_podcast": 1,
+      "ars_technica_ai": 7,
+      "arxiv": 20,
+      "astral_codex_ten": 2,
+      "brave_search_ai": 103,
+      "deepmind": 2,
+      "dwarkesh_blog": 1,
+      "ec_digital_strategy": 2,
+      "eetimes": 10,
+      "exponential_view": 2,
+      "gary_marcus": 2,
+      "github": 10,
+      "github_awesome_claude": 2,
+      "github_awesome_llm": 4,
+      "github_claude_skills": 12,
+      "github_cursor_rules": 5,
+      "google": 11,
+      "hn": 16,
+      "huggingface_blog": 8,
+      "huggingface_papers": 13,
+      "ieee_spectrum_ai": 2,
+      "import_ai": 1,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 2,
+      "kr36_ai": 20,
+      "latent_space": 5,
+      "lennys_newsletter": 3,
+      "meta": 4,
+      "microsoft": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 8,
+      "nextplatform": 6,
+      "not_boring": 1,
+      "nvidia": 20,
+      "one_useful_thing": 1,
+      "openai": 6,
+      "platformer": 1,
+      "pragmatic_engineer": 2,
+      "producthunt": 20,
+      "pytorch_blog": 3,
+      "qbitai": 10,
+      "rundown_ai": 3,
+      "semianalysis": 1,
+      "sequoia_blog": 2,
+      "servethehome": 2,
+      "simon_willison": 9,
+      "stratechery": 3,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 4,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "verge_ai": 10,
+      "wired_ai": 10,
+      "x_amasad": 3,
+      "x_levie": 1,
+      "x_petergyang": 3,
+      "x_rauchg": 3,
+      "x_ryolu_": 3,
+      "x_swyx": 3,
+      "x_thsottiaux": 1,
+      "x_trq212": 3,
+      "youtube_ai": 12,
+      "zh_podcast_guigu101": 1,
+      "zhidx": 20,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d22f4852810ccef9",
+    "prompt_hash": "a4f8fc76cec78cfd"
+  },
+  "insights": [
+    {
+      "text": "Voice latency becomes an experience threshold: real-time translation and interruptible conversations directly affect assistant retention, so measure end-to-end response rather than single-turn recognition",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "Agents compete for business system entry points: connectors, permissions, and approval design will determine enterprise usability more than the chat interface",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "More cost signals: pricing and compute supply changes have become an independent topic to watch, and product budgets need task-based accounting",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "Amazon Ergo drives enterprise open-weight options has faded from this issue.",
+    "Tidal ban on fully AI-generated music has 6 days remaining."
+  ],
+  "countdowns": [
+    {
+      "title": "Tidal ban on fully AI-generated music",
+      "kind": "Policy",
+      "effective_date": "2026-12-09",
+      "days_left": 6,
+      "description": "Tidal will ban fully AI-generated music on December 9; reports also say AI-assisted creation remains acceptable. Source",
+      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+    },
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 29,
+      "description": "The disclosure window for high-risk and severe vulnerabilities is reduced to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "Implementation of mandatory national standard for L3/L4",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 210,
+      "description": "Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are proposed to take effect from July 1, 2027, covering Safety Case, human-machine handover, and risk handling requirements. Source",
+      "url": "https://www.ithome.com/0/966/272.htm"
+    },
+    {
+      "title": "Implementation of China's L3/L4 national safety standard",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 210,
+      "description": "The mandatory national standard, \"Safety Requirements for Autonomous Driving Systems in Intelligent Connected Vehicles,\" is proposed to take effect from July 1, 2027. Related autonomous driving products need to prepare for safety market access and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 364,
+      "description": "The first clear application date for high-risk rules. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "pricing": [
+      {
+        "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weight…",
+        "note": "Evaluate cost reductions from Ergo open weights",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+      },
+      {
+        "title": "Amazon Ergo",
+        "note": "Test Ergo high-speed coding agents",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "华硕电脑游戏本产品总监陈炼煜：智能体电脑“五维”算力品质助力OPC高效创新 | 36氪 2026WI…",
+        "note": "Map pricing thresholds for one-person companies",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4095000813502977?f=rss"
+      },
+      {
+        "title": "FDE工程师杜海峰：OPC FDE实战篇，如何迈出技术第一步 | 36氪 2026WISE商业之王大…",
+        "note": "Learn the technical path to getting started as an FDE",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4094957528630018?f=rss"
+      },
+      {
+        "title": "00后连续创业者张宇：从个人最优到共同发生 | 36氪 2026WISE商业之王大会",
+        "note": "Review pricing for individual entrepreneurship collaboration",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4094936341512704?f=rss"
+      }
+    ],
+    "media": [
+      {
+        "title": "Google launches real-time audio models Gemini 4 Li…",
+        "note": "Generate low-latency real-time voice translation",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+      },
+      {
+        "title": "Video Models as Generative Renderers: Foundations,…",
+        "note": "Use a video model to render controllable scenes",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.02428v1"
+      },
+      {
+        "title": "语音大模型调用量增长背后，企业的语音需求变了",
+        "note": "Upgrade enterprise voice interaction workflows",
+        "source": "infoq_ai_zh",
+        "why": "",
+        "url": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article"
+      },
+      {
+        "title": "刚刚，Claude上手表了，Apple Watch直接开聊",
+        "note": "Call Claude by voice on a watch",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/616345.html"
+      },
+      {
+        "title": "DominoPlanner: Making Physical Dynamics Programmab…",
+        "note": "Generate videos that follow physical laws",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.02403"
+      }
+    ],
+    "tools": [
+      {
+        "title": "paperclipai/paperclip",
+        "note": "Manage agents at work in one place",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (118,990 ⭐), matches your interests: \"agent / agents\" · View",
+        "url": "https://github.com/paperclipai/paperclip"
+      },
+      {
+        "title": "wshobson/agents",
+        "note": "Reuse agent skill commands across IDEs",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (43,165 ⭐), matches your interests: \"agent / agents / claude\" · View",
+        "url": "https://github.com/wshobson/agents"
+      },
+      {
+        "title": "HoangNguyen0403/agent-skills-standard",
+        "note": "Configure best practices for coding agents",
+        "source": "github_cursor_rules",
+        "why": "GitHub topic:cursor-rules high popularity (598 ⭐), matches your interests: \"agent / skill / skills\" · View",
+        "url": "https://github.com/HoangNguyen0403/agent-skills-standard"
+      },
+      {
+        "title": "Wellows 2.0",
+        "note": "Track and optimize AI search citations",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 338 votes · 51 comments, matches your interests: \"chat / ide / llm\" · View",
+        "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Thrivea",
+        "note": "Post jobs for free and follow up automatically",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 214 votes · 60 comments, matches your interests: \"chat / claude / obs\" · View",
+        "url": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "incidents",
+    "frameworks"
+  ],
+  "source_flags": [
+    "dead_source:aihot",
+    "evidence_rewritten:GLOBAL_2-60fb91349ec74c52",
+    "evidence_rewritten:GLOBAL_2-e04719df33aea05e",
+    "evidence_rewritten:GLOBAL_2-f665895986e69d8e",
+    "critic_missed:cluster-96c0a5bc1dcc5abe"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}
