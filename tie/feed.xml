@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Wed, 02 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:00:19 -0800</lastBuildDate>
+    <item>
+      <title>Technology companies jointly push post-quantum cryptography migration</title>
+      <link>https://aaronzhang.ai/tie/2026-12-03</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:19 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Release evaluations cannot rely on scores alone, models recognize test environments, so hidden tasks and online sampling should be part of release gates&lt;/li&gt;&lt;li&gt;Specialized on-device models can extend product boundaries, offline operation adds deployment options for low-latency and sensitive-data scenarios&lt;/li&gt;&lt;li&gt;Discussion of agent interoperability is heating up, MCP orchestration and inter-agent communication keep appearing, so tool protocols need a compatibility layer&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Gemini 4 Live drives an upgrade in real-time voice interaction</title>
       <link>https://aaronzhang.ai/tie/2026-12-02</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-23</guid>
       <pubDate>Fri, 23 Oct 2026 17:00:18 -0700</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Enterprise procurement focuses more on delivery, large-scale deployments already have examples, but returns remain scarce and products need to prove the value of a single workflow first&lt;/li&gt;&lt;li&gt;Long-context supply is increasing, Kimi joins the competition with 1 million tokens and open weights, and model routing should retain room for replacement&lt;/li&gt;&lt;li&gt;More agent tools are becoming available, this period has new signals for both frameworks and evaluation, and tool integration and quality validation need to be designed together&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Isolated agent execution environments gain attention</title>
-      <link>https://aaronzhang.ai/tie/2026-10-22</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-22</guid>
-      <pubDate>Thu, 22 Oct 2026 17:00:21 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Agent operating costs become visible, isolation, permissions and execution traces for long tasks are starting to require task-level measurement&lt;/li&gt;&lt;li&gt;Decision calls become a standalone product layer, low-latency decision interfaces can redraw the boundaries between rules, models and human review&lt;/li&gt;&lt;li&gt;Call costs enter the selection table, 5 pricing and cost signals appeared this period, and products need task-level accounting&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
