@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-04",
+  "executed_at": "2026-12-05T01:00:27.381848Z",
+  "run_id": "2026-12-02-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-02T12:00:27.381811+11:00",
+    "to": "2026-12-05T12:00:27.381811+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-05T12:00:27.381811+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "f106db622efabee3",
+      "run_trend_id": "GLOBAL_20261205_DEVELOPER_EXPERIENCE_AGENT_OPERABILITY_UI",
+      "name": "Agent products bring execution processes into the user interface",
+      "category": "developer_experience",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Open-source projects are concentrating interfaces for agent trajectories, tool calls, approvals and cross-session memory. Google is also showing a context layer that connects knowledge graphs to Gemini.",
+      "attention_driver": "Visibility, memory and human control for long-running tasks are becoming components of the agent experience.",
+      "evidence": [
+        {
+          "url": "https://github.com/vercel-labs/ui",
+          "quote": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+          "claim": "Evidence that developers are building reusable behavior components for agent-driven interfaces.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://github.com/flohoeller/affectui",
+          "quote": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals",
+          "claim": "Evidence that tool calls, handoffs and approvals are being treated as explicit objects in agent product interfaces.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent",
+          "quote": "bring third-party agents from leading enterprise applications into one place and use them together",
+          "claim": "Evidence that context layers and coordination with third-party agents are becoming a direction for enterprise product integration.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-04T11:34:34Z",
+      "last_signal_update": "2026-12-05T00:52:02Z",
+      "so_what": "Differences between agent products are starting to depend on whether users can see and intervene in tool calls. Design trajectories, approvals and cross-session context as core interfaces rather than developer debugging pages. First define confirmation points for high-risk actions to avoid presenting autonomous execution as a black box."
+    },
+    {
+      "canonical_id": "e8fc40816836d9b3",
+      "run_trend_id": "GLOBAL_20261205_REGIONAL_AND_GEOPOLITICAL_NVIDIA_EXPORT_SCRUTINY",
+      "name": "NVIDIA export and supply reviews increase compute uncertainty",
+      "category": "regional_and_geopolitical",
+      "primary_region": "全球",
+      "secondary_regions": [
+        "美国",
+        "中国"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "low",
+      "confidence_level": "medium",
+      "summary": "Multiple media outlets reported congressional questioning in the United States around NVIDIA and the flow of chips to China. The market is also watching whether GPU rental prices are coming under pressure.",
+      "attention_driver": "Export controls, compliance investigations and expectations for compute supply are converging.",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "quote": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China",
+          "claim": "Evidence that public scrutiny by the United States Congress of NVIDIA and chip flows is increasing.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://wired.com/story/jensen-huangs-story-keeps-changing",
+          "quote": "The Nvidia CEO spent three hours on Thursday trying to convince US senators",
+          "claim": "Evidence that the review event has received continued coverage from independent media.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+          "quote": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+          "claim": "Evidence that GPU rental prices remain a market indicator for assessing short-term compute supply pressure.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-03T10:00:00Z",
+      "last_signal_update": "2026-12-04T18:52:15Z",
+      "so_what": "Stable GPU rental prices do not mean supply risks have disappeared. Over the next two weeks, review regional dependencies and alternative deployment paths, and include capacity availability in pricing and feature commitments."
+    },
+    {
+      "canonical_id": "3f19af4ca632c6c0",
+      "run_trend_id": "GLOBAL_20261205_OPEN_SOURCE_RELEASES_QWEN4_EFFICIENT_EDGE",
+      "name": "Qwen4 open-source models lower the cost of multimodal tasks",
+      "category": "open_source_releases",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "Multiple sources say that the open-weight version of Qwen4 supports image processing, significantly reduces task costs, and has prompted claims that it can run on devices.",
+      "attention_driver": "Performance and deployment costs for open models are improving at the same time.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
+          "quote": "Qwen has released Qwen4-35B-A3B, an open language model with image processing",
+          "claim": "Evidence that Qwen4-35B-A3B was released as an open model and includes image processing capabilities.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://huggingface.co/blog/qwen4",
+          "quote": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "claim": "Evidence that Qwen4 is positioned as a model that can be deployed on devices.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://zhidx.com/p/617310.html",
+          "quote": "35B！阿里Qwen4开源首发：1/6成本更强性能，比肩千亿旗舰，18GB内存能跑",
+          "claim": "Evidence of market attention to improvements in Qwen4's cost and memory requirements.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-04T00:00:00Z",
+      "last_signal_update": "2026-12-04T17:47:37Z",
+      "so_what": "The ability to run in 18GB of memory and significantly lower prices makes it possible to validate self-hosted multimodal features through small-scale pilots. Product selection should place task cost and real-task quality under the same acceptance criteria, rather than looking only at general leaderboards."
+    }
+  ],
+  "watch_list": [],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 69,
+    "signals_raw": 558,
+    "signals_accepted": 539,
+    "clusters_total": 348,
+    "clusters_synthesized": 181,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 3,
+      "anthropic": 1,
+      "apple": 5,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 2,
+      "apple_podcasts_latent_space": 3,
+      "apple_podcasts_no_priors": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "apple_podcasts_the_mad_podcast_with_matt_turck": 1,
+      "apple_podcasts_y_combinator_startup_podcast": 2,
+      "ars_technica_ai": 5,
+      "arxiv": 20,
+      "astral_codex_ten": 4,
+      "brave_search_ai": 104,
+      "crunchbase_news": 8,
+      "dwarkesh_blog": 1,
+      "ec_digital_strategy": 1,
+      "eetimes": 10,
+      "gary_marcus": 2,
+      "github": 12,
+      "github_awesome_claude": 2,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 13,
+      "github_cursor_rules": 5,
+      "google": 12,
+      "hn": 19,
+      "huggingface_blog": 5,
+      "huggingface_papers": 14,
+      "ieee_spectrum_ai": 3,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 1,
+      "kr36_ai": 20,
+      "latent_space": 6,
+      "meta": 8,
+      "mistral": 1,
+      "mit_tech_review_ai": 2,
+      "nextplatform": 5,
+      "not_boring": 2,
+      "nvidia": 7,
+      "openai": 9,
+      "pragmatic_engineer": 2,
+      "producthunt": 20,
+      "pytorch_blog": 4,
+      "qbitai": 10,
+      "rundown_ai": 3,
+      "semianalysis": 2,
+      "sequoia_blog": 1,
+      "servethehome": 3,
+      "simon_willison": 8,
+      "stratechery": 4,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 3,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "verge_ai": 10,
+      "wired_ai": 9,
+      "x_amasad": 2,
+      "x_googlelabs": 3,
+      "x_levie": 2,
+      "x_petergyang": 3,
+      "x_rauchg": 2,
+      "x_swyx": 3,
+      "x_thenanyu": 3,
+      "x_thsottiaux": 2,
+      "youtube_ai": 13,
+      "zhidx": 20,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d22f4852810ccef9",
+    "prompt_hash": "9dbb287af7ae22b4"
+  },
+  "insights": [
+    {
+      "text": "Agent interfaces are becoming products: tool trajectory and approval components are entering open-source projects, and the long-task experience will depend on whether users can intervene in execution",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "The threshold for local multimodal pilots is falling: open models have lower cost and memory requirements, allowing real tasks to replace pure leaderboard-based selection",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "text": "Five new signals are emerging in audio and video: research related to video generation, interactive navigation and audio content is increasing at the same time",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "All 6 trends from the previous issue have left this issue's ranking.",
+    "4 days remain until Tidal's ban on fully AI-generated music."
+  ],
+  "countdowns": [
+    {
+      "title": "Tidal ban on fully AI-generated music",
+      "kind": "Policy",
+      "effective_date": "2026-12-09",
+      "days_left": 4,
+      "description": "Tidal will ban fully AI-generated music on December 9. Reports also say that AI-assisted creation remains acceptable. Source",
+      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+    },
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 27,
+      "description": "The disclosure window for high-risk and severe vulnerabilities is shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "Implementation of mandatory national standards for L3/L4",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 208,
+      "description": "The safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are recommended to take effect from July 1, 2027, covering requirements for Safety Case, human-machine handover and risk handling. Source",
+      "url": "https://www.ithome.com/0/966/272.htm"
+    },
+    {
+      "title": "Implementation of China's L3/L4 national safety standard",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 208,
+      "description": "The mandatory national standard \"Safety Requirements for Autonomous Driving Systems in Intelligent Connected Vehicles\" is planned to take effect from July 1, 2027. Related autonomous driving products need to prepare for safety market access and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 362,
+      "description": "The first clear applicability date for high-risk rules. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 362,
+      "description": "The applicability date for relevant obligations for standalone high-risk AI systems is described as December 2, 2027. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "media": [
+      {
+        "title": "DDMD-V: Distilling Uniform Discrete Diffusion Mode…",
+        "note": "Generate low-latency interactive video in one step",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.06298v1"
+      },
+      {
+        "title": "RoboLINE: Learning Interaction-Aware Navigation fr…",
+        "note": "Teach robots to navigate among crowds",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.06297v1"
+      },
+      {
+        "title": "[AINews] Bots drive Cognition to $78B, Baseten at…",
+        "note": "Track the AI robotics funding boom",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+      },
+      {
+        "title": "Show HN: AI tools that run in browser via WebGPU w…",
+        "note": "Process multimedia locally in the browser",
+        "source": "Wpnews",
+        "why": "",
+        "url": "https://wpnews.pro/news/show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads"
+      },
+      {
+        "title": "MAI Transcribe 2.5",
+        "note": "Transcription product information is duplicated and needs deduplication",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "FireAnt: Efficient on-device agentic phone control",
+        "note": "Mobile agents are still held back by GUI inefficiency",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.06285v1"
+      },
+      {
+        "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palm…",
+        "note": "Knowledge base bots can easily mislead new users",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+      },
+      {
+        "title": "Robo-soldier startup imploding after co-founder fi…",
+        "note": "Governance at a robotics startup is out of control",
+        "source": "ars_technica_ai",
+        "why": "",
+        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+      },
+      {
+        "title": "Anthropic’s Claude Still Falls for Old Jailbreak E…",
+        "note": "Claude can still be broken by old jailbreaks",
+        "source": "ieee_spectrum_ai",
+        "why": "",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      {
+        "title": "MAI Transcribe 2.5",
+        "note": "Transcription product information is duplicated and needs deduplication",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "tools": [
+      {
+        "title": "coreyhaines31/marketingskills",
+        "note": "Have agents carry out SEO and growth tasks",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (64,380 ⭐), matches your interests in \"agent / agents / claude\" · View",
+        "url": "https://github.com/coreyhaines31/marketingskills"
+      },
+      {
+        "title": "ayghri/i-have-adhd",
+        "note": "Have coding agents give the conclusion first",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (64,354 ⭐), matches your interests in \"agent / coding / skill\" · View",
+        "url": "https://github.com/ayghri/i-have-adhd"
+      },
+      {
+        "title": "alchaincyf/huashu-design",
+        "note": "Generate a deliverable design draft in one sentence",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (31,663 ⭐), matches your interests in \"agent / claude / code\" · View",
+        "url": "https://github.com/alchaincyf/huashu-design"
+      },
+      {
+        "title": "SoduWork",
+        "note": "Assign work to AI agents according to acceptance criteria",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI featured · 265 votes · 60 comments, matches your interests in \"agent / agents / chat\" · View",
+        "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Otari by Mozilla AI",
+        "note": "Configure models and tools consistently for agents",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI featured · 236 votes · 20 comments, matches your interests in \"agent / agents / code\" · View",
+        "url": "https://www.producthunt.com/products/mozilla-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "Otari by Mozilla AI",
+        "note": "Configure models and tools consistently for agents",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/mozilla-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+        "note": "Build MCP services with controlled orchestration",
+        "source": "infoq_ai_zh",
+        "why": "",
+        "url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article"
+      },
+      {
+        "title": "Wiro AI",
+        "note": "Assign cloud computers to agents for task execution",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/wiro-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "athletedata MCP",
+        "note": "Connect exercise data to conversational models",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/athletedata-mcp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Grok Build",
+        "note": "Rewrite the desktop client to improve agent loading",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "pricing"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-20ef0d9c3d35484c",
+    "evidence_rewritten:GLOBAL_2-98ba8e116f0b5b28",
+    "evidence_rewritten:GLOBAL_2-6a7fe0ac6e68ef79",
+    "critic_missed:cluster-5a7f5b024a209946",
+    "risk:regulatory_political:GLOBAL_2-6a7fe0ac6e68ef79"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": [
+    "section row 2.note: AI vocabulary 'navigate'"
+  ]
+}
