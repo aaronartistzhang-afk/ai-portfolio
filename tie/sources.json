@@ -307,7 +307,7 @@
       "id": "aihot_items",
       "tier": "attention",
       "type": "aggregator",
-      "host": "aihot.virxact.com",
+      "host": "aihot.news",
       "status": "ok"
     },
     {
@@ -651,14 +651,14 @@
       "tier": "companion",
       "type": "podcast",
       "host": "feed.xyzfm.space",
-      "status": "ok"
+      "status": "blocked_403"
     },
     {
       "id": "zh_podcast_zhangxiaojun",
       "tier": "companion",
       "type": "podcast",
       "host": "feed.xyzfm.space",
-      "status": "ok"
+      "status": "blocked_403"
     }
   ],
   "count": 93

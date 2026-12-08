@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Fri, 04 Dec 2026 17:00:27 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:00:29 -0800</lastBuildDate>
+    <item>
+      <title>AI cryptography discoveries drive post-quantum migration</title>
+      <link>https://aaronzhang.ai/tie/2026-12-07</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 17:00:29 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Agent usability depends on process interfaces: traces, approvals and recovery for long tasks are starting to determine whether users dare to hand over tasks&lt;/li&gt;&lt;li&gt;The cost threshold for real-time voice is falling: lightweight open-source ASR increases self-hosting options, and live products can recalculate latency and data boundaries&lt;/li&gt;&lt;li&gt;The tool ecosystem is still expanding: agent frameworks and interface components are seeing updates at multiple points, and product teams need to watch for integration complexity&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Agent products bring execution processes into the user interface</title>
       <link>https://aaronzhang.ai/tie/2026-12-04</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 17:00:25 -0700</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Interactive worlds are becoming measurable: competition among world models will come down to controllable duration and task completion rate, rather than single-frame image quality&lt;/li&gt;&lt;li&gt;AI entry points are being embedded in existing tools: productivity suites and enterprise applications are both connecting conversation and execution to existing workflows&lt;/li&gt;&lt;li&gt;More audio and video models are becoming available: voice and multimodal capabilities can serve as candidate components for live interactive features&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>GPT-6.1 Terra brings computer-use capabilities to a lower price point</title>
-      <link>https://aaronzhang.ai/tie/2026-10-26</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 17:00:29 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Computer-use costs are falling: browser and desktop tasks can enter high-frequency pilots, and evaluation should focus on end-to-end cost per successful task&lt;/li&gt;&lt;li&gt;Model procurement must consider supply: public financial information brings capacity risk and price stability into product selection&lt;/li&gt;&lt;li&gt;Agent tools continue to expand: containerized execution, MCP and permission tools are appearing together, and the integration surface is still widening&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
