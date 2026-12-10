@@ -1,511 +1,468 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-07",
-  "executed_at": "2026-12-08T01:00:29.377435Z",
-  "run_id": "2026-12-05-ai_industry",
+  "date": "2026-12-09",
+  "executed_at": "2026-12-10T01:00:28.849436Z",
+  "run_id": "2026-12-07-ai_industry",
   "domain": "ai_industry",
   "locale": "en",
   "window": {
-    "from": "2026-12-05T12:00:29.377399+11:00",
-    "to": "2026-12-08T12:00:29.377399+11:00",
+    "from": "2026-12-07T12:00:28.849398+11:00",
+    "to": "2026-12-10T12:00:28.849398+11:00",
     "timezone": "Australia/Sydney",
     "days": 3
   },
-  "generated_at": "2026-12-08T12:00:29.377399+11:00",
+  "generated_at": "2026-12-10T12:00:28.849398+11:00",
   "status": "ok",
   "status_detail": null,
   "trends": [
     {
-      "canonical_id": "a97d00bb5726f71c",
-      "run_trend_id": "GLOBAL_20261208_SAFETY_AND_GOVERNANCE_POST_QUANTUM_CRYPTOGRAPHY",
-      "name": "AI cryptography discoveries drive post-quantum migration",
-      "category": "safety_and_governance",
-      "primary_region": "全球",
-      "secondary_regions": [
-        "美国"
-      ],
-      "lifecycle_stage": "expired",
+      "canonical_id": "319aed5a06f6b632",
+      "run_trend_id": "GLOBAL_20261210_AGENTS_AND_TOOLING_MULTI_MODEL_ASYNC_AGENTS",
+      "name": "Agent runtimes add multi-model routing and asynchronous tools",
+      "category": "agents_and_tooling",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
       "momentum": "accelerating",
-      "impact_level": "high",
+      "impact_level": "medium",
       "opportunity_level": "high",
       "confidence_level": "high",
-      "summary": "OpenAI and Anthropic say they have found weaknesses in some online cryptography and support faster adoption of NIST post-quantum cryptography standards.",
-      "attention_driver": "Official statements and discussion of regulatory restrictions are spreading at the same time, making cryptography migration a product risk issue.",
+      "summary": "Google is connecting Gemini Agent to competing models, while Anthropic is adding asynchronous tool execution to the Messages API.",
+      "attention_driver": "Enterprise agents are beginning to include model selection and long-running tool tasks in the same runtime.",
       "evidence": [
         {
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "quote": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quant",
-          "claim": "An official joint statement supports the assessment that some existing cryptography has weaknesses and post-quantum migration should be accelerated.",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+          "quote": "Use Gemini 4 directly in participa",
+          "claim": "Google is connecting Gemini capabilities to eligible coding agents.",
           "source_tier": "primary_release",
           "used_for": "existence"
         },
         {
-          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption",
-          "quote": "The NSA is considering restrictions on AI-assisted cryptography research",
-          "claim": "Independent reporting shows that restrictions on cryptography research have become a focus of policy discussion.",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+          "quote": "allowing it to use Anthropic's Claude and OpenAI models",
+          "claim": "Independent reporting shows that Gemini enterprise agents can call competing models.",
           "source_tier": "independent_validation",
           "used_for": "impact"
         },
         {
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-          "quote": "newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "claim": "Media reporting adds that this risk is not an immediate failure event, but is already sufficient to trigger migration planning.",
-          "source_tier": "attention",
-          "used_for": "momentum"
+          "url": "https://claude.com/blog/async-tools",
+          "quote": "Anthropic 发布异步工具（async tools），在 Messages API 正式可用",
+          "claim": "Anthropic has formally made asynchronous tool capabilities available in its API.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-05T09:00:00Z",
-      "last_signal_update": "2026-12-07T09:37:20Z",
-      "so_what": "Immediately inventory certificates, key exchange and third-party dependencies in products, and define priorities and owners for post-quantum migration. Enterprise AI products should include cryptographic agility and migration evidence in procurement and launch requirements."
+      "first_detected": "2026-12-09T00:00:00Z",
+      "last_signal_update": "2026-12-10T00:48:15Z",
+      "so_what": "Products should design model routing, task status and failure recovery as replaceable capabilities rather than tying them to a single model provider. Asynchronous execution improves the experience for long tasks, while also requiring clear feedback on progress, cancellation and costs."
     },
     {
-      "canonical_id": "c95bb891b19fe54a",
-      "run_trend_id": "GLOBAL_20261208_DEVELOPER_EXPERIENCE_AGENT_OPERATIONS_INTERFACE",
-      "name": "Agent operations interfaces become a product layer",
-      "category": "developer_experience",
-      "primary_region": "全球",
+      "canonical_id": "a66d3afa82554e53",
+      "run_trend_id": "GLOBAL_20261210_SAFETY_AND_GOVERNANCE_CONVERSATIONAL_RISK_INTERVENTIONS",
+      "name": "Chat products make risk intervention a real-time interaction layer",
+      "category": "safety_and_governance",
+      "primary_region": "GLOBAL",
       "secondary_regions": [],
-      "lifecycle_stage": "emerging",
-      "momentum": "accelerating",
-      "impact_level": "medium",
-      "opportunity_level": "high",
-      "confidence_level": "medium",
-      "summary": "Google, Meta and the open-source community have concentrated releases around agent operations, interface components and cross-session memory tools.",
-      "attention_driver": "Enterprise deployments and open-source projects are both filling gaps in agent tracing, approval and long-term state management.",
-      "evidence": [
-        {
-          "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents",
-          "quote": "Automating CI/CD and AgentOps for BigQuery data agents",
-          "claim": "Google is applying CI/CD and AgentOps to data agent deployment.",
-          "source_tier": "attention",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://github.com/flohoeller/affectui",
-          "quote": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals",
-          "claim": "Open-source projects package call traces, handoffs and approvals into reusable agent interface components.",
-          "source_tier": "attention",
-          "used_for": "momentum"
-        },
-        {
-          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta",
-          "quote": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
-          "claim": "Meta has presented a case of using orchestration agents to manage production inference resources.",
-          "source_tier": "attention",
-          "used_for": "impact"
-        }
-      ],
-      "first_detected": "2026-12-07T15:14:24Z",
-      "last_signal_update": "2026-12-08T00:59:01Z",
-      "so_what": "Treat execution traces, human approval and memory management as core interfaces for the agent experience, rather than back-end add-ons. Product roadmaps should first test whether users can understand, correct and resume long tasks."
-    },
-    {
-      "canonical_id": "fe7f2b8e7ae1e98e",
-      "run_trend_id": "GLOBAL_20261208_AUDIO_VIDEO_AND_VOICE_COHERE_TRANSCRIBE2",
-      "name": "Competition in open-source speech recognition heats up",
-      "category": "audio_video_and_voice",
-      "primary_region": "全球",
-      "secondary_regions": [],
-      "lifecycle_stage": "emerging",
-      "momentum": "accelerating",
-      "impact_level": "medium",
-      "opportunity_level": "high",
-      "confidence_level": "medium",
-      "summary": "Cohere released the Apache 2.0-licensed Transcribe 2 and Nano open-source speech recognition models, and real-time transcription implementations have appeared.",
-      "attention_driver": "High-quality open-source ASR and lightweight versions are appearing at the same time, expanding model choices for real-time voice products.",
-      "evidence": [
-        {
-          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks",
-          "quote": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR).",
-          "claim": "Independent reporting confirms that Cohere launched two open-weight speech recognition models.",
-          "source_tier": "independent_validation",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-          "quote": "both under the Apache 2.0 license",
-          "claim": "Hands-on testing confirms that the series uses the Apache 2.0 license and can be used for real-time transcription.",
-          "source_tier": "independent_validation",
-          "used_for": "impact"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-          "quote": "Cohere updates its open source transcription model, launches a nano version",
-          "claim": "Media reporting shows that the lightweight model release expands deployment options for low-resource environments.",
-          "source_tier": "attention",
-          "used_for": "momentum"
-        }
-      ],
-      "first_detected": "2026-12-07T14:00:00Z",
-      "last_signal_update": "2026-12-07T21:46:56Z",
-      "so_what": "Reassess the latency, cost and data boundaries of cloud transcription and self-hosted options, especially for high-frequency voice input. Product value will depend more on correction, speaker handling and workflow integration than on basic transcription alone."
-    }
-  ],
-  "watch_list": [
-    {
-      "canonical_id": "abe7cb6291f8c859",
-      "run_trend_id": "GLOBAL_20261208_PLATFORM_POLICY_YOUTUBE_AI_MUSIC_PAYOUTS",
-      "name": "YouTube limits revenue sharing for fully AI-generated music",
-      "category": "platform_policy",
-      "primary_region": "全球",
-      "secondary_regions": [],
-      "lifecycle_stage": "expired",
+      "lifecycle_stage": "dormant",
       "momentum": "accelerating",
       "impact_level": "medium",
       "opportunity_level": "medium",
-      "confidence_level": "medium",
-      "summary": "YouTube has excluded fully AI-generated tracks from some subscription revenue sharing, creating a distinction for human creation in music monetization rules.",
-      "attention_driver": "Content platforms are separating generation capabilities from revenue eligibility, and both creators and tool providers need to provide source information.",
+      "confidence_level": "high",
+      "summary": "OpenAI has added earlier prompts and temporary pauses in high-risk conversations, while CMU provides real-time risk alerts across chat products.",
+      "attention_driver": "Model risk controls are appearing during user conversations rather than remaining solely in back-end review.",
       "evidence": [
         {
-          "url": "https://theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-          "quote": "YouTube is demonetizing AI-generated music across its platforms.",
-          "claim": "Reports say YouTube is reducing monetization eligibility for AI-generated music on its platform.",
-          "source_tier": "attention",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "in-chat warnings and temporary account pauses",
+          "claim": "OpenAI announced that it is using in-conversation warnings and temporary account suspensions in ChatGPT for earlier intervention.",
+          "source_tier": "primary_release",
           "used_for": "existence"
         },
         {
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-          "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "claim": "Another media outlet confirms that the restriction focuses on subscription revenue sharing for fully AI-generated tracks.",
+          "url": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "new interventions for conversations involving a ‘risk of violence’ to others",
+          "claim": "Media reports confirm that ChatGPT has added interventions for conversations involving risks of violence toward others.",
           "source_tier": "attention",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots",
+          "quote": "在 ChatGPT 和 Claude 对话中实时提示潜在风险",
+          "claim": "Independent research from CMU shows that real-time risk prompts can serve as an external layer for chat products.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-09T18:00:00Z",
+      "last_signal_update": "2026-12-10T00:07:59Z",
+      "so_what": "High-risk products need to treat intervention as a core interaction: define tiered triggers, explanation methods and paths for human escalation. Measuring interception rates alone is insufficient. Products must also measure whether users understand the prompt and complete the next step safely."
+    },
+    {
+      "canonical_id": "fe7f2b8e7ae1e98e",
+      "run_trend_id": "GLOBAL_20261210_AUDIO_VIDEO_AND_VOICE_OPEN_WEIGHT_TRANSCRIBE2",
+      "name": "Open-weight speech recognition becomes an on-device product option",
+      "category": "audio_video_and_voice",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "high",
+      "summary": "Cohere has released the open-weight Transcribe 2, and the community has already demonstrated on-device real-time transcription implementations.",
+      "attention_driver": "Speech recognition models that can be deployed locally reduce voice features' dependence on cloud calls and data transmission outside the device.",
+      "evidence": [
+        {
+          "url": "https://cohere.com/blog/transcribe-2",
+          "quote": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model",
+          "claim": "Cohere announced Transcribe 2 as an open-weight speech recognition model and made claims about English word error rate performance.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/8/earshot",
+          "quote": "speech to text that stays on your device",
+          "claim": "An independent developer demonstrated an on-device speech transcription implementation based on the model.",
+          "source_tier": "independent_validation",
           "used_for": "impact"
         },
         {
-          "url": "https://x.com/mustafasuleyman/status/2129628585657094295",
-          "quote": "YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成",
-          "claim": "Social sharing has made this revenue-sharing policy a focus of discussion in the creator economy.",
-          "source_tier": "attention",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+          "quote": "two models, one full-sized and one",
+          "claim": "Independent reporting confirms that Transcribe 2 was released in models of different sizes.",
+          "source_tier": "independent_validation",
           "used_for": "momentum"
         }
       ],
-      "first_detected": "2026-12-05T18:51:03Z",
-      "last_signal_update": "2026-12-06T17:26:36Z",
-      "so_what": "If products serve creation or distribution, reserve fields for work provenance, human contribution and proof of rights. Revenue forecasts should not treat generation volume as directly equivalent to monetizable content volume."
+      "first_detected": "2026-12-07T21:46:56Z",
+      "last_signal_update": "2026-12-08T22:38:00Z",
+      "so_what": "Products that need voice input can assess local-first options in exchange for lower latency and more controllable data paths. Procurement decisions should compare word error rate, on-device resource usage and ongoing operating costs."
     }
   ],
+  "watch_list": [],
   "trend_evolution": [],
   "coverage": {
     "sources_configured": 93,
-    "source_keys_reporting": 67,
-    "signals_raw": 438,
-    "signals_accepted": 426,
-    "clusters_total": 266,
-    "clusters_synthesized": 123,
+    "source_keys_reporting": 82,
+    "signals_raw": 587,
+    "signals_accepted": 566,
+    "clusters_total": 348,
+    "clusters_synthesized": 159,
     "by_source": {
-      "ai2_allen_institute_for_ai_rss": 1,
-      "ai_security_institute_blog": 1,
-      "anthropic": 2,
-      "apple": 1,
+      "algorithmic_bridge": 1,
+      "anthropic": 3,
+      "apollo_research": 1,
+      "apple": 2,
       "apple_podcasts_a16z_podcast": 3,
-      "apple_podcasts_latent_space": 1,
-      "apple_podcasts_the_cognitive_revolution": 1,
-      "ars_technica_ai": 4,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_twiml_ai_podcast": 1,
+      "apple_podcasts_y_combinator_startup_podcast": 1,
+      "ars_technica_ai": 10,
       "arxiv": 20,
       "astral_codex_ten": 3,
-      "brave_search_ai": 104,
-      "eetimes": 7,
+      "black_forest_labs_blog": 1,
+      "brave_search_ai": 105,
+      "cloudflare_ai": 1,
+      "cmu_ml": 1,
+      "cohere": 2,
+      "crunchbase_news": 5,
+      "deepmind": 1,
+      "ec_digital_strategy": 1,
+      "eetimes": 10,
       "exponential_view": 2,
-      "github": 12,
+      "gary_marcus": 1,
+      "github": 13,
       "github_awesome_claude": 1,
       "github_awesome_llm": 4,
-      "github_blog": 1,
       "github_claude_skills": 16,
-      "github_cursor_rules": 3,
-      "goodfire_research": 1,
-      "google": 3,
-      "hn": 15,
-      "huggingface_blog": 1,
-      "ieee_spectrum_ai": 1,
+      "github_cursor_rules": 4,
+      "google": 17,
+      "hn": 18,
+      "huggingface_blog": 5,
+      "huggingface_papers": 16,
+      "ieee_spectrum_ai": 2,
       "import_ai": 1,
+      "index_ventures": 5,
       "infoq_ai_zh": 20,
       "interconnects_lambert": 1,
-      "it": 1,
-      "kr36_ai": 20,
-      "latent_space": 4,
+      "kr36_ai": 19,
+      "latent_space": 5,
       "lennys_newsletter": 4,
-      "meta": 6,
+      "meta": 13,
       "mistral": 1,
-      "mit_tech_review_ai": 2,
-      "nextplatform": 2,
-      "nvidia": 2,
-      "openai": 1,
+      "mit_news_rss": 1,
+      "mit_tech_review_ai": 5,
+      "nextplatform": 3,
+      "not_boring": 1,
+      "nvidia": 3,
+      "openai": 6,
+      "pragmatic_engineer": 2,
       "producthunt": 20,
       "qbitai": 10,
-      "rundown_ai": 1,
+      "rundown_ai": 3,
+      "sequoia_blog": 2,
       "servethehome": 3,
-      "simon_willison": 7,
-      "stratechery": 1,
-      "techcrunch_ai": 15,
-      "the_decoder": 11,
-      "tldr_ai": 1,
-      "unknown": 1,
-      "verge_ai": 7,
-      "wired_ai": 2,
+      "simon_willison": 12,
+      "skild_ai": 1,
+      "stratechery": 3,
+      "techcrunch_ai": 20,
+      "the_decoder": 10,
+      "thinking_machines_lab_news": 1,
+      "timothy_b_lee_understanding_ai_rss": 1,
+      "tldr_ai": 2,
+      "transluce": 1,
+      "vercel_ai": 1,
+      "verge_ai": 10,
+      "wired_ai": 7,
       "x_amasad": 3,
-      "x_antlingagi": 1,
-      "x_cl_ment_delangue_hugging_face_ceo_clementdelangue": 1,
-      "x_francois_chollet_fchollet": 1,
-      "x_garrytan": 2,
-      "x_levie": 1,
-      "x_mattturck": 1,
-      "x_mustafa_suleyman_microsoft_ai_ceo_mustafasuleyman": 1,
-      "x_nikunj": 2,
+      "x_garrytan": 3,
+      "x_joshwoodward": 3,
+      "x_midjourney_midjourney": 2,
+      "x_openclaw_openclaw": 1,
+      "x_perplexity_perplexity_ai": 1,
       "x_petergyang": 3,
-      "x_rauchg": 2,
-      "x_sama": 1,
+      "x_rauchg": 3,
       "x_swyx": 3,
-      "x_zarazhangrui": 1,
-      "youtube_ai": 8,
+      "x_thenanyu": 1,
+      "x_thsottiaux": 1,
+      "youtube_ai": 9,
+      "zed": 1,
       "zh_podcast_guigu101": 1,
-      "zhidx": 8,
-      "zvi_mowshowitz": 3
+      "zhidx": 20,
+      "zvi_mowshowitz": 3,
+      "zyphra_research": 1
     }
   },
   "provenance": {
     "pipeline_version": "tie-0.2.0",
     "config_hash": "d1b16d6d4b7cca53",
-    "prompt_hash": "78c29c8c5886c4e7"
+    "prompt_hash": "25c8611752347663"
   },
   "insights": [
     {
-      "text": "Agent usability depends on process interfaces: traces, approvals and recovery for long tasks are starting to determine whether users dare to hand over tasks",
+      "text": "Agent products need to plan for replaceable models: multi-model calls and asynchronous tools have appeared together, and runtime design will affect the experience and cost of long tasks",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "Safety prompts will take up interaction space: interventions in high-risk conversations are entering the session itself, and subsequent user behavior needs validation",
       "refs": [
         2
       ]
     },
     {
-      "text": "The cost threshold for real-time voice is falling: lightweight open-source ASR increases self-hosting options, and live products can recalculate latency and data boundaries",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "text": "The tool ecosystem is still expanding: agent frameworks and interface components are seeing updates at multiple points, and product teams need to watch for integration complexity",
+      "text": "The agent integration surface continues to expand: there are more signals around plugins and connectors, and products need to control context and tool permissions",
       "refs": []
     }
   ],
   "since_last": [
-    "Agent products bringing the execution process into the user interface has faded from this issue's trends.",
-    "1 day remains until Tidal's ban on fully AI-generated music.",
-    "LMArena (Chatbot Arena) Elo benchmark: Claude Opus 4.6 (Fast) 1500 → Gemini 4 Carbon 1539"
+    "4 earlier topics have left the list this issue.",
+    "22 days remain until the Anthropic vulnerability disclosure deadline."
   ],
   "countdowns": [
-    {
-      "title": "Tidal ban on fully AI-generated music",
-      "kind": "Policy",
-      "effective_date": "2026-12-09",
-      "days_left": 1,
-      "description": "Tidal will ban fully AI-generated music on December 9; reports also say AI-assisted creation remains acceptable. Source",
-      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
-    },
     {
       "title": "Anthropic vulnerability disclosure deadline",
       "kind": "Policy",
       "effective_date": "2027-01-01",
-      "days_left": 24,
-      "description": "The disclosure window for high-risk and critical vulnerabilities is shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "days_left": 22,
+      "description": "The disclosure window for high-severity and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
     },
     {
-      "title": "Implementation of mandatory national standards for L3/L4",
+      "title": "Implementation of mandatory national standard for L3/L4",
       "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 205,
-      "description": "Safety requirements for intelligent connected vehicle L3/L4 autonomous driving systems are recommended for implementation from July 1, 2027, covering Safety Case, human-machine handover and risk response requirements. Source",
+      "days_left": 203,
+      "description": "The safety requirements for intelligent connected vehicle L3/L4 autonomous driving systems are proposed to take effect from July 1, 2027, covering Safety Case, human-machine handover and risk handling requirements. Source",
       "url": "https://www.ithome.com/0/966/272.htm"
     },
     {
       "title": "Implementation of China's L3/L4 national safety standard",
       "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 205,
-      "description": "The mandatory national standard \"Safety Requirements for Automated Driving Systems of Intelligent Connected Vehicles\" is proposed to take effect on July 1, 2027, and related autonomous driving products need to prepare for safety market access and compliance validation. Source",
+      "days_left": 203,
+      "description": "The mandatory national standard, \"Safety Requirements for Automated Driving Systems of Intelligent Connected Vehicles,\" is proposed to take effect from July 1, 2027. Relevant autonomous driving products need to prepare for safety market access and compliance verification. Source",
       "url": "https://www.ithome.com/0/985/665.htm"
     },
     {
       "title": "EU AI Act high-risk rules",
       "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 359,
-      "description": "The first clearly defined application date for high-risk rules. Source",
+      "days_left": 357,
+      "description": "The first clear applicability date for high-risk rules. Source",
       "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
     },
     {
       "title": "New deadline for EU high-risk AI obligations",
       "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 359,
-      "description": "The applicable date for related obligations for standalone high-risk AI systems is described as December 2, 2027. Source",
+      "days_left": 357,
+      "description": "The applicability date for relevant obligations for standalone high-risk AI systems is described as December 2, 2027. Source",
       "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
     }
   ],
-  "leaderboard": [
-    {
-      "benchmark": "LMArena (Chatbot Arena) Elo benchmark",
-      "from": "Claude Opus 4.6 (Fast) 1500",
-      "to": "Gemini 4 Carbon 1539",
-      "url": "https://metatext.io/benchmarks/lmarena-elo"
-    }
-  ],
+  "leaderboard": [],
   "sections": {
     "pricing": [
       {
-        "title": "Brazil Bets on Building Its Own AI Capabilities",
-        "note": "Watch investment in local AI compute capacity in Brazil",
-        "source": "ieee_spectrum_ai",
-        "why": "",
-        "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms"
-      },
-      {
-        "title": "或波及1.5万人！AI掀起SaaS裁员风暴",
-        "note": "Track AI-driven SaaS valuation declines and layoffs",
+        "title": "实测Nano Banana 3：真“杀死”PS了！连图层都能拆",
+        "note": "Assess image editing costs and PS replacement potential",
         "source": "zhidx",
         "why": "",
-        "url": "https://zhidx.com/p/616396.html"
+        "url": "https://zhidx.com/p/618588.html"
       },
       {
-        "title": "SubQ Savant",
-        "note": "Assess the cost advantages of long-context models",
-        "source": "producthunt_ai",
+        "title": "Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打",
+        "note": "Use half-price small models to reduce per-task costs",
+        "source": "zhidx",
         "why": "",
-        "url": "https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "url": "https://zhidx.com/p/618654.html"
       },
       {
-        "title": "dl.new",
-        "note": "Replace per-token pricing with weekly fee caps",
-        "source": "producthunt_ai",
+        "title": "中信证券：食品饮料子板块成本压力分化，关注龙头盈利韧性",
+        "note": "Track room for price increases amid rising raw material costs",
+        "source": "kr36_ai",
         "why": "",
-        "url": "https://www.producthunt.com/products/dl-new?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "url": "https://36kr.com/newsflashes/4105670164661764?f=rss"
       },
       {
-        "title": "AI News: One of the Wildest Weeks of the Year",
-        "note": "Check this week's AI price and quota changes",
-        "source": "youtube_ai",
+        "title": "DeepSeek新模型传闻持续发酵 降价幅度与参数规模成焦点 - AI资讯正文与深度分析 | AIB…",
+        "note": "Watch whether the rumored half-price API is launched",
+        "source": "Aibase",
         "why": "",
-        "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+        "url": "https://news.aibase.com/zh/flash/960669730398956822"
+      },
+      {
+        "title": "消费级扫雪机器人获近2亿元融资，年营收数亿，商用款产品2027年上市｜硬氪首发",
+        "note": "Assess the pace of capacity expansion after financing",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4102356522059265?f=rss"
       }
     ],
     "media": [
       {
-        "title": "A web app for running live transcription through C…",
-        "note": "Generate a real-time speech-to-text web application",
-        "source": "simon_willison",
+        "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "note": "Generate, understand and edit audio across the full workflow",
+        "source": "qbitai",
         "why": "",
-        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        "url": "https://www.qbitai.com/2026/12/516116.html"
       },
       {
-        "title": "Investor Marc Ganzi blasts Germany's 50 percent re…",
-        "note": "Estimate the data center power shortfall",
-        "source": "the_decoder",
-        "why": "",
-        "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/"
-      },
-      {
-        "title": "EIDORA: The Embedding Space Explorer for Collectio…",
-        "note": "Visually explore vector embedding space",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Inte…",
+        "note": "Open-source framework and data for real-time voice agents",
         "source": "arxiv",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.07877v1"
+        "url": "https://arxiv.org/abs/2612.13684v1"
       },
       {
-        "title": "Suno wants to redefine what counts as AI-generated…",
-        "note": "Label the degree of AI involvement in music creation",
-        "source": "techcrunch_ai",
-        "why": "",
-        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-      },
-      {
-        "title": "Automating CI/CD and AgentOps for BigQuery data ag…",
-        "note": "Automatically deploy BigQuery data agents",
-        "source": "google_cloud_ai_blog",
-        "why": "",
-        "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"
-      }
-    ],
-    "incidents": [
-      {
-        "title": "Burj Khalifa builder bets on AI agents and warns l…",
-        "note": "Watch for loss of control in agent interviews and audits",
-        "source": "the_decoder",
-        "why": "",
-        "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
-      },
-      {
-        "title": "G42 CEO Peng Xiao warns global AI rules will arriv…",
-        "note": "Prevent safety incidents caused by autonomous AI",
-        "source": "the_decoder",
-        "why": "",
-        "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/"
-      },
-      {
-        "title": "AOPSI: Assisted On-Policy Self-Improvement for Wor…",
-        "note": "Correct deviations in robot closed-loop actions",
+        "title": "Program2Video: Visual Programs as a Unified Vocabu…",
+        "note": "Use visual programs to precisely control video generation",
         "source": "arxiv",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.07980v1"
+        "url": "https://arxiv.org/abs/2612.13678v1"
       },
       {
-        "title": "AI Agents Can Self-Govern",
-        "note": "Guard against coordinated malicious activity by groups of agents",
+        "title": "FORGE-Bench: Factory-Oriented Reasoning and Genera…",
+        "note": "Evaluate reasoning-based generation capabilities for industrial video",
         "source": "arxiv",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.07908v1"
+        "url": "https://arxiv.org/abs/2612.13637v1"
       },
       {
-        "title": "Distributionally Robust Quantum Kernel Learning un…",
-        "note": "Reduce distribution shift in quantum core identification",
-        "source": "arxiv",
+        "title": "New Data Center Demos an Energy-Saving Mode",
+        "note": "Allow data centers to adjust loads based on grid demand",
+        "source": "ieee_spectrum_ai",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.07891v1"
+        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
       }
     ],
     "tools": [
       {
-        "title": "code-yeongyu/oh-my-openagent",
-        "note": "Batch-orchestrate graph engineering with keywords",
+        "title": "thedotmack/claude-mem",
+        "note": "Save and inject agent memory across sessions",
         "source": "github_claude_skills",
-        "why": "GitHub topic:claude-skills starred repository (71,356 ⭐), matches your interests in \"agent / code / prompt\" · View",
-        "url": "https://github.com/code-yeongyu/oh-my-openagent"
+        "why": "GitHub topic:claude-skills featured repository (122,382 ⭐), matches your interests in \"agent / claude / code\" · View",
+        "url": "https://github.com/thedotmack/claude-mem"
       },
       {
-        "title": "Shashwat-19/build-your-own-ai",
-        "note": "Build LLMs and agents hands-on from scratch",
-        "source": "github_awesome_llm",
-        "why": "GitHub topic:awesome-llm early stage (0 ⭐), matches your interests in \"agent / agents / llm\" · View",
-        "url": "https://github.com/Shashwat-19/build-your-own-ai"
-      },
-      {
-        "title": "tt-a1i/archify",
-        "note": "Turn codebases into interactive architecture diagrams",
+        "title": "google/elephant-goldfish-model",
+        "note": "Use agents to design and review software plans",
         "source": "github_claude_skills",
-        "why": "GitHub topic:claude-skills starred repository (105,448 ⭐), matches your interests in \"agent / claude / code\" · View",
-        "url": "https://github.com/tt-a1i/archify"
+        "why": "GitHub topic:claude-skills featured repository (26,411 ⭐), matches your interests in \"agent / agents / model\" · View",
+        "url": "https://github.com/google/elephant-goldfish-model"
       },
       {
-        "title": "OpenPencil",
-        "note": "Edit fig files and export front-end components",
-        "source": "producthunt_ai",
-        "why": "Product Hunt AI selection · 193 votes · 10 comments, matches your interests in \"agent / claude / code\" · View",
-        "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "title": "paperclipai/paperclip",
+        "note": "Manage multiple agents at work in one place",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (120,740 ⭐), matches your interests in \"agent / agents\" · View",
+        "url": "https://github.com/paperclipai/paperclip"
       },
       {
-        "title": "Motn 2.0",
-        "note": "Generate and edit video ads on a canvas with prompts",
+        "title": "Switch AI",
+        "note": "Connect AI agents to team chat collaboration",
         "source": "producthunt_ai",
-        "why": "Product Hunt AI selection · 114 votes · 21 comments, matches your interests in \"agent / chat / claude\" · View",
-        "url": "https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI featured · 260 votes · 40 comments, matches your interests in \"agent / agents / claude\" · View",
+        "url": "https://www.producthunt.com/products/switch-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Lenz",
+        "note": "Check AI text facts and citations before publication",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI featured · 264 votes · 64 comments, matches your interests in \"chat / claude / ide\" · View",
+        "url": "https://www.producthunt.com/products/lenz-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "How Metaview hit 90% AI adoption company-wide | Ni…",
+        "note": "Use coding assistants and Slack agents to increase adoption",
+        "source": "lennys_newsletter",
+        "why": "",
+        "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"
+      },
+      {
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Inte…",
+        "note": "Open-source framework and data for real-time voice agents",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.13684v1"
+      },
+      {
+        "title": "Bringing context to Gemini agent: Introducing 20+…",
+        "note": "Connect enterprise context to Gemini agents",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/"
+      },
+      {
+        "title": "flohoeller/affectui",
+        "note": "Use React components to display agent execution",
+        "source": "github_trending",
+        "why": "",
+        "url": "https://github.com/flohoeller/affectui"
+      },
+      {
+        "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO o…",
+        "note": "Let agents procure API services based on outcomes",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/apify/"
       }
     ]
   },
   "sections_missing": [
-    "frameworks"
+    "leaderboard",
+    "incidents"
   ],
   "source_flags": [
-    "evidence_rewritten:GLOBAL_2-49bf07c031678100",
-    "evidence_rewritten:GLOBAL_2-98ba8e116f0b5b28",
-    "evidence_rewritten:GLOBAL_2-0c5c2f64b9bfa83c",
-    "evidence_rewritten:GLOBAL_2-16ce45cbf2f88ce3"
+    "evidence_rewritten:GLOBAL_2-15c90a53e5cce5b2",
+    "evidence_rewritten:GLOBAL_2-2ea619094f9bfd4a",
+    "evidence_rewritten:GLOBAL_2-e578be7e395422c3",
+    "critic_missed:cluster-d5ac347e65017f12",
+    "critic_missed:cluster-2adcf1a5687aeb7c"
   ],
   "caveats": [],
   "license": "MIT",

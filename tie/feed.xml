@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Mon, 07 Dec 2026 17:00:29 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:00:28 -0800</lastBuildDate>
+    <item>
+      <title>Agent runtimes add multi-model routing and asynchronous tools</title>
+      <link>https://aaronzhang.ai/tie/2026-12-09</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:28 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Agent products need to plan for replaceable models: multi-model calls and asynchronous tools have appeared together, and runtime design will affect the experience and cost of long tasks&lt;/li&gt;&lt;li&gt;Safety prompts will take up interaction space: interventions in high-risk conversations are entering the session itself, and subsequent user behavior needs validation&lt;/li&gt;&lt;li&gt;The agent integration surface continues to expand: there are more signals around plugins and connectors, and products need to control context and tool permissions&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>AI cryptography discoveries drive post-quantum migration</title>
       <link>https://aaronzhang.ai/tie/2026-12-07</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-28</guid>
       <pubDate>Wed, 28 Oct 2026 17:00:28 -0700</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Model replacement frequency rises: new model revenue cycles are compressed, and products need to make model routing and regression testing routine capabilities&lt;/li&gt;&lt;li&gt;Agents first take workflow entry points: permissions, handoffs, and human review determine whether agents can enter high-value tasks&lt;/li&gt;&lt;li&gt;The price war continues to spread: 5 pricing and cost signals have appeared, and cost per task should inform feature trade-offs&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Genie 4 advances real-time controllable world models</title>
-      <link>https://aaronzhang.ai/tie/2026-10-27</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 17:00:25 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Interactive worlds are becoming measurable: competition among world models will come down to controllable duration and task completion rate, rather than single-frame image quality&lt;/li&gt;&lt;li&gt;AI entry points are being embedded in existing tools: productivity suites and enterprise applications are both connecting conversation and execution to existing workflows&lt;/li&gt;&lt;li&gt;More audio and video models are becoming available: voice and multimodal capabilities can serve as candidate components for live interactive features&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
