@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-11",
+  "executed_at": "2026-12-12T01:00:24.553267Z",
+  "run_id": "2026-12-09-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-09T12:00:24.553230+11:00",
+    "to": "2026-12-12T12:00:24.553230+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-12T12:00:24.553230+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "1a1ead9d0a2114c7",
+      "run_trend_id": "GLOBAL_20261212_MODEL_RELEASES_GPT63_ASTRA",
+      "name": "OpenAI releases GPT-6.3 Astra and persistent task mode",
+      "category": "model_releases",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "accelerating",
+      "impact_level": "high",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "OpenAI has launched GPT-6.3 Astra and expanded availability across ChatGPT, Codex, and the API. Independent reports focus on native audio and video processing and sustained task execution.",
+      "attention_driver": "Long-duration autonomous execution and native multimodal capabilities are being brought to product entry points at the same time.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "claim": "Supports OpenAI's official release of GPT-6.3 Astra.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
+          "quote": "It processes audio and video directly without",
+          "claim": "Supports the model's addition of direct audio and video processing and long-duration continuous operation.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://x.com/arena/status/2131467704590856192",
+          "quote": "GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测",
+          "claim": "Supports that third-party agent evaluation channels have begun accepting the model.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-11T19:00:00Z",
+      "last_signal_update": "2026-12-12T00:02:00Z",
+      "so_what": "Within two weeks, teams should stress-test completion rates, cost ceilings, and human handoff points for persistent execution using real long-running workflows. Audio and video inputs can reduce preprocessing steps, but latency, failure recovery, and permission boundaries need separate validation before launch."
+    },
+    {
+      "canonical_id": "7b9cef80d2022bb8",
+      "run_trend_id": "GLOBAL_20261212_SAFETY_AND_GOVERNANCE_SYNTHID_C2PA_VERIFY",
+      "name": "Google expands SynthID and C2PA content verification",
+      "category": "safety_and_governance",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Google has updated SynthID Detector to check C2PA content credentials and launched the Verify AI API.",
+      "attention_driver": "Provenance labeling and verification capabilities for generated content are entering product integrations as detection services.",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+          "quote": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+          "claim": "Supports Google's expansion of C2PA checks in SynthID Detector and release of the Verify AI API.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "claim": "Supports that the update has been confirmed by external media.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-10T17:00:00Z",
+      "last_signal_update": "2026-12-11T23:13:05Z",
+      "so_what": "Products for user-generated content, media, or review workflows should reserve space for reading provenance credentials and displaying verification results. A verification match does not equal a judgment of authenticity, and the interface needs to explain coverage and what missing credentials mean."
+    },
+    {
+      "canonical_id": "a1aca74b491d3c59",
+      "run_trend_id": "GLOBAL_20261212_ENTERPRISE_DEPLOYMENT_CLAUDE_DUET",
+      "name": "Claude Duet opens its proactive work agent in more than 150 countries",
+      "category": "enterprise_deployment",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "Claude Duet reportedly removed its waitlist and expanded to more than 150 countries. It is positioned as an agent that can proactively advance work and coordinate Claude Code.",
+      "attention_driver": "Work agents that report back after being delegated tasks are beginning to compete as globally available products.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+          "quote": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 count",
+          "claim": "Supports that Claude Duet removed its waitlist and expanded its global availability.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://qbitai.com/2026/12/516515.html",
+          "quote": "Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+          "claim": "Supports its primary product claims of being a proactive work agent and coordinating with development tools.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://x.com/bcherny/status/2131105499487887415",
+          "quote": "by the time I’m back Claude either has a working PR",
+          "claim": "Supports that market discussion is focused on expectations for the experience of asynchronously completing development tasks.",
+          "source_tier": "attention",
+          "used_for": "sentiment"
+        }
+      ],
+      "first_detected": "2026-12-10T19:15:19Z",
+      "last_signal_update": "2026-12-11T11:21:59Z",
+      "so_what": "Products should break asynchronous delegation into reviewable plans, execution status, and deliverables, rather than only adding a chat entry point. Value measurement should prioritize rework rates after task completion and human approval time."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "e8fc40816836d9b3",
+      "run_trend_id": "GLOBAL_20261212_REGIONAL_AND_GEOPOLITICAL_NVIDIA_COMPLIANCE_MODEL",
+      "name": "NVIDIA chip flow controls raise discussion of cloud system ownership changes",
+      "category": "regional_and_geopolitical",
+      "primary_region": "美国",
+      "secondary_regions": [
+        "中国",
+        "全球"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "low",
+      "confidence_level": "medium",
+      "summary": "Multiple media outlets report that NVIDIA is considering retaining ownership of cloud systems because of the risk of advanced systems being diverted. Congressional inquiries and compliance pressure are increasing at the same time.",
+      "attention_driver": "Export control risks may change arrangements for the delivery, usage rights, and regional availability of advanced computing capacity.",
+      "evidence": [
+        {
+          "url": "https://wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
+          "quote": "Nvidia would stop selling advanced AI systems outright to certain customers",
+          "claim": "Supports that NVIDIA may adjust how it directly sells advanced AI systems.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+          "quote": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "claim": "Supports that chip diversion has entered NVIDIA's external response agenda.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "claim": "Supports reports that retaining ownership of cloud systems is a measure to reduce diversion risk.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-09T21:15:28Z",
+      "last_signal_update": "2026-12-11T00:55:42Z",
+      "so_what": "Products that depend on controlled computing capacity should review regional deployment, vendor termination clauses, and alternative capacity. They should not treat a single hardware channel as fixed supply. In the short term, access conditions and contract structures are more worth watching than unverified price judgments."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 80,
+    "signals_raw": 581,
+    "signals_accepted": 563,
+    "clusters_total": null,
+    "clusters_synthesized": null,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 2,
+      "anthropic": 3,
+      "apple": 3,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_no_priors": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "apple_podcasts_the_mad_podcast_with_matt_turck": 1,
+      "ars_technica_ai": 3,
+      "arxiv": 20,
+      "astral_codex_ten": 3,
+      "brave_search_ai": 105,
+      "crunchbase_news": 9,
+      "deepmind": 3,
+      "eetimes": 10,
+      "exponential_view": 1,
+      "github": 12,
+      "github_awesome_claude": 2,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 13,
+      "github_cursor_rules": 5,
+      "google": 15,
+      "hn": 16,
+      "huggingface_blog": 10,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 3,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 1,
+      "kr36_ai": 20,
+      "latent_space": 4,
+      "lennys_newsletter": 2,
+      "meta": 7,
+      "meta_ai_research_blog": 1,
+      "microsoft": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 3,
+      "nextplatform": 3,
+      "not_boring": 1,
+      "nvidia": 1,
+      "openai": 10,
+      "platformer": 1,
+      "pragmatic_engineer": 2,
+      "producthunt": 20,
+      "pytorch_blog": 3,
+      "qbitai": 10,
+      "rundown_ai": 3,
+      "semianalysis": 1,
+      "sensetime": 1,
+      "sequoia_blog": 1,
+      "servethehome": 3,
+      "simon_willison": 13,
+      "stratechery": 4,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 1,
+      "the_decoder": 10,
+      "thinking_machines_lab_news": 1,
+      "tldr_ai": 2,
+      "unknown": 1,
+      "verge_ai": 10,
+      "wired_ai": 10,
+      "x_ado_kukic_anthropic_claude_code_adocomplete": 2,
+      "x_amasad": 3,
+      "x_arena_arena": 1,
+      "x_bcherny": 1,
+      "x_joshwoodward": 3,
+      "x_openai_developers_openaidevs": 3,
+      "x_openai_openai": 2,
+      "x_openclaw_openclaw": 1,
+      "x_openrouter_openrouter": 1,
+      "x_petergyang": 3,
+      "x_rauchg": 2,
+      "x_realmadhuguru": 1,
+      "x_swyx": 3,
+      "x_thenanyu": 2,
+      "x_thsottiaux": 2,
+      "youtube_ai": 11,
+      "zhidx": 20,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d1b16d6d4b7cca53",
+    "prompt_hash": ""
+  },
+  "insights": [],
+  "since_last": [],
+  "countdowns": [],
+  "leaderboard": [],
+  "sections": {},
+  "sections_missing": [
+    "insights",
+    "since_last",
+    "countdowns",
+    "leaderboard",
+    "pricing",
+    "media",
+    "incidents",
+    "tools",
+    "frameworks"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-26c81001edfea3e4",
+    "evidence_rewritten:GLOBAL_2-0fa1ed29ebe10638",
+    "evidence_rewritten:GLOBAL_2-cd0540e882b4ed6e",
+    "evidence_rewritten:b427ff91-45591f9e1c63cff2",
+    "critic_missed:cluster-3247fd4a5fda3b8f",
+    "critic_missed:cluster-7762330bf937af87",
+    "risk:regulatory_political:GLOBAL_2-5aac7161a1fe933f",
+    "llm_call_failed"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}

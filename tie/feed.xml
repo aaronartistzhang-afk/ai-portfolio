@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Thu, 10 Dec 2026 17:00:26 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:00:24 -0800</lastBuildDate>
+    <item>
+      <title>OpenAI releases GPT-6.3 Astra and persistent task mode</title>
+      <link>https://aaronzhang.ai/tie/2026-12-11</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:24 -0800</pubDate>
+      <description>OpenAI has launched GPT-6.3 Astra and expanded availability across ChatGPT, Codex, and the API. Independent reports focus on native audio and video processing and sustained task execution.</description>
+    </item>
     <item>
       <title>NVIDIA strengthens control over chip flows by retaining ownership of cloud systems</title>
       <link>https://aaronzhang.ai/tie/2026-12-10</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-30</guid>
       <pubDate>Fri, 30 Oct 2026 17:00:27 -0700</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Plugin trust becomes a procurement threshold: once external tools can execute, signatures, permissions and auditing affect enterprise deployment scope&lt;/li&gt;&lt;li&gt;Ranking leadership is insufficient to decide routing: new models should enter selection based on success rates and costs for long-chain tool tasks&lt;/li&gt;&lt;li&gt;Agent toolchains continue to expand: orchestration and the MCP ecosystem have new signals, and products need to reserve interfaces for tool governance&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Gemini brings file generation and editing into conversations</title>
-      <link>https://aaronzhang.ai/tie/2026-10-29</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 17:00:17 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Assistant editing flows are getting longer: conversational products are taking on post-generation preview, revision and rollback, so completion rates are more worth tracking than single outputs&lt;/li&gt;&lt;li&gt;Interactive simulations need separate acceptance testing: a world model&amp;#x27;s state continuity and response to operations cannot be replaced by static video quality&lt;/li&gt;&lt;li&gt;Voice interaction supply is growing: 5 new signals are concentrated in streaming transcription, voice cloning and speech models&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
