@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>AI Daily — 2026-12-14</title>
+<meta name="description" content="Google has released Gemini agents with persistent conversations, proactive reminders and multi-task delegation, and has made new Gemini Live capabilities availa">
+<link rel="canonical" href="https://aaronzhang.ai/tie/2026-12-14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aaronzhang.ai">
+<meta property="og:title" content="AI Daily — 2026-12-14">
+<meta property="og:description" content="Google has released Gemini agents with persistent conversations, proactive reminders and multi-task delegation, and has made new Gemini Live capabilities availa">
+<meta property="og:url" content="https://aaronzhang.ai/tie/2026-12-14">
+<meta property="og:image" content="https://aaronzhang.ai/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aaronzhang42">
+<meta name="twitter:creator" content="@aaronzhang42">
+<link rel="alternate" type="application/rss+xml" title="AI Daily" href="https://aaronzhang.ai/tie/feed.xml">
+<link rel="stylesheet" href="/tie/tie.css">
+</head>
+<body>
+<main>
+
+  <header class="site">
+    <a class="name" href="/">
+      <svg width="21" height="21" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+        <path d="M94.5 36.5C82.8 22.5 61.6 18.2 44.8 27.5C25.2 38.3 18.1 63 28.9 82.6C39.7 102.2 64.4 109.3 84 98.5C94.6 92.7 101.4 82.9 103.4 72.1" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="64" cy="64" r="13.5" fill="currentColor"/><circle cx="93.1" cy="34.9" r="8.5" fill="currentColor"/><circle cx="31.7" cy="87" r="8.5" fill="currentColor"/>
+        <circle cx="64" cy="64" r="31" stroke="currentColor" stroke-opacity="0.18" stroke-width="2"/>
+      </svg>
+      Aaron Zhang
+    </a>
+    <a href="/#writing">Writing</a>
+    <details class="menu">
+      <summary>AI Daily</summary>
+      <div class="menupanel">
+        <a href="/tie/?from=menu"><b>Today's issue</b><span>The three trends published this US weekday</span></a>
+        <a href="/tie/archive?from=menu"><b>Archive</b><span>Every issue so far, quiet days included</span></a>
+        <a href="/tie/how-it-works?from=menu"><b>How it works</b><span>How the sources become three trends, in two pictures</span></a>
+        <a href="/tie/sources?from=menu"><b>What it reads</b><span>Every source and how much weight it carries</span></a>
+        <a href="/tie/data?from=menu"><b>Get it as data</b><span>A JSON file per issue. No key, no rate limit</span></a>
+        <a href="/tie/terms?from=menu"><b>Licence</b><span>MIT, and what that lets you do with the data</span></a>
+      </div>
+    </details>
+    <a href="/deck/?from=nav">Talk</a>
+    <a href="/about/">About</a>
+  </header>
+
+  <div class="tiegrid">
+  <article class="tie">
+    <p class="crumb"><a href="/tie/">AI Daily</a><span class="sep">/</span><a href="/tie/archive">Archive</a><span class="sep">/</span><span class="here">Issue</span> <span class="sep">&middot;</span> 2026-12-14</p>
+    <h1>AI Daily</h1>
+    <p class="dek">Three trends a day, each bound to a quoted source. Machine-produced over
+    93 sources; nothing hand-picked. <a href="/tie/how-it-works">How it works</a>.</p>
+
+    <p class="runbar"><span class="live"></span> <b>~3 min read</b>
+      &middot; covering 11&ndash;14 December &middot; updated weekdays, 17:10 Pacific</p>
+
+    <div class="ribbon">
+      <p><span class="lbl">Deadlines</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener"><b>17d</b> Anthropic vulnerability disclosure deadline</a> <span class="sep">·</span> <a href="https://www.ithome.com/0/966/272.htm" rel="nofollow noopener"><b>198d</b> Implementation of mandatory national standards for L3/L4</a> <span class="sep">·</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener"><b>198d</b> Implementation of China&#x27;s L3/L4 safety national standard</a> <a class="more" href="#deadlines">see all 5 &rarr;</a></p>
+    </div>
+
+    <section class="lead">
+      <h2 id="the-read">The read</h2>
+      <ul>
+        <li>Assistants have action capabilities by default: free access is beginning to cover persistent context and task delegation, and product differentiation will rest on execution reliability and the takeover experience <a class="xref" href="#t1">#1</a></li>
+        <li>Tool concurrency must be tested by task: whether parallel calls shorten completion time depends on failure recovery and call costs <a class="xref" href="#t2">#2</a></li>
+        <li>Voice features must clear the privacy threshold first: release timing for audio collection and summarization features is constrained by consent and data processing design </li>
+      </ul>
+    </section>
+
+    <p class="counts"><b>1</b> major &middot; <b>2</b> watch
+      &middot; <b>0</b> monitoring</p>
+
+    <article class="trend major" id="t1">
+      <p class="rank"><span class="tag">#1 MAJOR</span> <span>Agents and tooling</span></p>
+      <h2 id="gemini-launches-free-proactive-agents">Gemini launches free proactive agents</h2>
+      <p class="stage"><b>High impact</b>
+        <span>·</span> <span>Well sourced &mdash; 1 company, 1 independent, 1 press</span></p>
+      <p class="body">Google has released Gemini agents with persistent conversations, proactive reminders and multi-task delegation, and has made new Gemini Live capabilities available for free.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Over the next two weeks, review assistant task authorization, progress visibility and user takeover design. Free access will push differentiation pressure toward reliable execution and retention rather than one-off Q&amp;A.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
+          <span class="used">· it happened</span>
+          <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent" rel="nofollow noopener">blog.google</a></p>
+        <p class="quote">&ldquo;Gemini capabilities rendering&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· why it matters</span>
+          <a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;Google is turning Gemini into an everyday assistant that can act on its own.&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it&#x27;s spreading</span>
+          <a href="https://x.com/GeminiApp/status/2132522045238051174" rel="nofollow noopener">x.com</a></p>
+        <p class="quote">&ldquo;支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t2">
+      <p class="rank"><span class="tag">#2 WATCH</span> <span>Open source releases</span></p>
+      <h2 id="deepseek-v41-flash-expands-parallel-tool-calling">DeepSeek V4.1-Flash expands parallel tool calling</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 1 independent, 2 press</span></p>
+      <p class="body">DeepSeek V4.1-Flash-1214 has been released, with an emphasis on parallel tool calling, expanded computer control and training across NVIDIA and Ascend.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Include it in task-level evaluations, focusing on completion time, failure recovery and total call costs after tool concurrency. The multi-hardware training claim is worth tracking as a supply resilience signal, but is not yet sufficient to replace testing.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;parallel tool calls and expanded computer control&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it&#x27;s spreading</span>
+          <a href="https://api-docs.deepseek.com/news/news260910" rel="nofollow noopener">api-docs.deepseek.com</a></p>
+        <p class="quote">&ldquo;DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· why it matters</span>
+          <a href="https://post.smzdm.com/p/a26qqrnq" rel="nofollow noopener">post.smzdm.com</a></p>
+        <p class="quote">&ldquo;&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t3">
+      <p class="rank"><span class="tag">#3 WATCH</span> <span>Safety &amp; governance</span></p>
+      <h2 id="apple-delays-two-audio-intelligence-features-over-privacy-concerns">Apple delays two audio intelligence features over privacy concerns</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 2 press, 1 slow lane</span></p>
+      <p class="body">Apple has delayed Siri Recap and Live Rewind for Apple Watch while continuing to expand Siri AI.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Products involving ambient audio, health or private content should make local processing, explicit consent and revocable records release requirements. Meeting feature performance targets does not mean the scope of collection can be expanded directly.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update" rel="nofollow noopener">techcrunch.com</a></p>
+        <p class="quote">&ldquo;Apple says it’s continuing to refine its Audio Intelligence features&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· why it matters</span>
+          <a href="https://404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy" rel="nofollow noopener">404media.co</a></p>
+        <p class="quote">&ldquo;Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能&rdquo;</p>
+      </div>
+      <div class="ev t4">
+        <p class="ev-h"><span class="tier">Slow lane</span>
+          <span class="used">· it&#x27;s spreading</span>
+          <a href="https://apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates" rel="nofollow noopener">apple.com</a></p>
+        <p class="quote">&ldquo;&rdquo;</p>
+      </div>
+      </details>
+    </article>
+
+
+    <section class="mod">
+      <h3 id="since-last-issue">Since last issue</h3>
+      <ul class="bullets">
+        <li>OpenAI&#x27;s release of GPT-6.3 Astra and persistent task mode has dropped out of this issue&#x27;s focus.</li>
+        <li>Anthropic vulnerability disclosure deadline has 17 days remaining.</li>
+      </ul>
+    </section>
+
+
+    <section class="also">
+      <h3 id="also-worth-knowing">Also worth knowing &middot; 25</h3>
+      <p class="sub">Everything else that made the cut today but was not big enough to lead.
+      Grouped by desk, open only what you need.</p>
+      <details class="cat" id="deadlines">
+        <summary><span class="cname">Deadlines ahead</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><span class="dd">17d</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener">Anthropic vulnerability disclosure deadline</a> &middot; 2027-01-01</p><p class="n">The disclosure window for high-risk and critical vulnerabilities is shortened to 30 days, applying to vulnerabilities reported on or after that date. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">198d</span> <a href="https://www.ithome.com/0/966/272.htm" rel="nofollow noopener">Implementation of mandatory national standards for L3/L4</a> &middot; 2027-07-01</p><p class="n">Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are recommended to take effect from July 1, 2027, covering Safety Case, human-machine han</p></div>
+        <div class="r"><p class="t"><span class="dd">198d</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener">Implementation of China&#x27;s L3/L4 safety national standard</a> &middot; 2027-07-01</p><p class="n">The mandatory national standard, &quot;Intelligent Connected Vehicles, Safety Requirements for Autonomous Driving Systems,&quot; is planned to take effect on July 1, 2027. Related autonomous</p></div>
+        <div class="r"><p class="t"><span class="dd">352d</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener">EU AI Act high-risk rules</a> &middot; 2027-12-02</p><p class="n">The first clear applicability date for high-risk rules. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">352d</span> <a href="https://elevateconsult.com/insights/digital-omnibus-ai-act/" rel="nofollow noopener">New deadline for EU high-risk AI obligations</a> &middot; 2027-12-02</p><p class="n">The applicable date for obligations related to standalone high-risk AI systems is described as December 2, 2027. Source</p></div>
+        </div>
+      </details>
+      <details class="cat" id="pricing">
+        <summary><span class="cname">Pricing &amp; cost</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://zhidx.com/p/616305.html" rel="nofollow noopener">OpenAI手撕苹果大戏：挖走400员工，拉拢“果链”，在中国开公司</a></p><p class="n">Monitor the escalation of Apple&#x27;s OpenAI hardware lawsuit</p><p class="m">智东西 Zhidx</p></div>
+        <div class="r"><p class="t"><a href="https://36kr.com/newsflashes/4112761150064130?f=rss" rel="nofollow noopener">3D打印耗材消费量增长，乳酸产业链扩产卡位</a></p><p class="n">Track lactic acid spot prices rising to 11,500 per ton</p><p class="m">36Kr</p></div>
+        <div class="r"><p class="t"><a href="https://unsupervised-learning.simplecast.com/episodes/ep-99-whats-next-for-ai-training-data-synthetic-data-rl-owning-your-model-Fj2Lb8Ok" rel="nofollow noopener">Ep 99: What’s Next for AI Training Data: Synthetic…</a></p><p class="n">Assess the impact of data filtering on training costs</p><p class="m">Apple Podcasts Unsupervised Learning</p></div>
+        <div class="r"><p class="t"><a href="https://36kr.com/p/4111312497690112?f=rss" rel="nofollow noopener">8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple…</a></p><p class="n">Calculate the impact of the Audi A6L falling to 260,000</p><p class="m">36Kr</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Amazon Trainium3SR</a></p><p class="n">Assess the inference cost reduction potential of Trainium3SR</p><p class="m">Product Hunt · AI</p></div>
+        </div>
+      </details>
+      <details class="cat" id="media">
+        <summary><span class="cname">Audio, video &amp; speech</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://www.qbitai.com/2026/12/517036.html" rel="nofollow noopener">网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027</a></p><p class="n">Use a voice interface to help agents adapt to habits</p><p class="m">QbitAI 量子位</p></div>
+        <div class="r"><p class="t"><a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" rel="nofollow noopener">Apple says Siri Recap and Live Rewind won’t ship w…</a></p><p class="n">Pause plans for Siri audio intelligence features</p><p class="m">TechCrunch · AI</p></div>
+        <div class="r"><p class="t"><a href="https://x.com/Google/status/2132523568323870951" rel="nofollow noopener">Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言</a></p><p class="n">Use Gemini to turn screen content into spreadsheet documents</p><p class="m">X: Google</p></div>
+        <div class="r"><p class="t"><a href="https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration" rel="nofollow noopener">Suno 发布 v6.1 和 v6.1-wild 音乐模型</a></p><p class="n">Generate clearer vocals and long-song arrangements</p><p class="m">Suno: Blog（网页）</p></div>
+        <div class="r"><p class="t"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" rel="nofollow noopener">GPT-6.3 Astra is a beast at video creation and 3D…</a></p><p class="n">Generate 2D/3D animation and model assets</p><p class="m">Simon Willison</p></div>
+        </div>
+      </details>
+      <details class="cat" id="incidents">
+        <summary><span class="cname">Failures, incidents &amp; red-team</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://openai.com/business/customer-stories/ollive-ai-decisions-api" rel="nofollow noopener">Ollive AI keeps agents in check with the Decisions…</a></p><p class="n">Prevent insurance AI from producing non-compliant decisions</p><p class="m">OpenAI</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/basedrick/llm-gpu-price-tracker" rel="nofollow noopener">basedrick/llm-gpu-price-tracker</a></p><p class="n">Compare LLM APIs and spot GPUs in real time</p><p class="m">GitHub · topic:awesome-llm</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.18973v1" rel="nofollow noopener">TAME: Training-Free Approximate Multiplier Error C…</a></p><p class="n">Compensate for cumulative errors in approximate multipliers</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.18958v1" rel="nofollow noopener">Targeted Neuron Editing Reduces Group Performance…</a></p><p class="n">Correct group error gaps in risk models</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.18956v1" rel="nofollow noopener">Containing Rogue AI Swarms with Defender Agents</a></p><p class="n">Guard against coordinated intrusion by uncontrolled agent swarms</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        </div>
+      </details>
+      <details class="cat" id="tools">
+        <summary><span class="cname">Tools &amp; skills worth a look</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://github.com/basedrick/llm-gpu-price-tracker" rel="nofollow noopener">basedrick/llm-gpu-price-tracker</a></p><p class="n">Compare LLM APIs and spot GPUs in real time</p><p class="m">GitHub · topic:awesome-llm</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/coreyhaines31/marketingskills" rel="nofollow noopener">coreyhaines31/marketingskills</a></p><p class="n">Have agents perform SEO and conversion optimization</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/obsidianmd/obsidian-skills" rel="nofollow noopener">obsidianmd/obsidian-skills</a></p><p class="n">Have agents read and write an Obsidian knowledge base</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">PixVerse V7</a></p><p class="n">Quickly make videos with native audio</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">DFIRST</a></p><p class="n">Share Claude agents to collaborate on marketing</p><p class="m">Product Hunt · AI</p></div>
+        </div>
+      </details>
+    </section>
+
+    <p class="tiefoot">Read 441 stories across
+      93 sources today and published 3.
+      <a href="/tie/archive">Archive</a> &middot;
+      <a href="/tie/2026-12-14.json">This issue as data</a> &middot;
+      <a href="/tie/sources">What it reads</a></p>
+  </article>
+
+    <aside class="rail">
+      <h2>AI Daily</h2>
+      <nav>
+        <a href="/tie/">Today&#x27;s issue</a>
+        <a href="/tie/archive">Archive</a>
+        <a href="/tie/how-it-works">How it works</a>
+        <a href="/tie/sources">What it reads</a>
+        <a href="/tie/data">Get it as data</a>
+        <a href="/tie/terms">Licence</a>
+      </nav>
+      <h2>On this page</h2>
+      <nav class="toc">
+        <a href="#the-read">The read</a>
+        <a href="#gemini-launches-free-proactive-agents">Gemini launches free proactive agents</a>
+        <a href="#deepseek-v41-flash-expands-parallel-tool-calling">DeepSeek V4.1-Flash expands parallel tool calling</a>
+        <a href="#apple-delays-two-audio-intelligence-features-over-privacy-concerns">Apple delays two audio intelligence features over privacy concerns</a>
+        <a href="#since-last-issue">Since last issue</a>
+        <a href="#also-worth-knowing">Also worth knowing</a>
+      </nav>
+      <a class="back" href="/">&larr; aaronzhang.ai</a>
+    </aside>
+  </div>
+
+  <footer>
+    Aaron Zhang ·
+    <a href="/#writing">Writing</a> ·
+    <a href="/tie/">AI Daily</a> ·
+    <a href="/deck/">Talk</a> ·
+    <a href="/about/">About</a> ·
+    <a href="https://x.com/aaronzhang42">X</a> ·
+    <a href="https://github.com/aaronartistzhang-afk">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/aaronzhangai/">LinkedIn</a> ·
+    <a href="mailto:aaronartistzhang@gmail.com">Email</a> ·
+    <a href="/tie/feed.xml">RSS</a>
+  </footer>
+
+</main>
+<script>
+  // The menu is a <details>: it opens, closes and takes keyboard focus without
+  // this. All that is missing natively is click-away and Escape.
+  (function () {
+    var shut = function (skip) {
+      document.querySelectorAll('header.site .menu[open]').forEach(function (d) {
+        if (!skip || !d.contains(skip)) d.open = false;
+      });
+    };
+    document.addEventListener('click', function (e) { shut(e.target); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(null); });
+  })();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a693901685644241abd983662d731b5f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

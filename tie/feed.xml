@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Fri, 11 Dec 2026 17:00:24 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:00:27 -0800</lastBuildDate>
+    <item>
+      <title>Gemini launches free proactive agents</title>
+      <link>https://aaronzhang.ai/tie/2026-12-14</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:27 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Assistants have action capabilities by default: free access is beginning to cover persistent context and task delegation, and product differentiation will rest on execution reliability and the takeover experience&lt;/li&gt;&lt;li&gt;Tool concurrency must be tested by task: whether parallel calls shorten completion time depends on failure recovery and call costs&lt;/li&gt;&lt;li&gt;Voice features must clear the privacy threshold first: release timing for audio collection and summarization features is constrained by consent and data processing design&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>OpenAI releases GPT-6.3 Astra and persistent task mode</title>
       <link>https://aaronzhang.ai/tie/2026-12-11</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 17:00:26 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Old leaderboards are insufficient for agent acceptance: the gap in public scores on complex tasks is widening, and products need their own end-to-end acceptance testing&lt;/li&gt;&lt;li&gt;Context management will widen experience gaps: skill reuse and long-conversation handoffs both affect task cost and response speed&lt;/li&gt;&lt;li&gt;More signals of cost changes: this issue has accumulated 5 signals on pricing and costs, so room is needed for model switching&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Agent plugin supply chain security becomes a deployment prerequisite</title>
-      <link>https://aaronzhang.ai/tie/2026-10-30</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 17:00:27 -0700</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Plugin trust becomes a procurement threshold: once external tools can execute, signatures, permissions and auditing affect enterprise deployment scope&lt;/li&gt;&lt;li&gt;Ranking leadership is insufficient to decide routing: new models should enter selection based on success rates and costs for long-chain tool tasks&lt;/li&gt;&lt;li&gt;Agent toolchains continue to expand: orchestration and the MCP ecosystem have new signals, and products need to reserve interfaces for tool governance&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
