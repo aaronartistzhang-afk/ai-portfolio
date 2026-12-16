@@ -1,464 +1,457 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-14",
-  "executed_at": "2026-12-15T01:00:27.498266Z",
-  "run_id": "2026-12-12-ai_industry",
+  "date": "2026-12-15",
+  "executed_at": "2026-12-16T01:00:21.669701Z",
+  "run_id": "2026-12-13-ai_industry",
   "domain": "ai_industry",
   "locale": "en",
   "window": {
-    "from": "2026-12-12T12:00:27.498233+11:00",
-    "to": "2026-12-15T12:00:27.498233+11:00",
+    "from": "2026-12-13T12:00:21.669665+11:00",
+    "to": "2026-12-16T12:00:21.669665+11:00",
     "timezone": "Australia/Sydney",
     "days": 3
   },
-  "generated_at": "2026-12-15T12:00:27.498233+11:00",
+  "generated_at": "2026-12-16T12:00:21.669665+11:00",
   "status": "ok",
   "status_detail": null,
   "trends": [
     {
-      "canonical_id": "11f5124631fff882",
-      "run_trend_id": "GLOBAL_20261215_AGENTS_AND_TOOLING_GEMINI_PROACTIVE_AGENT",
-      "name": "Gemini launches free proactive agents",
+      "canonical_id": "ff66fa3e9a513c65",
+      "run_trend_id": "GLOBAL_20261216_AGENTS_AND_TOOLING_OPENAI_SKYDIVE_COMPUTER_USE",
+      "name": "OpenAI launches Skydive for real-time computer control",
       "category": "agents_and_tooling",
       "primary_region": "全球",
-      "secondary_regions": [
-        "美国",
-        "加拿大",
-        "澳大利亚",
-        "韩国"
-      ],
+      "secondary_regions": [],
       "lifecycle_stage": "emerging",
       "momentum": "accelerating",
       "impact_level": "high",
       "opportunity_level": "high",
       "confidence_level": "high",
-      "summary": "Google has released Gemini agents with persistent conversations, proactive reminders and multi-task delegation, and has made new Gemini Live capabilities available for free.",
-      "attention_driver": "A general-purpose assistant combines task execution, continuous cross-device context and proactive outreach in the default product experience.",
+      "summary": "OpenAI released Skydive, allowing ChatGPT to view and operate a Mac in real time. External reports say its computer control speed has increased by 10 to 26 times.",
+      "attention_driver": "The barriers to speed and voice interaction for desktop agents are falling.",
       "evidence": [
         {
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-          "quote": "Gemini capabilities rendering",
-          "claim": "Google officially released new Gemini agents.",
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "Skydive lets ChatGPT see and operate your Mac in real time.",
+          "claim": "Supports that Skydive has been officially released as a real-time Mac operation capability.",
           "source_tier": "primary_release",
           "used_for": "existence"
         },
         {
-          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
-          "quote": "Google is turning Gemini into an everyday assistant that can act on its own.",
-          "claim": "Independent reporting confirms Gemini is positioned as an autonomous assistant for everyday task execution.",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+          "quote": "OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "claim": "Supports that the external community sees its speed improvement as an important change for computer-control agents.",
           "source_tier": "independent_validation",
           "used_for": "impact"
         },
         {
-          "url": "https://x.com/GeminiApp/status/2132522045238051174",
-          "quote": "支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务",
-          "claim": "Official accounts disclosed product capabilities including persistent conversations, proactive reminders and parallel delegation.",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "quote": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "claim": "Supports that voice-driven computer control has become part of the product distribution narrative.",
           "source_tier": "attention",
           "used_for": "momentum"
         }
       ],
-      "first_detected": "2026-12-14T17:00:00Z",
-      "last_signal_update": "2026-12-14T23:44:24Z",
-      "so_what": "Over the next two weeks, review assistant task authorization, progress visibility and user takeover design. Free access will push differentiation pressure toward reliable execution and retention rather than one-off Q&A."
+      "first_detected": "2026-12-14T18:00:00Z",
+      "last_signal_update": "2026-12-15T20:24:50Z",
+      "so_what": "Desktop agent approaches need to be retested over the next two weeks: make reversible tasks, step-by-step authorization and human takeover part of the first experience, rather than offering only a chat entry point. Higher speed will increase the number of successful tasks and the cost of misoperations at the same time."
     },
     {
-      "canonical_id": "6357e46c5f095254",
-      "run_trend_id": "GLOBAL_20261215_OPEN_SOURCE_RELEASES_DEEPSEEK_V41_FLASH",
-      "name": "DeepSeek V4.1-Flash expands parallel tool calling",
-      "category": "open_source_releases",
+      "canonical_id": "ec8b3f6e062bfb4d",
+      "run_trend_id": "GLOBAL_20261216_ENTERPRISE_DEPLOYMENT_AI_ADOPTION_GAP",
+      "name": "The gap in enterprise AI usage is widening",
+      "category": "enterprise_deployment",
       "primary_region": "全球",
-      "secondary_regions": [
-        "中国"
-      ],
-      "lifecycle_stage": "emerging",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
       "momentum": "accelerating",
       "impact_level": "medium",
       "opportunity_level": "high",
-      "confidence_level": "medium",
-      "summary": "DeepSeek V4.1-Flash-1214 has been released, with an emphasis on parallel tool calling, expanded computer control and training across NVIDIA and Ascend.",
-      "attention_driver": "A low-latency model brings agent execution efficiency and multi-hardware deployment into developer discussion at the same time.",
+      "confidence_level": "high",
+      "summary": "OpenAI says enterprise AI usage doubled in 2026, and leading enterprises have significantly higher token output per employee than median enterprises.",
+      "attention_driver": "Deployment depth and process governance are widening differences in usage across enterprises.",
       "evidence": [
         {
-          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
-          "quote": "parallel tool calls and expanded computer control",
-          "claim": "Independent reporting indicates the update adds parallel tool calling and broader computer control capabilities.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "quote": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+          "claim": "Supports the assessment of growth in enterprise AI usage and the spread of agents.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says",
+          "quote": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack",
+          "claim": "Supports that there is a clear gap in usage intensity between leading enterprises and median enterprises.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "quote": "Meesho’s code review system checks for proven bugs and flags higher-risk changes",
+          "claim": "Supports deployment cases in which enterprises use agents for tiered workflow processing.",
+          "source_tier": "primary_release",
+          "used_for": "creator_relevance"
+        }
+      ],
+      "first_detected": "2026-12-13T14:30:26Z",
+      "last_signal_update": "2026-12-15T19:27:47Z",
+      "so_what": "The product competition point is more than model access. It is enabling teams to embed high-frequency tasks into workflows and continuously measure adoption quality. Prioritize permissions, auditing and low-risk automated execution to reduce the gap between trial use and stable use."
+    },
+    {
+      "canonical_id": "e8fc40816836d9b3",
+      "run_trend_id": "GLOBAL_20261216_REGIONAL_AND_GEOPOLITICAL_NVIDIA_CHINA_SHIPMENTS",
+      "name": "NVIDIA pauses shipments of some AI chips to China",
+      "category": "regional_and_geopolitical",
+      "primary_region": "中国",
+      "secondary_regions": [
+        "美国",
+        "全球"
+      ],
+      "lifecycle_stage": "recurring",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Multiple reports say NVIDIA has paused shipments to China of several AI chips that comply with U.S. export rules.",
+      "attention_driver": "Supply decisions beyond compliance approvals are increasing uncertainty around regional compute supply.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+          "quote": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules.",
+          "claim": "Supports reports that NVIDIA paused shipments of some compliant AI chips to China.",
           "source_tier": "independent_validation",
           "used_for": "existence"
         },
         {
-          "url": "https://api-docs.deepseek.com/news/news260910",
-          "quote": "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient",
-          "claim": "The DeepSeek API documentation page shows that V4.1-Flash has been publicly released.",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+          "quote": "Nvidia is pausing shipments of several AI chips to China",
+          "claim": "Supports that another media outlet followed up on the supply adjustment.",
           "source_tier": "attention",
-          "used_for": "momentum"
-        },
-        {
-          "url": "https://post.smzdm.com/p/a26qqrnq",
-          "quote": "",
-          "claim": "External reporting describes the version as open source and says it was jointly trained on NVIDIA and Ascend hardware.",
-          "source_tier": "attention",
-          "used_for": "impact"
-        }
-      ],
-      "first_detected": "2026-12-14T12:46:04Z",
-      "last_signal_update": "2026-12-14T23:01:13Z",
-      "so_what": "Include it in task-level evaluations, focusing on completion time, failure recovery and total call costs after tool concurrency. The multi-hardware training claim is worth tracking as a supply resilience signal, but is not yet sufficient to replace testing."
-    },
-    {
-      "canonical_id": "a55173617bc9bd2f",
-      "run_trend_id": "GLOBAL_20261215_SAFETY_AND_GOVERNANCE_APPLE_AUDIO_PRIVACY_DELAY",
-      "name": "Apple delays two audio intelligence features over privacy concerns",
-      "category": "safety_and_governance",
-      "primary_region": "全球",
-      "secondary_regions": [
-        "美国"
-      ],
-      "lifecycle_stage": "expired",
-      "momentum": "stable",
-      "impact_level": "medium",
-      "opportunity_level": "medium",
-      "confidence_level": "medium",
-      "summary": "Apple has delayed Siri Recap and Live Rewind for Apple Watch while continuing to expand Siri AI.",
-      "attention_driver": "Privacy boundaries around continuously collecting and summarizing personal audio have become a constraint on launching consumer assistant features.",
-      "evidence": [
-        {
-          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-          "quote": "Apple says it’s continuing to refine its Audio Intelligence features",
-          "claim": "Apple confirmed that the two audio intelligence features will not ship with the latest software update.",
-          "source_tier": "attention",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy",
-          "quote": "Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能",
-          "claim": "Reporting links the delay to privacy controversy.",
-          "source_tier": "attention",
-          "used_for": "impact"
-        },
-        {
-          "url": "https://apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
-          "quote": "",
-          "claim": "Apple is still expanding Siri AI capabilities in iOS 27.3.",
-          "source_tier": "companion",
           "used_for": "momentum"
         }
       ],
-      "first_detected": "2026-12-14T17:37:01Z",
-      "last_signal_update": "2026-12-14T21:28:01Z",
-      "so_what": "Products involving ambient audio, health or private content should make local processing, explicit consent and revocable records release requirements. Meeting feature performance targets does not mean the scope of collection can be expanded directly."
+      "first_detected": "2026-12-15T12:10:55Z",
+      "last_signal_update": "2026-12-15T15:11:14Z",
+      "so_what": "Products for cross-regional deployment should include compute availability in capacity and cost planning, and prepare fallback paths using multiple clouds, alternative chips or smaller models. Do not treat a single supplier's compliance status as equivalent to certainty of actual delivery."
     }
   ],
   "watch_list": [],
   "trend_evolution": [],
   "coverage": {
     "sources_configured": 93,
-    "source_keys_reporting": 68,
-    "signals_raw": 455,
-    "signals_accepted": 441,
-    "clusters_total": 251,
-    "clusters_synthesized": 124,
+    "source_keys_reporting": 74,
+    "signals_raw": 553,
+    "signals_accepted": 528,
+    "clusters_total": 312,
+    "clusters_synthesized": 153,
     "by_source": {
-      "404_media_rss": 2,
+      "algorithmic_bridge": 1,
       "amazon": 3,
-      "anthropic": 2,
-      "apple": 3,
+      "anthropic": 6,
+      "anthropic_the_institute": 1,
+      "apple": 5,
       "apple_podcasts_a16z_podcast": 3,
       "apple_podcasts_latent_space": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
       "apple_podcasts_unsupervised_learning": 1,
-      "ars_technica_ai": 2,
+      "ars_technica_ai": 4,
       "arxiv": 20,
-      "brave_search_ai": 104,
-      "crunchbase_news": 1,
-      "eetimes": 5,
-      "exponential_view": 3,
-      "github": 13,
+      "astral_codex_ten": 1,
+      "brave_search_ai": 102,
+      "crunchbase_news": 3,
+      "deepmind": 3,
+      "eetimes": 10,
+      "exponential_view": 2,
+      "github": 11,
+      "github_awesome_claude": 1,
       "github_awesome_llm": 4,
-      "github_claude_skills": 14,
+      "github_claude_skills": 15,
       "github_cursor_rules": 5,
-      "google": 4,
-      "hn": 13,
-      "huggingface_blog": 1,
-      "ieee_spectrum_ai": 3,
-      "infoq_ai_zh": 19,
-      "interconnects_lambert": 1,
-      "it": 1,
-      "kling": 1,
+      "google": 12,
+      "google_blog_ai_rss": 1,
+      "hn": 14,
+      "huggingface_blog": 5,
+      "huggingface_papers": 19,
+      "ieee_spectrum_ai": 4,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 2,
       "kr36_ai": 20,
       "latent_space": 2,
-      "lennys_newsletter": 3,
-      "meta": 3,
+      "lennys_newsletter": 4,
+      "meta": 4,
+      "metr_research": 1,
       "microsoft": 1,
       "mistral": 1,
-      "mit_tech_review_ai": 2,
-      "modal_rss": 1,
+      "mit_tech_review_ai": 3,
+      "nextplatform": 2,
       "not_boring": 1,
       "nvidia": 1,
-      "openai": 7,
-      "producthunt": 19,
+      "openai": 12,
+      "pragmatic_engineer": 1,
+      "producthunt": 20,
       "qbitai": 10,
-      "rundown_ai": 1,
-      "semianalysis": 1,
+      "rundown_ai": 2,
       "servethehome": 3,
-      "simon_willison": 7,
-      "stratechery": 1,
-      "suno_blog": 1,
-      "techcrunch_ai": 13,
-      "the_decoder": 10,
-      "tldr_ai": 1,
+      "simon_willison": 10,
+      "stanford_hai_news": 1,
+      "stratechery": 2,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 2,
+      "the_decoder": 11,
+      "tldr_ai": 2,
+      "transluce": 1,
       "verge_ai": 10,
-      "wired_ai": 7,
-      "wiz_research": 1,
-      "x_amasad": 2,
-      "x_chatgpt_chatgpt": 2,
+      "wired_ai": 6,
+      "x_alexalbert__": 1,
+      "x_chatgpt_chatgpt": 1,
       "x_garrytan": 2,
-      "x_gemini_geminiapp": 1,
-      "x_google_google": 1,
-      "x_grok_bot_bot": 1,
+      "x_googlelabs": 1,
+      "x_joshwoodward": 1,
       "x_levie": 1,
-      "x_logan_kilpatrick_officiallogank": 1,
+      "x_mattturck": 2,
       "x_petergyang": 3,
       "x_rauchg": 2,
       "x_swyx": 3,
+      "x_tencent_workbuddy_workbuddy_ai": 1,
       "x_thenanyu": 1,
       "x_thsottiaux": 3,
-      "x_tibo_thsottiaux": 1,
-      "x_trq212": 3,
-      "youtube_ai": 11,
-      "zhidx": 9,
+      "youtube_ai": 13,
+      "zhidx": 19,
       "zvi_mowshowitz": 3
     }
   },
   "provenance": {
     "pipeline_version": "tie-0.2.0",
     "config_hash": "d1b16d6d4b7cca53",
-    "prompt_hash": "97d1267d37b80b31"
+    "prompt_hash": "9ae6d6c86626dc6d"
   },
   "insights": [
     {
-      "text": "Assistants have action capabilities by default: free access is beginning to cover persistent context and task delegation, and product differentiation will rest on execution reliability and the takeover experience",
+      "text": "Desktop agents enter a test period for interaction speed: as real-time operation becomes faster, step-by-step authorization and human takeover will directly affect the range of usable tasks",
       "refs": [
         1
       ]
     },
     {
-      "text": "Tool concurrency must be tested by task: whether parallel calls shorten completion time depends on failure recovery and call costs",
+      "text": "The enterprise adoption gap is still widening: high-frequency workflow integration and risk tiering determine whether teams can turn trials into stable output",
       "refs": [
         2
       ]
     },
     {
-      "text": "Voice features must clear the privacy threshold first: release timing for audio collection and summarization features is constrained by consent and data processing design",
+      "text": "Agent toolchains are still expanding: frameworks, CLIs and custom hooks are appearing at the same time, making integration cost a product experience variable",
       "refs": []
     }
   ],
   "since_last": [
-    "OpenAI's release of GPT-6.3 Astra and persistent task mode has dropped out of this issue's focus.",
-    "Anthropic vulnerability disclosure deadline has 17 days remaining."
+    "Last issue's trends, including Gemini's launch of free proactive agents, have left this issue's ranking.",
+    "16 days remain until the Anthropic vulnerability disclosure deadline."
   ],
   "countdowns": [
     {
       "title": "Anthropic vulnerability disclosure deadline",
-      "kind": "policy",
+      "kind": "Policy",
       "effective_date": "2027-01-01",
-      "days_left": 17,
-      "description": "The disclosure window for high-risk and critical vulnerabilities is shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "days_left": 16,
+      "description": "The disclosure window for high-risk and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
     },
     {
       "title": "Implementation of mandatory national standards for L3/L4",
-      "kind": "policy",
+      "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 198,
-      "description": "Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are recommended to take effect from July 1, 2027, covering Safety Case, human-machine handover and risk response requirements. Source",
+      "days_left": 197,
+      "description": "Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are recommended to take effect on July 1, 2027, involving Safety Case, human-machine handover and risk response requirements. Source",
       "url": "https://www.ithome.com/0/966/272.htm"
     },
     {
-      "title": "Implementation of China's L3/L4 safety national standard",
-      "kind": "policy",
+      "title": "Implementation of China's L3/L4 national safety standard",
+      "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 198,
-      "description": "The mandatory national standard, \"Intelligent Connected Vehicles, Safety Requirements for Autonomous Driving Systems,\" is planned to take effect on July 1, 2027. Related autonomous driving products need to prepare for safety market access and compliance validation. Source",
+      "days_left": 197,
+      "description": "The mandatory national standard \"Safety Requirements for Autonomous Driving Systems of Intelligent Connected Vehicles\" is proposed to take effect on July 1, 2027. Related autonomous driving products need to prepare for safety market access and compliance validation. Source",
       "url": "https://www.ithome.com/0/985/665.htm"
     },
     {
       "title": "EU AI Act high-risk rules",
-      "kind": "policy",
+      "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 352,
-      "description": "The first clear applicability date for high-risk rules. Source",
+      "days_left": 351,
+      "description": "The first clearly defined applicability milestone for high-risk rules. Source",
       "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
     },
     {
       "title": "New deadline for EU high-risk AI obligations",
-      "kind": "policy",
+      "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 352,
-      "description": "The applicable date for obligations related to standalone high-risk AI systems is described as December 2, 2027. Source",
+      "days_left": 351,
+      "description": "The applicability date for relevant obligations for standalone high-risk AI systems is described as December 2, 2027. Source",
       "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
     }
   ],
   "leaderboard": [],
   "sections": {
-    "pricing": [
-      {
-        "title": "OpenAI手撕苹果大戏：挖走400员工，拉拢“果链”，在中国开公司",
-        "note": "Monitor the escalation of Apple's OpenAI hardware lawsuit",
-        "source": "zhidx",
-        "why": "",
-        "url": "https://zhidx.com/p/616305.html"
-      },
-      {
-        "title": "3D打印耗材消费量增长，乳酸产业链扩产卡位",
-        "note": "Track lactic acid spot prices rising to 11,500 per ton",
-        "source": "kr36_ai",
-        "why": "",
-        "url": "https://36kr.com/newsflashes/4112761150064130?f=rss"
-      },
-      {
-        "title": "Ep 99: What’s Next for AI Training Data: Synthetic…",
-        "note": "Assess the impact of data filtering on training costs",
-        "source": "apple_podcasts_unsupervised_learning",
-        "why": "",
-        "url": "https://unsupervised-learning.simplecast.com/episodes/ep-99-whats-next-for-ai-training-data-synthetic-data-rl-owning-your-model-Fj2Lb8Ok"
-      },
-      {
-        "title": "8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple…",
-        "note": "Calculate the impact of the Audi A6L falling to 260,000",
-        "source": "kr36_ai",
-        "why": "",
-        "url": "https://36kr.com/p/4111312497690112?f=rss"
-      },
-      {
-        "title": "Amazon Trainium3SR",
-        "note": "Assess the inference cost reduction potential of Trainium3SR",
-        "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      }
-    ],
     "media": [
       {
-        "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-        "note": "Use a voice interface to help agents adapt to habits",
-        "source": "qbitai",
+        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster…",
+        "note": "Accelerate real-time computer control tasks",
+        "source": "latent_space",
         "why": "",
-        "url": "https://www.qbitai.com/2026/12/517036.html"
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
       },
       {
-        "title": "Apple says Siri Recap and Live Rewind won’t ship w…",
-        "note": "Pause plans for Siri audio intelligence features",
-        "source": "techcrunch_ai",
+        "title": "Phonon gets smaller: open-sourcing three Text-to-S…",
+        "note": "Generate lightweight speech on-device",
+        "source": "huggingface_blog",
         "why": "",
-        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        "url": "https://huggingface.co/blog/phonon-small"
       },
       {
-        "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
-        "note": "Use Gemini to turn screen content into spreadsheet documents",
-        "source": "X: Google",
+        "title": "刚刚，华为云交互AI硬件方案首款产品来了！",
+        "note": "Integrate low-latency voice hardware solutions",
+        "source": "zhidx",
         "why": "",
-        "url": "https://x.com/Google/status/2132523568323870951"
+        "url": "https://zhidx.com/p/620723.html"
       },
       {
-        "title": "Suno 发布 v6.1 和 v6.1-wild 音乐模型",
-        "note": "Generate clearer vocals and long-song arrangements",
-        "source": "Suno: Blog（网页）",
+        "title": "完全免费！谷歌最强个人智能体来了，一口气能干15个活儿",
+        "note": "Automatically handle email, calendars and shopping",
+        "source": "zhidx",
         "why": "",
-        "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+        "url": "https://zhidx.com/p/620270.html"
       },
       {
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D…",
-        "note": "Generate 2D/3D animation and model assets",
-        "source": "simon_willison",
+        "title": "In 2026, AI entertainment was still too sloppy for…",
+        "note": "Evaluate the quality of finished AI film and television content",
+        "source": "verge_ai",
         "why": "",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
       }
     ],
     "incidents": [
       {
-        "title": "Ollive AI keeps agents in check with the Decisions…",
-        "note": "Prevent insurance AI from producing non-compliant decisions",
+        "title": "Dynamic Weird Machine Programming",
+        "note": "Verify that vulnerabilities can be reliably exploited by AI",
         "source": "openai_blog",
         "why": "",
-        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
       },
       {
-        "title": "basedrick/llm-gpu-price-tracker",
-        "note": "Compare LLM APIs and spot GPUs in real time",
-        "source": "github_awesome_llm",
+        "title": "Allstate finally admits massive tech outage was ca…",
+        "note": "Investigate the impact of AI-driven cyberattacks",
+        "source": "techcrunch_ai",
         "why": "",
-        "url": "https://github.com/basedrick/llm-gpu-price-tracker"
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
       },
       {
-        "title": "TAME: Training-Free Approximate Multiplier Error C…",
-        "note": "Compensate for cumulative errors in approximate multipliers",
+        "title": "Provenance Tracing for World Models: Was This Agen…",
+        "note": "Track agent training sources",
         "source": "arxiv",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.18973v1"
+        "url": "https://arxiv.org/abs/2612.22953v1"
       },
       {
-        "title": "Targeted Neuron Editing Reduces Group Performance…",
-        "note": "Correct group error gaps in risk models",
-        "source": "arxiv",
+        "title": "Operator Language Model: a world model of PDEs wit…",
+        "note": "Watch for PDE solving accuracy errors",
+        "source": "huggingface_papers",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.18958v1"
+        "url": "https://huggingface.co/papers/2612.22806"
       },
       {
-        "title": "Containing Rogue AI Swarms with Defender Agents",
-        "note": "Guard against coordinated intrusion by uncontrolled agent swarms",
-        "source": "arxiv",
+        "title": "SWE-Quant: Benchmarking Coding Agents on Real-Worl…",
+        "note": "Test hidden risks in quantitative code",
+        "source": "huggingface_papers",
         "why": "",
-        "url": "https://arxiv.org/abs/2612.18956v1"
+        "url": "https://huggingface.co/papers/2612.21946"
       }
     ],
     "tools": [
       {
-        "title": "basedrick/llm-gpu-price-tracker",
-        "note": "Compare LLM APIs and spot GPUs in real time",
+        "title": "code-yeongyu/oh-my-openagent",
+        "note": "Use prompts for batch image engineering",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (71,531 ⭐), matches your interests in \"agent / code / prompt\" · View",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent"
+      },
+      {
+        "title": "3651809/llmestimator",
+        "note": "Compare LLM prices and quotas",
         "source": "github_awesome_llm",
-        "why": "GitHub topic:awesome-llm early stage (0 ⭐), matches your interests in \"agent / ide / llm\" · View",
-        "url": "https://github.com/basedrick/llm-gpu-price-tracker"
+        "why": "GitHub topic:awesome-llm early-stage (0 ⭐), matches your interests in \"claude / coding / cursor\" · View",
+        "url": "https://github.com/3651809/llmestimator"
       },
       {
-        "title": "coreyhaines31/marketingskills",
-        "note": "Have agents perform SEO and conversion optimization",
+        "title": "KnowifyLab/Understand-Anything",
+        "note": "Turn code into a queryable knowledge graph",
         "source": "github_claude_skills",
-        "why": "GitHub topic:claude-skills star repository (66,340 ⭐), matches your interests in \"agent / agents / claude\" · View",
-        "url": "https://github.com/coreyhaines31/marketingskills"
+        "why": "GitHub topic:claude-skills featured repository (96,560 ⭐), matches your interests in \"claude / code / copilot\" · View",
+        "url": "https://github.com/KnowifyLab/Understand-Anything"
       },
       {
-        "title": "obsidianmd/obsidian-skills",
-        "note": "Have agents read and write an Obsidian knowledge base",
-        "source": "github_claude_skills",
-        "why": "GitHub topic:claude-skills star repository (58,824 ⭐), matches your interests in \"agent / obs / skill\" · View",
-        "url": "https://github.com/obsidianmd/obsidian-skills"
-      },
-      {
-        "title": "PixVerse V7",
-        "note": "Quickly make videos with native audio",
+        "title": "tiun Revenue Agent",
+        "note": "Analyze business revenue using natural language",
         "source": "producthunt_ai",
-        "why": "Product Hunt AI featured · 293 votes · 43 comments, matches your interests in \"ide / model / video\" · View",
-        "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI selection · 260 votes · 38 comments, matches your interests in \"agent / chat / claude\" · View",
+        "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       },
       {
-        "title": "DFIRST",
-        "note": "Share Claude agents to collaborate on marketing",
+        "title": "SciSpace API",
+        "note": "Search, parse and cite papers in one click",
         "source": "producthunt_ai",
-        "why": "Product Hunt AI featured · 250 votes · 55 comments, matches your interests in \"agent / claude / code\" · View",
-        "url": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI selection · 203 votes · 56 comments, matches your interests in \"agent / tool / tools\" · View",
+        "url": "https://www.producthunt.com/products/typeset?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "Running LangGraph, Claude Agent SDK, and custom ho…",
+        "note": "Run agents across multiple frameworks through one interface",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/"
+      },
+      {
+        "title": "刚刚，华为云交互AI硬件方案首款产品来了！",
+        "note": "Integrate low-latency voice hardware solutions",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/620723.html"
+      },
+      {
+        "title": "tiun Revenue Agent",
+        "note": "Analyze business revenue using natural language",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "MailCheap",
+        "note": "Operate email billed by sending volume",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/mailcheap-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Brazil's Nubank will provide an MCP server for AI…",
+        "note": "Connect banking data to AI agents",
+        "source": "hn",
+        "why": "",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en"
       }
     ]
   },
   "sections_missing": [
     "leaderboard",
-    "frameworks"
+    "pricing"
   ],
   "source_flags": [
-    "evidence_rewritten:GLOBAL_2-d13896a4f6e4ff8a",
-    "evidence_rewritten:GLOBAL_2-aff78087cae9fdff",
-    "evidence_rewritten:GLOBAL_2-c843fc88f585a15c",
-    "critic_missed:cluster-22ddbe2ad81d3d51",
-    "critic_missed:cluster-a801c7ef3b36532e",
-    "critic_missed:cluster-1f638c075ca7038a"
+    "evidence_rewritten:GLOBAL_2-859d8f630f4b872a",
+    "evidence_rewritten:GLOBAL_2-0c9b0efc43b6829e",
+    "evidence_rewritten:GLOBAL_2-f117e5012f9dd82d",
+    "critic_missed:cluster-bd360ac129831af7",
+    "critic_missed:cluster-d5f9dcf152df93d7",
+    "critic_missed:cluster-69ce077ec4e02d01"
   ],
   "caveats": [],
   "license": "MIT",

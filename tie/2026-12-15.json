@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-15",
+  "executed_at": "2026-12-16T01:00:21.669701Z",
+  "run_id": "2026-12-13-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-13T12:00:21.669665+11:00",
+    "to": "2026-12-16T12:00:21.669665+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-16T12:00:21.669665+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "ff66fa3e9a513c65",
+      "run_trend_id": "GLOBAL_20261216_AGENTS_AND_TOOLING_OPENAI_SKYDIVE_COMPUTER_USE",
+      "name": "OpenAI launches Skydive for real-time computer control",
+      "category": "agents_and_tooling",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "accelerating",
+      "impact_level": "high",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "OpenAI released Skydive, allowing ChatGPT to view and operate a Mac in real time. External reports say its computer control speed has increased by 10 to 26 times.",
+      "attention_driver": "The barriers to speed and voice interaction for desktop agents are falling.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "Skydive lets ChatGPT see and operate your Mac in real time.",
+          "claim": "Supports that Skydive has been officially released as a real-time Mac operation capability.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+          "quote": "OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "claim": "Supports that the external community sees its speed improvement as an important change for computer-control agents.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "quote": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "claim": "Supports that voice-driven computer control has become part of the product distribution narrative.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-14T18:00:00Z",
+      "last_signal_update": "2026-12-15T20:24:50Z",
+      "so_what": "Desktop agent approaches need to be retested over the next two weeks: make reversible tasks, step-by-step authorization and human takeover part of the first experience, rather than offering only a chat entry point. Higher speed will increase the number of successful tasks and the cost of misoperations at the same time."
+    },
+    {
+      "canonical_id": "ec8b3f6e062bfb4d",
+      "run_trend_id": "GLOBAL_20261216_ENTERPRISE_DEPLOYMENT_AI_ADOPTION_GAP",
+      "name": "The gap in enterprise AI usage is widening",
+      "category": "enterprise_deployment",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "OpenAI says enterprise AI usage doubled in 2026, and leading enterprises have significantly higher token output per employee than median enterprises.",
+      "attention_driver": "Deployment depth and process governance are widening differences in usage across enterprises.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "quote": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+          "claim": "Supports the assessment of growth in enterprise AI usage and the spread of agents.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says",
+          "quote": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack",
+          "claim": "Supports that there is a clear gap in usage intensity between leading enterprises and median enterprises.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "quote": "Meesho’s code review system checks for proven bugs and flags higher-risk changes",
+          "claim": "Supports deployment cases in which enterprises use agents for tiered workflow processing.",
+          "source_tier": "primary_release",
+          "used_for": "creator_relevance"
+        }
+      ],
+      "first_detected": "2026-12-13T14:30:26Z",
+      "last_signal_update": "2026-12-15T19:27:47Z",
+      "so_what": "The product competition point is more than model access. It is enabling teams to embed high-frequency tasks into workflows and continuously measure adoption quality. Prioritize permissions, auditing and low-risk automated execution to reduce the gap between trial use and stable use."
+    },
+    {
+      "canonical_id": "e8fc40816836d9b3",
+      "run_trend_id": "GLOBAL_20261216_REGIONAL_AND_GEOPOLITICAL_NVIDIA_CHINA_SHIPMENTS",
+      "name": "NVIDIA pauses shipments of some AI chips to China",
+      "category": "regional_and_geopolitical",
+      "primary_region": "中国",
+      "secondary_regions": [
+        "美国",
+        "全球"
+      ],
+      "lifecycle_stage": "recurring",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Multiple reports say NVIDIA has paused shipments to China of several AI chips that comply with U.S. export rules.",
+      "attention_driver": "Supply decisions beyond compliance approvals are increasing uncertainty around regional compute supply.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+          "quote": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules.",
+          "claim": "Supports reports that NVIDIA paused shipments of some compliant AI chips to China.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+          "quote": "Nvidia is pausing shipments of several AI chips to China",
+          "claim": "Supports that another media outlet followed up on the supply adjustment.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-15T12:10:55Z",
+      "last_signal_update": "2026-12-15T15:11:14Z",
+      "so_what": "Products for cross-regional deployment should include compute availability in capacity and cost planning, and prepare fallback paths using multiple clouds, alternative chips or smaller models. Do not treat a single supplier's compliance status as equivalent to certainty of actual delivery."
+    }
+  ],
+  "watch_list": [],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 74,
+    "signals_raw": 553,
+    "signals_accepted": 528,
+    "clusters_total": 312,
+    "clusters_synthesized": 153,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 3,
+      "anthropic": 6,
+      "anthropic_the_institute": 1,
+      "apple": 5,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_latent_space": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "apple_podcasts_unsupervised_learning": 1,
+      "ars_technica_ai": 4,
+      "arxiv": 20,
+      "astral_codex_ten": 1,
+      "brave_search_ai": 102,
+      "crunchbase_news": 3,
+      "deepmind": 3,
+      "eetimes": 10,
+      "exponential_view": 2,
+      "github": 11,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 4,
+      "github_claude_skills": 15,
+      "github_cursor_rules": 5,
+      "google": 12,
+      "google_blog_ai_rss": 1,
+      "hn": 14,
+      "huggingface_blog": 5,
+      "huggingface_papers": 19,
+      "ieee_spectrum_ai": 4,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 2,
+      "kr36_ai": 20,
+      "latent_space": 2,
+      "lennys_newsletter": 4,
+      "meta": 4,
+      "metr_research": 1,
+      "microsoft": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 3,
+      "nextplatform": 2,
+      "not_boring": 1,
+      "nvidia": 1,
+      "openai": 12,
+      "pragmatic_engineer": 1,
+      "producthunt": 20,
+      "qbitai": 10,
+      "rundown_ai": 2,
+      "servethehome": 3,
+      "simon_willison": 10,
+      "stanford_hai_news": 1,
+      "stratechery": 2,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 2,
+      "the_decoder": 11,
+      "tldr_ai": 2,
+      "transluce": 1,
+      "verge_ai": 10,
+      "wired_ai": 6,
+      "x_alexalbert__": 1,
+      "x_chatgpt_chatgpt": 1,
+      "x_garrytan": 2,
+      "x_googlelabs": 1,
+      "x_joshwoodward": 1,
+      "x_levie": 1,
+      "x_mattturck": 2,
+      "x_petergyang": 3,
+      "x_rauchg": 2,
+      "x_swyx": 3,
+      "x_tencent_workbuddy_workbuddy_ai": 1,
+      "x_thenanyu": 1,
+      "x_thsottiaux": 3,
+      "youtube_ai": 13,
+      "zhidx": 19,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d1b16d6d4b7cca53",
+    "prompt_hash": "9ae6d6c86626dc6d"
+  },
+  "insights": [
+    {
+      "text": "Desktop agents enter a test period for interaction speed: as real-time operation becomes faster, step-by-step authorization and human takeover will directly affect the range of usable tasks",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "The enterprise adoption gap is still widening: high-frequency workflow integration and risk tiering determine whether teams can turn trials into stable output",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "text": "Agent toolchains are still expanding: frameworks, CLIs and custom hooks are appearing at the same time, making integration cost a product experience variable",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "Last issue's trends, including Gemini's launch of free proactive agents, have left this issue's ranking.",
+    "16 days remain until the Anthropic vulnerability disclosure deadline."
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 16,
+      "description": "The disclosure window for high-risk and critical vulnerabilities has been shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "Implementation of mandatory national standards for L3/L4",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 197,
+      "description": "Safety requirements for L3/L4 autonomous driving systems in intelligent connected vehicles are recommended to take effect on July 1, 2027, involving Safety Case, human-machine handover and risk response requirements. Source",
+      "url": "https://www.ithome.com/0/966/272.htm"
+    },
+    {
+      "title": "Implementation of China's L3/L4 national safety standard",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 197,
+      "description": "The mandatory national standard \"Safety Requirements for Autonomous Driving Systems of Intelligent Connected Vehicles\" is proposed to take effect on July 1, 2027. Related autonomous driving products need to prepare for safety market access and compliance validation. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 351,
+      "description": "The first clearly defined applicability milestone for high-risk rules. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 351,
+      "description": "The applicability date for relevant obligations for standalone high-risk AI systems is described as December 2, 2027. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "media": [
+      {
+        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster…",
+        "note": "Accelerate real-time computer control tasks",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+      },
+      {
+        "title": "Phonon gets smaller: open-sourcing three Text-to-S…",
+        "note": "Generate lightweight speech on-device",
+        "source": "huggingface_blog",
+        "why": "",
+        "url": "https://huggingface.co/blog/phonon-small"
+      },
+      {
+        "title": "刚刚，华为云交互AI硬件方案首款产品来了！",
+        "note": "Integrate low-latency voice hardware solutions",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/620723.html"
+      },
+      {
+        "title": "完全免费！谷歌最强个人智能体来了，一口气能干15个活儿",
+        "note": "Automatically handle email, calendars and shopping",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/620270.html"
+      },
+      {
+        "title": "In 2026, AI entertainment was still too sloppy for…",
+        "note": "Evaluate the quality of finished AI film and television content",
+        "source": "verge_ai",
+        "why": "",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "Dynamic Weird Machine Programming",
+        "note": "Verify that vulnerabilities can be reliably exploited by AI",
+        "source": "openai_blog",
+        "why": "",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      },
+      {
+        "title": "Allstate finally admits massive tech outage was ca…",
+        "note": "Investigate the impact of AI-driven cyberattacks",
+        "source": "techcrunch_ai",
+        "why": "",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      },
+      {
+        "title": "Provenance Tracing for World Models: Was This Agen…",
+        "note": "Track agent training sources",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.22953v1"
+      },
+      {
+        "title": "Operator Language Model: a world model of PDEs wit…",
+        "note": "Watch for PDE solving accuracy errors",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.22806"
+      },
+      {
+        "title": "SWE-Quant: Benchmarking Coding Agents on Real-Worl…",
+        "note": "Test hidden risks in quantitative code",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.21946"
+      }
+    ],
+    "tools": [
+      {
+        "title": "code-yeongyu/oh-my-openagent",
+        "note": "Use prompts for batch image engineering",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (71,531 ⭐), matches your interests in \"agent / code / prompt\" · View",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent"
+      },
+      {
+        "title": "3651809/llmestimator",
+        "note": "Compare LLM prices and quotas",
+        "source": "github_awesome_llm",
+        "why": "GitHub topic:awesome-llm early-stage (0 ⭐), matches your interests in \"claude / coding / cursor\" · View",
+        "url": "https://github.com/3651809/llmestimator"
+      },
+      {
+        "title": "KnowifyLab/Understand-Anything",
+        "note": "Turn code into a queryable knowledge graph",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (96,560 ⭐), matches your interests in \"claude / code / copilot\" · View",
+        "url": "https://github.com/KnowifyLab/Understand-Anything"
+      },
+      {
+        "title": "tiun Revenue Agent",
+        "note": "Analyze business revenue using natural language",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 260 votes · 38 comments, matches your interests in \"agent / chat / claude\" · View",
+        "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "SciSpace API",
+        "note": "Search, parse and cite papers in one click",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 203 votes · 56 comments, matches your interests in \"agent / tool / tools\" · View",
+        "url": "https://www.producthunt.com/products/typeset?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "Running LangGraph, Claude Agent SDK, and custom ho…",
+        "note": "Run agents across multiple frameworks through one interface",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/"
+      },
+      {
+        "title": "刚刚，华为云交互AI硬件方案首款产品来了！",
+        "note": "Integrate low-latency voice hardware solutions",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/620723.html"
+      },
+      {
+        "title": "tiun Revenue Agent",
+        "note": "Analyze business revenue using natural language",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "MailCheap",
+        "note": "Operate email billed by sending volume",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/mailcheap-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Brazil's Nubank will provide an MCP server for AI…",
+        "note": "Connect banking data to AI agents",
+        "source": "hn",
+        "why": "",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "pricing"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-859d8f630f4b872a",
+    "evidence_rewritten:GLOBAL_2-0c9b0efc43b6829e",
+    "evidence_rewritten:GLOBAL_2-f117e5012f9dd82d",
+    "critic_missed:cluster-bd360ac129831af7",
+    "critic_missed:cluster-d5f9dcf152df93d7",
+    "critic_missed:cluster-69ce077ec4e02d01"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}

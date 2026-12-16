@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Mon, 14 Dec 2026 17:00:27 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <item>
+      <title>OpenAI launches Skydive for real-time computer control</title>
+      <link>https://aaronzhang.ai/tie/2026-12-15</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 17:00:21 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Desktop agents enter a test period for interaction speed: as real-time operation becomes faster, step-by-step authorization and human takeover will directly affect the range of usable tasks&lt;/li&gt;&lt;li&gt;The enterprise adoption gap is still widening: high-frequency workflow integration and risk tiering determine whether teams can turn trials into stable output&lt;/li&gt;&lt;li&gt;Agent toolchains are still expanding: frameworks, CLIs and custom hooks are appearing at the same time, making integration cost a product experience variable&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Gemini launches free proactive agents</title>
       <link>https://aaronzhang.ai/tie/2026-12-14</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-03</guid>
       <pubDate>Tue, 03 Nov 2026 17:00:32 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Agent permission experience becomes a product threshold: as cross-app execution entry points increase, confirmation, revocation, and auditing need to become default interactions&lt;/li&gt;&lt;li&gt;Cost per task faces greater scrutiny: revenue growth has not eliminated compute spending, and long-chain agents must control call budgets&lt;/li&gt;&lt;li&gt;Voice entry points continue to expand: continuous audio understanding has entered testing, and live products need to plan for accidental activation and privacy boundaries&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Real-world task evaluation becomes a basis for product selection</title>
-      <link>https://aaronzhang.ai/tie/2026-11-02</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 17:00:26 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Old leaderboards are insufficient for agent acceptance: the gap in public scores on complex tasks is widening, and products need their own end-to-end acceptance testing&lt;/li&gt;&lt;li&gt;Context management will widen experience gaps: skill reuse and long-conversation handoffs both affect task cost and response speed&lt;/li&gt;&lt;li&gt;More signals of cost changes: this issue has accumulated 5 signals on pricing and costs, so room is needed for model switching&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
