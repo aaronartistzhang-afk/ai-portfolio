@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Tue, 15 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:00:23 -0800</lastBuildDate>
+    <item>
+      <title>Gemini Live 1 and full-duplex real-time conversation released</title>
+      <link>https://aaronzhang.ai/tie/2026-12-16</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:23 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Real-time interaction enters experience competition: voice agent evaluation will focus on interruptions, turns and visual context handling&lt;/li&gt;&lt;li&gt;Enterprise buyers will ask about control first: approval, auditing and least privilege affect whether agents can enter production&lt;/li&gt;&lt;li&gt;Model cost tiers are becoming clearer: pricing and specialized model signals are increasing, and task routing needs to be designed around false-decision costs&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>OpenAI launches Skydive for real-time computer control</title>
       <link>https://aaronzhang.ai/tie/2026-12-15</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 17:00:21 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Concurrent agents hit code collaboration first, Codex expansion puts version throughput and auditing ahead of product usability&lt;/li&gt;&lt;li&gt;Creative generation now requires a delivery chain, GIF generation, editing and export need to be measured as one task&lt;/li&gt;&lt;li&gt;Agent access surfaces continue to expand, MCP and mobile capabilities appear at the same time, permissions and data scope must be defined first&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI increases investment in product security</title>
-      <link>https://aaronzhang.ai/tie/2026-11-03</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 17:00:32 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Agent permission experience becomes a product threshold: as cross-app execution entry points increase, confirmation, revocation, and auditing need to become default interactions&lt;/li&gt;&lt;li&gt;Cost per task faces greater scrutiny: revenue growth has not eliminated compute spending, and long-chain agents must control call budgets&lt;/li&gt;&lt;li&gt;Voice entry points continue to expand: continuous audio understanding has entered testing, and live products need to plan for accidental activation and privacy boundaries&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,515 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-16",
+  "executed_at": "2026-12-17T01:00:23.788512Z",
+  "run_id": "2026-12-14-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-14T12:00:23.788467+11:00",
+    "to": "2026-12-17T12:00:23.788467+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-17T12:00:23.788467+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "b427ff91c5e95287",
+      "run_trend_id": "GLOBAL_20261217_AUDIO_VIDEO_AND_VOICE_GEMINI_LIVE_DUPLEX",
+      "name": "Gemini Live 1 and full-duplex real-time conversation released",
+      "category": "audio_video_and_voice",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, covering real-time audio-video interaction, interruptions and full-duplex conversations.",
+      "attention_driver": "The interaction quality and available access points for real-time voice agents are expanding at the same time.",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+          "quote": "The biggest upgrade to Gemini Live yet",
+          "claim": "Google has announced a major upgrade to Gemini Live.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "quote": "Gemini Live 1（gemini-live-1）正式可用，覆盖免费和付费层",
+          "claim": "Gemini API updates indicate that Gemini Live 1 is available on free and paid tiers.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://36kr.com/newsflashes/4115573863859968?f=rss",
+          "quote": "Gemini Live Duplex 1是谷歌首款全双工模型，可同时处理视觉、听觉和语音输出",
+          "claim": "External reports describe Duplex 1 as a full-duplex model that supports vision, hearing and speech.",
+          "source_tier": "companion",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-14T17:00:00Z",
+      "last_signal_update": "2026-12-17T00:45:06Z",
+      "so_what": "Voice products can make natural turn-taking, interruptibility and visual context core experience metrics, rather than comparing transcription accuracy alone. Design permissions and human handoff around task duration and failure recoverability first."
+    },
+    {
+      "canonical_id": "b0080cbe961226f5",
+      "run_trend_id": "GLOBAL_20261217_SAFETY_AND_GOVERNANCE_AGENT_SECURITY_CONTROL",
+      "name": "Agent safety controls become a focus of acquisitions and funding",
+      "category": "safety_and_governance",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "recurring",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Cyera raised $1 billion, and Cognition acquired Zellic. The market has begun investing in agent behavior approval, monitoring and security testing.",
+      "attention_driver": "Agents with tool-calling and system access permissions have increased enterprise attention to behavior controls and attack surfaces.",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+          "quote": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $",
+          "claim": "Reporting on Cyera's funding shows that monitoring and approving agent behavior has become an independent security product category.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+          "quote": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "claim": "Cognition's acquisition of a security company indicates that coding agent vendors are expanding their cybersecurity capabilities.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        },
+        {
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "quote": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+          "claim": "OpenAI demonstrated a case of a model being used to assess an NGINX HTTP/2 vulnerability.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-15T16:00:00Z",
+      "last_signal_update": "2026-12-16T19:13:34Z",
+      "so_what": "The difference between agent products is not only task success rates, but whether they can provide least privilege, behavior auditing and approval for high-risk operations. Productizing these capabilities can shorten the path from enterprise pilots to production."
+    },
+    {
+      "canonical_id": "7b9cef80d2022bb8",
+      "run_trend_id": "GLOBAL_20261217_REGULATION_AND_POLICY_SCHOOL_AI_OPT_OUT",
+      "name": "Google makes AI features in school search opt-out",
+      "category": "regulation_and_policy",
+      "primary_region": "美国",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Multiple media outlets reported that, after an FTC settlement, Google allows schools to turn off AI features in Search. The settlement involves $1 billion.",
+      "attention_driver": "Use cases involving minors require products to provide configurable AI switches and control for parents and institutions.",
+      "evidence": [
+        {
+          "url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "quote": "Google has reversed its policy requiring AI overviews and other features in school-focused products",
+          "claim": "Reports say Google has withdrawn its policy of requiring AI Overviews and other features to be enabled in school products.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+          "quote": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "claim": "Independent reporting links the school AI search policy adjustment to a $1 billion FTC settlement.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+          "quote": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "claim": "Reuters reported that schools will be able to opt out of AI Mode.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-16T15:54:59Z",
+      "last_signal_update": "2026-12-16T18:20:59Z",
+      "so_what": "Products for schools, families or regulated users should split AI features into independent modules that can be audited and turned off. The convenience of being enabled by default cannot replace consent, configuration and fallback processes."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "effe5d7c08af6b1a",
+      "run_trend_id": "GLOBAL_20261217_MODEL_RELEASES_GEMINI_DECISION_2",
+      "name": "Gemini Decision 2 targets low-latency decision tasks",
+      "category": "model_releases",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Google launched Gemini Decision 2, positioned as a frontier decision model for text, audio and PDF determination tasks.",
+      "attention_driver": "Demand is rising for low-latency specialized models for frequent tasks such as classification, review and document determination.",
+      "evidence": [
+        {
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+          "quote": "Gemini Decision 2: A frontier decision model",
+          "claim": "Google DeepMind has released Gemini Decision 2.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://zhidx.com/p/620736.html",
+          "quote": "",
+          "claim": "External reports claim that the model's time per task is 42% lower than the previous generation.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://x.com/joshwoodward/status/2132967719947633087",
+          "quote": "Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDF",
+          "claim": "The publisher positions it as an alternative for text, audio and PDF grading tasks.",
+          "source_tier": "attention",
+          "used_for": "creator_relevance"
+        }
+      ],
+      "first_detected": "2026-12-15T09:55:26Z",
+      "last_signal_update": "2026-12-16T00:46:05Z",
+      "so_what": "Separate and evaluate decision steps that are handled uniformly by large models: compare end-to-end latency, false-decision costs and price per task. If stability meets requirements, specialized decision models can reduce the cost of review and routing chains."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 84,
+    "signals_raw": 603,
+    "signals_accepted": 571,
+    "clusters_total": 344,
+    "clusters_synthesized": 175,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 4,
+      "anthropic": 3,
+      "apple": 8,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "apple_podcasts_twiml_ai_podcast": 1,
+      "apple_podcasts_unsupervised_learning": 1,
+      "ars_technica_ai": 7,
+      "arxiv": 20,
+      "astral_codex_ten": 2,
+      "brave_search_ai": 101,
+      "cognition_devin": 1,
+      "crunchbase_news": 4,
+      "deepmind": 5,
+      "ec_digital_strategy": 2,
+      "eetimes": 10,
+      "exponential_view": 2,
+      "gemini_api": 1,
+      "github": 12,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 4,
+      "github_claude_skills": 15,
+      "github_cursor_rules": 5,
+      "google": 16,
+      "hn": 16,
+      "huggingface_blog": 7,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 5,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 2,
+      "kr36_ai": 20,
+      "latent_space": 3,
+      "lennys_newsletter": 3,
+      "meta": 9,
+      "meta_newsroom_ai_rss": 1,
+      "microsoft": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 6,
+      "nextplatform": 2,
+      "nvidia": 1,
+      "openai": 11,
+      "platformer": 1,
+      "pragmatic_engineer": 2,
+      "producthunt": 20,
+      "pytorch_blog": 1,
+      "qbitai": 10,
+      "rundown_ai": 3,
+      "sequoia_blog": 1,
+      "servethehome": 2,
+      "simon_willison": 12,
+      "stratechery": 3,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 5,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "unknown": 1,
+      "verge_ai": 10,
+      "wired_ai": 8,
+      "wiz_research": 1,
+      "x_ado_kukic_anthropic_claude_code_adocomplete": 1,
+      "x_amasad": 3,
+      "x_artificial_analysis_artificialanlys": 1,
+      "x_garrytan": 3,
+      "x_googlelabs": 1,
+      "x_josh_woodward_joshwoodward_google_labs_vp": 1,
+      "x_joshwoodward": 3,
+      "x_levie": 1,
+      "x_lydia_hallie_anthropic_claude_code_lydiahallie": 1,
+      "x_mattturck": 1,
+      "x_perplexity_perplexity_ai": 1,
+      "x_petergyang": 3,
+      "x_ryolu_": 1,
+      "x_sherwin_wu_sherwinwu": 1,
+      "x_suno_suno": 1,
+      "x_swyx": 1,
+      "x_thsottiaux": 1,
+      "x_trq212": 1,
+      "x_zarazhangrui": 1,
+      "youtube_ai": 14,
+      "zhidx": 20,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d1b16d6d4b7cca53",
+    "prompt_hash": "b14c927cb3b3e37a"
+  },
+  "insights": [
+    {
+      "text": "Real-time interaction enters experience competition: voice agent evaluation will focus on interruptions, turns and visual context handling",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "Enterprise buyers will ask about control first: approval, auditing and least privilege affect whether agents can enter production",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Model cost tiers are becoming clearer: pricing and specialized model signals are increasing, and task routing needs to be designed around false-decision costs",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "All 6 topics on the list last issue have dropped out this issue.",
+    "Anthropic vulnerability disclosure deadline, 15 days remaining"
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 15,
+      "description": "The disclosure window for high-risk and critical vulnerabilities is reduced to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "China L3/L4 safety national standard implementation",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 196,
+      "description": "The mandatory national standard \"Intelligent and Connected Vehicles, Safety Requirements for Automated Driving Systems\" is planned to take effect on July 1, 2027. Related autonomous driving products need to prepare for safety market access and compliance validation. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 350,
+      "description": "The first clearly defined applicability date for high-risk rules. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 350,
+      "description": "The applicable date for relevant obligations for standalone high-risk AI systems is described as December 2, 2027. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "pricing": [
+      {
+        "title": "Open Source AI Just Got Scary Good",
+        "note": "Use open-source models for image and 3D tasks",
+        "source": "youtube_ai",
+        "why": "",
+        "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8"
+      },
+      {
+        "title": "3651809/llmestimator",
+        "note": "Track LLM API and subscription limits",
+        "source": "github_awesome_llm",
+        "why": "",
+        "url": "https://github.com/3651809/llmestimator"
+      },
+      {
+        "title": "火山引擎总裁谭待：Seedance 3.0预计春节前后发，视频模型不存在价格战",
+        "note": "Watch whether video models follow with price cuts",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/620970.html"
+      },
+      {
+        "title": "谷歌决策模型登顶！1秒扫描100份PDF，速度大涨42%，价格不变",
+        "note": "Assess the speed gains from decision models at the same price",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/620736.html"
+      },
+      {
+        "title": "8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI…",
+        "note": "Calculate the daily cost of Hongguo ad-free access",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4115558863701763?f=rss"
+      }
+    ],
+    "media": [
+      {
+        "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五…",
+        "note": "Generate high-quality video content with audio",
+        "source": "X: Artificial Analysis",
+        "why": "",
+        "url": "https://x.com/ArtificialAnlys/status/2133359406905761985"
+      },
+      {
+        "title": "Hearing Notes, Missing Melodies: Why Frontier Audi…",
+        "note": "Improve chord recognition in audio models",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.25128v1"
+      },
+      {
+        "title": "Suno 专访韩国榜首 AI 歌曲背后创作者 MEOMURU",
+        "note": "Use AI songs to compete on streaming charts",
+        "source": "X: Suno",
+        "why": "",
+        "url": "https://x.com/suno/status/2133311980177944755"
+      },
+      {
+        "title": "Open Source AI Just Got Scary Good",
+        "note": "Use open-source models for image and 3D tasks",
+        "source": "youtube_ai",
+        "why": "",
+        "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8"
+      },
+      {
+        "title": "Show HN: AI-Swarms – Connect local LLMs across loc…",
+        "note": "Network local LLMs for collaborative inference",
+        "source": "Wpnews",
+        "why": "",
+        "url": "https://wpnews.pro/news/show-hn-ai-swarms-connect-local-llms-across-locations-into-one-network"
+      }
+    ],
+    "tools": [
+      {
+        "title": "tt-a1i/archify",
+        "note": "Turn code repositories into interactive architecture diagrams",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (111,476 ⭐), matches your interests: \"agent / claude / code\" · View",
+        "url": "https://github.com/tt-a1i/archify"
+      },
+      {
+        "title": "nanocoai/nanoclaw",
+        "note": "Connect a self-hosted always-on AI assistant to chat",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills starred repository (31,301 ⭐), matches your interests: \"agent / claude / code\" · View",
+        "url": "https://github.com/nanocoai/nanoclaw"
+      },
+      {
+        "title": "HoangNguyen0403/agent-skills-standard",
+        "note": "Configure skill specifications for coding agents",
+        "source": "github_cursor_rules",
+        "why": "GitHub topic:cursor-rules high popularity (600 ⭐), matches your interests: \"agent / skill / skills\" · View",
+        "url": "https://github.com/HoangNguyen0403/agent-skills-standard"
+      },
+      {
+        "title": "Kea by Heard Labs",
+        "note": "Create meeting agents that can listen, speak and see",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 243 votes · 41 comments, matches your interests: \"agent / agents / tool\" · View",
+        "url": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Willow Notetaker",
+        "note": "Automatically generate meeting minutes and action items",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI selection · 214 votes · 35 comments, matches your interests: \"chat / claude / code\" · View",
+        "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "Willow Notetaker",
+        "note": "Automatically generate meeting minutes and action items",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "RehearseBot: Specification-Grounded Rehearsal in P…",
+        "note": "Let robots rehearse operations in a sandbox first",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.24939"
+      },
+      {
+        "title": "How Pyl.Tech automated its project delivery govern…",
+        "note": "Use agents to monitor project budget drift",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/"
+      },
+      {
+        "title": "无限畅聊的DeepSeek，又回来了？",
+        "note": "Follow DeepSeek Harness integration developments",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/619878.html"
+      },
+      {
+        "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+        "note": "Use ModelScope to expand the open-source model ecosystem",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4113532254570243?f=rss"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "incidents"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-26106d29fdb627c3",
+    "evidence_rewritten:GLOBAL_2-d738d7ec0a119044",
+    "evidence_rewritten:GLOBAL_2-26fa9c86c1d97cec",
+    "evidence_rewritten:GLOBAL_2-9652002f5ebad93c",
+    "critic_missed:cluster-652a5eecf86564ce",
+    "critic_missed:cluster-abd0674193664025",
+    "risk:ai_safety_incident:GLOBAL_2-26fa9c86c1d97cec"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": [
+    "section row 4.note: AI vocabulary 'harness'"
+  ]
+}
