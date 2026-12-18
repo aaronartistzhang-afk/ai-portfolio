@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Wed, 16 Dec 2026 17:00:23 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <item>
+      <title>Claude extends voice input to desktop apps</title>
+      <link>https://aaronzhang.ai/tie/2026-12-17</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:21 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Voice is entering the desktop execution layer: input, translation and computer use are gaining attention at the same time, and reliable confirmation and undo design will differentiate the experience&lt;/li&gt;&lt;li&gt;Multimodal systems need evaluation by task chain: content generation follows voice clarification, and quality and provenance prompts should be part of the default interface&lt;/li&gt;&lt;li&gt;Inference costs are still falling: multiple new products compete on price, and products need to include model routing in gross margin design&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Gemini Live 1 and full-duplex real-time conversation released</title>
       <link>https://aaronzhang.ai/tie/2026-12-16</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-05</guid>
       <pubDate>Thu, 05 Nov 2026 17:00:27 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Delivery constraints enter product planning: community permitting for compute campuses affects regional capacity and launch timing, so release plans need to reserve alternative regions&lt;/li&gt;&lt;li&gt;Security agents are billed by outcome: vulnerability discovery, validation and remediation are linked into one workflow, and value depends on deliverables that can be rolled back&lt;/li&gt;&lt;li&gt;The agent tool layer is still expanding: MCP and the developer tools ecosystem show new signals, and products need to control the boundaries of tool calls&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Code agents drive upgrades to version control infrastructure</title>
-      <link>https://aaronzhang.ai/tie/2026-11-04</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 17:00:21 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Concurrent agents hit code collaboration first, Codex expansion puts version throughput and auditing ahead of product usability&lt;/li&gt;&lt;li&gt;Creative generation now requires a delivery chain, GIF generation, editing and export need to be measured as one task&lt;/li&gt;&lt;li&gt;Agent access surfaces continue to expand, MCP and mobile capabilities appear at the same time, permissions and data scope must be defined first&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
