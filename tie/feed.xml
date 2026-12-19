@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Thu, 17 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <item>
+      <title>Gemini Helium targets low-cost agent tasks</title>
+      <link>https://aaronzhang.ai/tie/2026-12-18</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:21 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Lightweight models are starting to be priced by task: cost comparisons for high-concurrency agents need to include failure retries and response latency&lt;/li&gt;&lt;li&gt;Real-time assistants require redesigned interaction states: after video and voice run in parallel, permissions and interruption handling directly affect usability&lt;/li&gt;&lt;li&gt;Agent tools are starting to connect to business data: framework layers place greater emphasis on governed metrics and observable interfaces&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Claude extends voice input to desktop apps</title>
       <link>https://aaronzhang.ai/tie/2026-12-17</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 17:00:17 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Agent state becomes a product surface: persistent tasks require memory, budgets, and human takeover to be visible controls&lt;/li&gt;&lt;li&gt;Open model selection depends more on the deployment ledger: licenses and real task success rates will affect product direction more than a single leaderboard&lt;/li&gt;&lt;li&gt;Cost signals have formed a theme: 5 pricing and cost signals have appeared, and unit task cost should be part of feature tradeoffs&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Data center expansion faces community permitting constraints</title>
-      <link>https://aaronzhang.ai/tie/2026-11-05</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 17:00:27 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Delivery constraints enter product planning: community permitting for compute campuses affects regional capacity and launch timing, so release plans need to reserve alternative regions&lt;/li&gt;&lt;li&gt;Security agents are billed by outcome: vulnerability discovery, validation and remediation are linked into one workflow, and value depends on deliverables that can be rolled back&lt;/li&gt;&lt;li&gt;The agent tool layer is still expanding: MCP and the developer tools ecosystem show new signals, and products need to control the boundaries of tool calls&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

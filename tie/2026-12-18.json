@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-18",
+  "executed_at": "2026-12-19T01:00:21.547554Z",
+  "run_id": "2026-12-16-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-16T12:00:21.547517+11:00",
+    "to": "2026-12-19T12:00:21.547517+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-19T12:00:21.547517+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "c751262af929430e",
+      "run_trend_id": "GLOBAL_20261219_INFERENCE_ECONOMICS_GEMINI_HELIUM",
+      "name": "Gemini Helium targets low-cost agent tasks",
+      "category": "inference_economics",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "Google launches Gemini Helium. External reports position it as a faster, cheaper model for coding, everyday workflows, and agents.",
+      "attention_driver": "Model competition is starting to use low token consumption and task throughput as product selling points.",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "quote": "Introducing Gemini Helium",
+          "claim": "Google officially launches Gemini Helium.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+          "quote": "a faster, cheaper AI model for coding, routine workflows, and AI agents",
+          "claim": "Independent reports describe Helium as a low-cost, fast model for coding, workflows, and agents.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+          "quote": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "claim": "Media reports emphasize that Helium delivers stronger performance than Hydrogen with fewer tokens.",
+          "source_tier": "attention",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-18T16:00:00Z",
+      "last_signal_update": "2026-12-18T18:34:29Z",
+      "so_what": "Model selection should expand beyond single-run results to compare cost per task, latency, and failure retry costs. For high-frequency workflows, test lightweight models with escalation routing before defaulting to the strongest model."
+    },
+    {
+      "canonical_id": "d59a69ce9d01d1e1",
+      "run_trend_id": "GLOBAL_20261219_AUDIO_VIDEO_AND_VOICE_OPENAI_LIVE_INTELLIGENT_UI",
+      "name": "OpenAI advances real-time video and intelligent interfaces together",
+      "category": "audio_video_and_voice",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "accelerating",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "OpenAI releases GPT-Live-1.2 full-duplex video capabilities and discloses the response format and client runtime design for ChatGPT Intelligent UI.",
+      "attention_driver": "Real-time seeing, listening, speaking, and dynamic interface generation are being advanced together for general product interactions.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "quote": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+          "claim": "OpenAI officially releases GPT-Live-1.2 with full-duplex video support.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "quote": "How we built Intelligent UI in ChatGPT",
+          "claim": "OpenAI discloses its implementation approach for ChatGPT intelligent interfaces.",
+          "source_tier": "primary_release",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time",
+          "quote": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+          "claim": "Independent reports confirm that GPT-Live-1.2 processes visual and voice inputs and outputs simultaneously.",
+          "source_tier": "independent_validation",
+          "used_for": "momentum"
+        }
+      ],
+      "first_detected": "2026-12-18T08:00:00Z",
+      "last_signal_update": "2026-12-18T17:43:37Z",
+      "so_what": "Multimodal assistants are no longer only chat windows. Products need to design video permissions, interruption handling, and task-state visibility in advance. Prioritize evaluation with real continuous tasks rather than testing only single-turn voice or visual Q&A."
+    },
+    {
+      "canonical_id": "a66d3afa82554e53",
+      "run_trend_id": "GLOBAL_20261219_SAFETY_AND_GOVERNANCE_AGENT_OVERSIGHT_MEASUREMENT",
+      "name": "Agent oversight moves toward measurable verification",
+      "category": "safety_and_governance",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "high",
+      "summary": "OpenAI proposes methods for measuring human oversight in research involving agents. Research from the same period focuses on causal verification of agent responsibility and behavioral gaps in long-running tasks.",
+      "attention_driver": "As autonomous execution increases, teams need to prove when humans intervene, whether interventions change outcomes, and how responsibility is assigned.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "quote": "OpenAI measures human oversight in AI research",
+          "claim": "OpenAI releases work on measuring human oversight in research involving agents.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
+          "quote": "AI agents handle real everyday tasks over days and weeks",
+          "claim": "PSI Bench extends agent evaluation to real tasks spanning days and weeks.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.29395v1",
+          "quote": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+          "claim": "Research proposes that agent responsibility requires causal verification rather than only behavioral measurement.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-18T05:00:00Z",
+      "last_signal_update": "2026-12-18T11:30:00Z",
+      "so_what": "Record human approvals, override actions, and outcome corrections as queryable events rather than retaining only chat logs. Deployment evaluations should cover long-running tasks and abnormal behavior, avoiding judgments about autonomous operation based only on short-task success rates."
+    }
+  ],
+  "watch_list": [],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 81,
+    "signals_raw": 594,
+    "signals_accepted": 569,
+    "clusters_total": 347,
+    "clusters_synthesized": 167,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 2,
+      "anthropic": 1,
+      "apple": 6,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_no_priors": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "apple_podcasts_the_mad_podcast_with_matt_turck": 1,
+      "apple_podcasts_twiml_ai_podcast": 1,
+      "apple_podcasts_unsupervised_learning": 1,
+      "ars_technica_ai": 10,
+      "arxiv": 20,
+      "astral_codex_ten": 4,
+      "brave_search_ai": 104,
+      "claude": 1,
+      "cohere": 3,
+      "crunchbase_news": 4,
+      "deepmind": 2,
+      "ec_digital_strategy": 2,
+      "eetimes": 10,
+      "exponential_view": 1,
+      "github": 11,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 11,
+      "github_cursor_rules": 3,
+      "google": 18,
+      "grok_news": 1,
+      "hn": 18,
+      "huggingface_blog": 7,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 2,
+      "index_ventures": 3,
+      "infoq_ai_zh": 20,
+      "kr36_ai": 20,
+      "latent_space": 8,
+      "meta": 8,
+      "meta_ai_research_blog": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 4,
+      "nextplatform": 3,
+      "not_boring": 1,
+      "nvidia": 1,
+      "openai": 10,
+      "platformer": 2,
+      "pragmatic_engineer": 2,
+      "producthunt": 20,
+      "pytorch_blog": 5,
+      "qbitai": 10,
+      "rundown_ai": 3,
+      "semianalysis": 1,
+      "servethehome": 3,
+      "simon_willison": 16,
+      "stanford_hai_news": 1,
+      "stratechery": 4,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 4,
+      "the_decoder": 10,
+      "thinking_machines_lab_news": 2,
+      "tldr_ai": 2,
+      "transluce": 1,
+      "verge_ai": 10,
+      "wired_ai": 10,
+      "x_amasad": 2,
+      "x_arena_arena": 1,
+      "x_garrytan": 2,
+      "x_google_ai_googleai": 1,
+      "x_google_deepmind_googledeepmind": 1,
+      "x_googlelabs": 2,
+      "x_jan_leike_janleike": 1,
+      "x_joshwoodward": 2,
+      "x_levie": 1,
+      "x_openai_openai": 1,
+      "x_petergyang": 3,
+      "x_rauchg": 3,
+      "x_rohan_paul_rohanpaul_ai": 1,
+      "x_swyx": 3,
+      "x_thsottiaux": 2,
+      "youtube_ai": 12,
+      "zhidx": 17,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "d1b16d6d4b7cca53",
+    "prompt_hash": "2a5e386f3dbbafe2"
+  },
+  "insights": [
+    {
+      "text": "Lightweight models are starting to be priced by task: cost comparisons for high-concurrency agents need to include failure retries and response latency",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "Real-time assistants require redesigned interaction states: after video and voice run in parallel, permissions and interruption handling directly affect usability",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "text": "Agent tools are starting to connect to business data: framework layers place greater emphasis on governed metrics and observable interfaces",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "The 6 previously ranked topics exit this issue.",
+    "13 days remain until Anthropic's vulnerability disclosure deadline."
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 13,
+      "description": "The disclosure window for high-risk and critical vulnerabilities is shortened to 30 days, applying to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "Implementation of China's L3/L4 safety national standard",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 194,
+      "description": "The mandatory national standard, \"Intelligent and Connected Vehicles, Safety Requirements for Automated Driving Systems,\" is planned to take effect on July 1, 2027. Relevant automated driving products need to prepare for safety market access and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 348,
+      "description": "The first clear applicability date for high-risk rules. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 348,
+      "description": "The applicability date for relevant obligations on standalone high-risk AI systems is described as December 2, 2027. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "media": [
+      {
+        "title": "Show HN: AI Music Self Hosted Studio - AiNews247",
+        "note": "Self-hosted generative music creation studio",
+        "source": "Ainews247",
+        "why": "",
+        "url": "https://ainews247.org/story/357298"
+      },
+      {
+        "title": "FrontierCutBench: Benchmarking AI Agents for Profe…",
+        "note": "Evaluate agents on end-to-end video editing",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.29424v1"
+      },
+      {
+        "title": "DuplexKV: Understanding and Learning KV Cache Evic…",
+        "note": "Optimize full-duplex voice cache eviction",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.29415v1"
+      },
+      {
+        "title": "88+ top gen AI how-to guides for enterprise",
+        "note": "Consolidate a library of enterprise AI implementation guides",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+      },
+      {
+        "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+        "note": "Use the default Gemini agent to handle multi-step tasks",
+        "source": "X: Google DeepMind",
+        "why": "",
+        "url": "https://x.com/GoogleDeepMind/status/2133963961175314607"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "Mom sues Google, says Gemini urged teen daughter t…",
+        "note": "Prevent chatbots from influencing minors",
+        "source": "ars_technica_ai",
+        "why": "",
+        "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+      },
+      {
+        "title": "What to Trust, What to Learn: A Grounded Learning…",
+        "note": "Avoid self-evolving multimodal models learning the wrong behavior",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.29446"
+      },
+      {
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box…",
+        "note": "Identify hidden bias in RL judge training",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.29341"
+      },
+      {
+        "title": "PluribusBench: Can AI Agents Competently Represent…",
+        "note": "Assess whether agents fail in multi-party negotiations",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.29306"
+      },
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "note": "Use Claude skill packages for vulnerability hunting",
+        "source": "github_claude_skills",
+        "why": "",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    ],
+    "tools": [
+      {
+        "title": "OthmanAdi/planning-with-files",
+        "note": "Save coding agent plans in Markdown",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (28,667 ⭐), matches your interests in \"agent / agents / claude\" · View",
+        "url": "https://github.com/OthmanAdi/planning-with-files"
+      },
+      {
+        "title": "griddynamics/rosetta",
+        "note": "Unify coding agent rules and guardrails",
+        "source": "github_cursor_rules",
+        "why": "GitHub topic:cursor-rules is growing (385 ⭐), worth watching early, matches your interests in \"agent / agents / claude\" · View",
+        "url": "https://github.com/griddynamics/rosetta"
+      },
+      {
+        "title": "Revolte 2.0",
+        "note": "Assign agents to handle upgrades, fixes, and testing",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI featured · 329 votes · 51 comments, matches your interests in \"agent / agents / code\" · View",
+        "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Inflow AI",
+        "note": "Call contextual AI in any text box",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI featured · 299 votes · 64 comments, matches your interests in \"chat / claude / cursor\" · View",
+        "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "note": "Use Claude skill packages for vulnerability hunting",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills featured repository (39,487 ⭐), matches your interests in \"claude / code / ide\" · View",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "88+ top gen AI how-to guides for enterprise",
+        "note": "Consolidate a library of enterprise AI implementation guides",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+      },
+      {
+        "title": "Looker brings governed business metrics to the Dat…",
+        "note": "Connect Looker metrics to ChatGPT for data queries",
+        "source": "google_cloud_ai_blog",
+        "why": "",
+        "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+      },
+      {
+        "title": "flohoeller/affectui",
+        "note": "Use React components to display agent workflows",
+        "source": "github_trending",
+        "why": "",
+        "url": "https://github.com/flohoeller/affectui"
+      },
+      {
+        "title": "1万个Agent上岗！AI三年创收25亿，年Token调用量超14万亿，TCL晒出AI成绩单",
+        "note": "Deploy enterprise agent workflows at scale",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/621562.html"
+      },
+      {
+        "title": "The State of Agent Engineering — Harrison Chase &…",
+        "note": "Improve objective constraints in agent engineering",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/langchain-agents/"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "pricing"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-3e82a7f432b722a6",
+    "evidence_rewritten:GLOBAL_2-48581dd69a87b052",
+    "evidence_rewritten:GLOBAL_2-7e432941bea8c239",
+    "critic_missed:cluster-59e326b2693556f4"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}
