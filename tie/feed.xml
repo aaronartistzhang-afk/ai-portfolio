@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Fri, 18 Dec 2026 17:00:21 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:00:23 -0800</lastBuildDate>
+    <item>
+      <title>Claude 5.6 upgrades at the same price, and cost per task is worth retesting</title>
+      <link>https://aaronzhang.ai/tie/2026-12-21</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:23 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;A benchmark advantage does not guarantee gains in production: the low cost measured in benchmarks is worth retesting, and demos offered to selected partners are no commitment to delivery through the regular API.&lt;/li&gt;&lt;li&gt;Test separately whether long tasks can be stopped: completion rates do not show whether a human can detect a departure from the goal and stop the task in time.&lt;/li&gt;&lt;li&gt;New tools do not establish adoption: this issue includes orchestration updates and MCP tools. When choosing tools, first check whether they fit existing workflows.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Gemini Helium targets low-cost agent tasks</title>
       <link>https://aaronzhang.ai/tie/2026-12-18</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-09</guid>
       <pubDate>Mon, 09 Nov 2026 17:00:17 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Model selection requires retesting task flows: end-to-end design demonstrations from new models bring single-ranking comparisons back to real task success rates and permission design&lt;/li&gt;&lt;li&gt;Inference procurement adds isolation constraints: memory bandwidth and confidential computing change actual deployment costs for long-context and sensitive-data products&lt;/li&gt;&lt;li&gt;Tool-call risks come into view: as the Agent framework ecosystem expands, key and execution boundaries must come before feature access&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Persistent agents turn memory and collaboration interfaces into products</title>
-      <link>https://aaronzhang.ai/tie/2026-11-06</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 17:00:17 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Agent state becomes a product surface: persistent tasks require memory, budgets, and human takeover to be visible controls&lt;/li&gt;&lt;li&gt;Open model selection depends more on the deployment ledger: licenses and real task success rates will affect product direction more than a single leaderboard&lt;/li&gt;&lt;li&gt;Cost signals have formed a theme: 5 pricing and cost signals have appeared, and unit task cost should be part of feature tradeoffs&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
