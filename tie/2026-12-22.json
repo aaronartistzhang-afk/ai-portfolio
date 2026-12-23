@@ -1,0 +1,533 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-22",
+  "executed_at": "2026-12-23T01:00:24.229195Z",
+  "run_id": "2026-12-20-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-20T12:00:24.229156+11:00",
+    "to": "2026-12-23T12:00:24.229156+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-23T12:00:24.229156+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "b0080cbe961226f5",
+      "run_trend_id": "GLOBAL_20261222_SAFETY_AND_GOVERNANCE_AGENT_SKILL_SUPPLY_CHAIN",
+      "name": "Popularity in agent skill directories is no substitute for review",
+      "category": "safety_and_governance",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "declining",
+      "momentum": "stable",
+      "impact_level": "high",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Thousands of malicious skills reportedly made it onto the skills.sh popularity rankings. Meanwhile, developers continue to release reusable coding skill packs.",
+      "attention_driver": "Third-party skills can take actions, but their ranking does not prove they are trustworthy.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
+          "quote": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents.",
+          "claim": "The Decoder covered an investigation that found widespread contamination in the skills.sh directory.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://ithome.com/1/046/031.htm",
+          "quote": "约 9100 个恶意 AI 技能攻陷 Vercel skills.sh 热门榜单",
+          "claim": "IT之家 reported that the same incident affected the popularity rankings. This was not a separate incident.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://github.com/HoangNguyen0403/agent-skills-standard",
+          "quote": "A collection of Agent Skills Standard and Best Practice for Programming Languages, Frameworks",
+          "claim": "The repository shows how development standards can be packaged as reusable agent skills.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-22T08:32:23Z",
+      "last_signal_update": "2026-12-23T00:20:49.493000Z",
+      "so_what": "If your product lets agents install skills on their own, turn off automatic installation of unreviewed skills this week. Start with an allowlist of vetted sources and require confirmation for new permissions."
+    },
+    {
+      "canonical_id": "683e0595b72f84d5",
+      "run_trend_id": "GLOBAL_20261221_ENTERPRISE_DEPLOYMENT_MODEL_WORKFLOW_PACKAGING",
+      "name": "OpenAI and MiniMax bring models into specialized workflows",
+      "category": "enterprise_deployment",
+      "primary_region": "全球",
+      "secondary_regions": [
+        "美国",
+        "中国"
+      ],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "OpenAI packaged GPT-6.3 Astra with search and filtering tools. MiniMax announced it would develop agents with four electronic design automation vendors.",
+      "attention_driver": "Both companies are offering or developing models alongside the tools users need to complete their tasks.",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "quote": "stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "claim": "OpenAI announced that the update covers both model reasoning and its search and filtering tools.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "quote": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "claim": "OpenAI's case study on Hebbia reported fewer steps to reach a correct answer. That is not enough to generalize to other tasks.",
+          "source_tier": "primary_release",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg",
+          "quote": "MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业达成战略合作，共同研发芯片设计智能体。",
+          "claim": "MiniMax announced a joint development plan and has yet to report results from a live deployment.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-21T00:00:00Z",
+      "last_signal_update": "2026-12-22T19:00:00Z",
+      "so_what": "Start with one frequent task and connect the model to the data and tools it needs. For acceptance testing, measure how often the results are correct and which steps people still have to do by hand. Do not rely on model Q&A tests alone."
+    },
+    {
+      "canonical_id": "ab5aa44f0356a233",
+      "run_trend_id": "GLOBAL_20261221_INFERENCE_ECONOMICS_KIMI_FLASH_TASK_COST",
+      "name": "Kimi K3.2 Flash: cheap inputs do not guarantee cheap tasks",
+      "category": "inference_economics",
+      "primary_region": "全球",
+      "secondary_regions": [
+        "中国"
+      ],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "Kimi K3.2 Flash is pitched on price. The Decoder reported that it matched Pro on Intelligence Index, but averaged 277,000 output tokens per task in that evaluation.",
+      "attention_driver": "Longer outputs can easily offset a lower price per input token.",
+      "evidence": [
+        {
+          "url": "https://kimi.com/blog/kimi-k3-2-flash",
+          "quote": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型",
+          "claim": "The release summary describes Kimi K3.2 Flash as a faster, cheaper model for everyday use.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
+          "quote": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model.",
+          "claim": "The Decoder reported that Flash and Pro had the same score on the index.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
+          "quote": "Flash generates an average of 277,000 output tokens per task",
+          "claim": "The average output reported applies only to the evaluation tasks described.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://zhidx.com/p/622602.html",
+          "quote": "这一模型主打速度、成本与性能的平衡",
+          "claim": "智东西 also listed price and speed as the main selling points of the release.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-20T16:00:00Z",
+      "last_signal_update": "2026-12-22T14:12:59Z",
+      "so_what": "Do not pick a default model based on input price. Compare Flash and Pro on your own tasks. Calculate the total cost per result that passes acceptance checks and check tail latency for long tasks."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "3dde9b37443bca91",
+      "run_trend_id": "US_20261222_HARDWARE_AND_INFRA_CHIP_EXPORT_SUPPLY",
+      "name": "The US advances chip export bills and Huawei shows alternative computing hardware",
+      "category": "hardware_and_infra",
+      "primary_region": "美国",
+      "secondary_regions": [
+        "中国"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "The US Congress has reportedly sent three chip export control bills to the president. Some models are also starting to demonstrate inference support on domestic Chinese chips.",
+      "attention_driver": "Chip procurement terms may change, but the viability of alternative hardware still depends on the model and workload.",
+      "evidence": [
+        {
+          "url": "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "quote": "Congress has sent three chip export control bills to President Donald Trump's desk",
+          "claim": "The Verge reported that the three bills had been sent to the president, but the excerpt did not give an effective date.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+          "quote": "Congress to pass sweeping measures designed to slow China’s development of",
+          "claim": "WIRED also reported that the US Congress passed chip-related measures targeting China.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+          "quote": "The Atlas 950 is China’s best attempt to catch up in the AI arms race",
+          "claim": "WIRED described Huawei's Atlas 950 as an attempt to offer a domestic computing alternative. It did not establish that it could replace existing options across the board.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://zhidx.com/p/622602.html",
+          "quote": "Kimi首款Flash模型来了！华为昇腾、阿里平头哥芯片能跑，附一手实测",
+          "claim": "智东西 reported that Kimi K3.2 Flash supports inference on two types of domestic chips.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-21T10:45:00Z",
+      "last_signal_update": "2026-12-22T02:34:55Z",
+      "so_what": "Teams planning deployments across regions can use one real workload to measure throughput and migration costs on alternative hardware. Procurement schedules should still follow official rules and supplier delivery commitments."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 77,
+    "signals_raw": 525,
+    "signals_accepted": 504,
+    "clusters_total": 289,
+    "clusters_synthesized": 143,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "amazon": 2,
+      "anthropic": 2,
+      "apple": 1,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_lex_fridman_podcast": 1,
+      "apple_podcasts_no_priors": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "ars_technica_ai": 5,
+      "arxiv": 20,
+      "astral_codex_ten": 2,
+      "brave_search_ai": 103,
+      "crunchbase_news": 2,
+      "deepmind": 1,
+      "dwarkesh_blog": 1,
+      "eetimes": 10,
+      "exponential_view": 3,
+      "fireworks_ai": 1,
+      "gary_marcus": 4,
+      "github": 13,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 4,
+      "github_claude_skills": 16,
+      "github_cursor_rules": 4,
+      "google": 5,
+      "hacker_news_ai": 1,
+      "hn": 19,
+      "huggingface_blog": 2,
+      "huggingface_papers": 18,
+      "ieee_spectrum_ai": 2,
+      "infoq_ai_zh": 20,
+      "it": 3,
+      "kr36_ai": 20,
+      "latent_space": 3,
+      "lennys_newsletter": 3,
+      "meta": 3,
+      "minimax": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 2,
+      "moonshot_ai_kimi_blog": 1,
+      "nextplatform": 4,
+      "one_useful_thing": 1,
+      "openai": 8,
+      "pragmatic_engineer": 1,
+      "producthunt": 20,
+      "pytorch_blog": 1,
+      "qbitai": 10,
+      "semianalysis": 1,
+      "servethehome": 2,
+      "simon_willison": 8,
+      "stratechery": 2,
+      "techcrunch_ai": 20,
+      "techcrunch_venture": 2,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "verge_ai": 10,
+      "waymo_blog": 1,
+      "wired_ai": 8,
+      "x_alexalbert__": 1,
+      "x_amandaaskell": 1,
+      "x_amasad": 2,
+      "x_arena_arena": 1,
+      "x_bcherny": 3,
+      "x_claude_devs_claudedevs": 2,
+      "x_cognition_cognition": 1,
+      "x_googlelabs": 1,
+      "x_openrouter_openrouter": 1,
+      "x_petergyang": 3,
+      "x_rauchg": 2,
+      "x_swyx": 3,
+      "x_thsottiaux": 3,
+      "x_trq212": 1,
+      "youtube_ai": 9,
+      "zh_podcast_guigu101": 1,
+      "zhidx": 14,
+      "zvi_mowshowitz": 3,
+      "zyphra_research": 1
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "22aa04d0a376df68",
+    "prompt_hash": "4814520fca3a68d3"
+  },
+  "insights": [
+    {
+      "text": "Popular skills can still pose risks. Malicious entries appeared in the skill rankings, so popularity should not determine what can be installed.",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "text": "Model scores cannot tell you the cost of delivery. Use the same set of real tasks to measure the pass rate, then calculate the total cost per passing result.",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Apps can access audio and video directly. Claude Artifacts can access the camera and microphone. When building an interactive prototype, first check whether the permission prompts are clear.",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "Claude 5.6 is an upgrade at the same price, so cost per task is worth retesting. It did not make the list this issue.",
+    "Anthropic vulnerability disclosure deadline: 9 days left",
+    "LMArena (Chatbot Arena) Elo: Gemini 4 Carbon 1539 → GPT-6.3 Astra 1545"
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 9,
+      "description": "The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "China's L3/L4 national safety standard takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 190,
+      "description": "The mandatory national standard \"Intelligent connected vehicles: Safety requirements for automated driving systems\" is scheduled to take effect on July 1, 2027. The automated driving products it covers need to prepare for safety approval and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 344,
+      "description": "The first clearly specified date when the high-risk rules apply. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 344,
+      "description": "December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [
+    {
+      "benchmark": "LMArena (Chatbot Arena) Elo",
+      "from": "Gemini 4 Carbon 1539",
+      "to": "GPT-6.3 Astra 1545",
+      "url": "https://metatext.io/benchmarks/lmarena-elo"
+    }
+  ],
+  "sections": {
+    "pricing": [
+      {
+        "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmar…",
+        "note": "Calculate output costs at Flash's low prices",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+      },
+      {
+        "title": "5系报价跌破23万？！宝马降价降出热搜了",
+        "note": "Follow up on BMW 5 Series quotes below 230,000",
+        "source": "qbitai",
+        "why": "",
+        "url": "https://www.qbitai.com/2026/12/518770.html"
+      },
+      {
+        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SO…",
+        "note": "Assess the tenfold drop in the cost of Claude's intelligence",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+      },
+      {
+        "title": "Kimi终于听劝了！新模型价格只剩旗舰零头，速度快得不像Kimi",
+        "note": "Use Kimi Flash for frequent calls to flagship models",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/622852.html"
+      },
+      {
+        "title": "Models & Pricing | DeepSeek API Docs",
+        "note": "Compare DeepSeek's new API pricing tiers",
+        "source": "Deepseek",
+        "why": "",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+      }
+    ],
+    "media": [
+      {
+        "title": "Why AI is creating a boom of new artists | Inside…",
+        "note": "Generate music with AI and design a retention loop",
+        "source": "lennys_newsletter",
+        "why": "",
+        "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
+      },
+      {
+        "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+        "note": "Add camera and microphone access to Claude apps",
+        "source": "X: Claude Devs",
+        "why": "",
+        "url": "https://x.com/ClaudeDevs/status/2135482569533657371"
+      },
+      {
+        "title": "AI’s Next New Thing Could Be an Old Idea",
+        "note": "Assess whether RNNs could replace Transformers",
+        "source": "ieee_spectrum_ai",
+        "why": "",
+        "url": "https://spectrum.ieee.org/recurrent-neural-network"
+      },
+      {
+        "title": "OpenAI、Anthropic杀疯了！大模型接管机器人，如何守住安全底线？",
+        "note": "Use large models to complete unfamiliar robotics tasks",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/622794.html"
+      },
+      {
+        "title": "Here are my favorite AI models for each use case a…",
+        "note": "Choose models for long coding and writing tasks",
+        "source": "@petergyang",
+        "why": "",
+        "url": "https://x.com/petergyang/status/2135156368684495254"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "European banks are getting hit with twice as many…",
+        "note": "Strengthen banks' cyber incident response procedures",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/"
+      },
+      {
+        "title": "SovereignTech Becomes Law: What the EU Cloud and A…",
+        "note": "Assess EU cloud AI sovereignty compliance risks",
+        "source": "Tobias-Weiss",
+        "why": "",
+        "url": "https://tobias-weiss.org/content/ai/sovereigntech-eu-cloud-ai-development-act-2027"
+      },
+      {
+        "title": "Signals and Limits of Black-Box Text Watermark Det…",
+        "note": "Verify the reliability of black-box watermark detection",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.35509v1"
+      },
+      {
+        "title": "Multi-Agent Negotiation: Disentangling Role-Based…",
+        "note": "Check for role bias in multi-agent negotiations",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.35473v1"
+      },
+      {
+        "title": "Grammarly settles lawsuit from authors over its AI…",
+        "note": "Prevent AI features from using experts' names without permission",
+        "source": "verge_ai",
+        "why": "",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      }
+    ],
+    "tools": [
+      {
+        "title": "code-yeongyu/oh-my-openagent",
+        "note": "Use prompts to orchestrate batch image workflows",
+        "source": "github_claude_skills",
+        "why": "Popular GitHub repository under topic:claude-skills (71,626 ⭐). Matches your interests: \"agent / code / prompt\" · View",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent"
+      },
+      {
+        "title": "sergebulaev/linkedin-skills",
+        "note": "Write LinkedIn content in batches from the terminal",
+        "source": "github_awesome_claude",
+        "why": "Popular GitHub repository under topic:awesome-claude (6,739 ⭐). Matches your interests: \"claude / code / skill\" · View",
+        "url": "https://github.com/sergebulaev/linkedin-skills"
+      },
+      {
+        "title": "KnowifyLab/Understand-Anything",
+        "note": "Turn code into an interactive knowledge graph",
+        "source": "github_claude_skills",
+        "why": "Popular GitHub repository under topic:claude-skills (97,401 ⭐). Matches your interests: \"claude / code / copilot\" · View",
+        "url": "https://github.com/KnowifyLab/Understand-Anything"
+      },
+      {
+        "title": "Claude Opus 5.6",
+        "note": "Build simulations and 3D visualizations with Claude",
+        "source": "producthunt_ai",
+        "why": "Featured in AI on Product Hunt · 228 votes · 9 comments. Matches your interests: \"anthropic / claude / code\" · View",
+        "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "MotionUIKit",
+        "note": "Polish pages quickly with animation templates",
+        "source": "producthunt_ai",
+        "why": "Featured in AI on Product Hunt · 125 votes · 18 comments. Matches your interests: \"agent / coding / mcp\" · View",
+        "url": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ]
+  },
+  "sections_missing": [
+    "frameworks"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-566d99bb7105b9a4",
+    "evidence_rewritten:GLOBAL_2-2c74a8905bade633",
+    "evidence_rewritten:US_20261-97ba77b59cef4f72",
+    "critic_missed:cluster-1e874b3201ba8146",
+    "critic_missed:cluster-cbe659da97f007dd",
+    "risk:regulatory_political:US_20261-97ba77b59cef4f72"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}

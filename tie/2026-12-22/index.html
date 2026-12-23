@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>AI Daily — 2026-12-22</title>
+<meta name="description" content="Thousands of malicious skills reportedly made it onto the skills.sh popularity rankings. Meanwhile, developers continue to release reusable coding skill packs.">
+<link rel="canonical" href="https://aaronzhang.ai/tie/2026-12-22">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aaronzhang.ai">
+<meta property="og:title" content="AI Daily — 2026-12-22">
+<meta property="og:description" content="Thousands of malicious skills reportedly made it onto the skills.sh popularity rankings. Meanwhile, developers continue to release reusable coding skill packs.">
+<meta property="og:url" content="https://aaronzhang.ai/tie/2026-12-22">
+<meta property="og:image" content="https://aaronzhang.ai/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aaronzhang42">
+<meta name="twitter:creator" content="@aaronzhang42">
+<link rel="alternate" type="application/rss+xml" title="AI Daily" href="https://aaronzhang.ai/tie/feed.xml">
+<link rel="stylesheet" href="/tie/tie.css">
+</head>
+<body>
+<main>
+
+  <header class="site">
+    <a class="name" href="/">
+      <svg width="21" height="21" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+        <path d="M94.5 36.5C82.8 22.5 61.6 18.2 44.8 27.5C25.2 38.3 18.1 63 28.9 82.6C39.7 102.2 64.4 109.3 84 98.5C94.6 92.7 101.4 82.9 103.4 72.1" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="64" cy="64" r="13.5" fill="currentColor"/><circle cx="93.1" cy="34.9" r="8.5" fill="currentColor"/><circle cx="31.7" cy="87" r="8.5" fill="currentColor"/>
+        <circle cx="64" cy="64" r="31" stroke="currentColor" stroke-opacity="0.18" stroke-width="2"/>
+      </svg>
+      Aaron Zhang
+    </a>
+    <a href="/#writing">Writing</a>
+    <details class="menu">
+      <summary>AI Daily</summary>
+      <div class="menupanel">
+        <a href="/tie/?from=menu"><b>Today's issue</b><span>The three trends published this US weekday</span></a>
+        <a href="/tie/archive?from=menu"><b>Archive</b><span>Every issue so far, quiet days included</span></a>
+        <a href="/tie/how-it-works?from=menu"><b>How it works</b><span>How the sources become three trends, in two pictures</span></a>
+        <a href="/tie/sources?from=menu"><b>What it reads</b><span>Every source and how much weight it carries</span></a>
+        <a href="/tie/data?from=menu"><b>Get it as data</b><span>A JSON file per issue. No key, no rate limit</span></a>
+        <a href="/tie/terms?from=menu"><b>Licence</b><span>MIT, and what that lets you do with the data</span></a>
+      </div>
+    </details>
+    <a href="/deck/?from=nav">Talk</a>
+    <a href="/about/">About</a>
+  </header>
+
+  <div class="tiegrid">
+  <article class="tie">
+    <p class="crumb"><a href="/tie/">AI Daily</a><span class="sep">/</span><a href="/tie/archive">Archive</a><span class="sep">/</span><span class="here">Issue</span> <span class="sep">&middot;</span> 2026-12-22</p>
+    <h1>AI Daily</h1>
+    <p class="dek">Three trends a day, each bound to a quoted source. Machine-produced over
+    93 sources; nothing hand-picked. <a href="/tie/how-it-works">How it works</a>.</p>
+
+    <p class="runbar"><span class="live"></span> <b>~3 min read</b>
+      &middot; covering 19&ndash;22 December &middot; updated weekdays, 17:10 Pacific</p>
+
+    <div class="ribbon">
+      <p><span class="lbl">Deadlines</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener"><b>9d</b> Anthropic vulnerability disclosure deadline</a> <span class="sep">·</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener"><b>190d</b> China&#x27;s L3/L4 national safety standard takes effect</a> <span class="sep">·</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener"><b>344d</b> EU AI Act high-risk rules</a> <a class="more" href="#deadlines">see all 4 &rarr;</a></p>
+      <p><span class="lbl">Leaderboard</span> <a href="https://metatext.io/benchmarks/lmarena-elo" rel="nofollow noopener">LMArena (Chatbot Arena) Elo <s>Gemini 4 Carbon 1539</s> &rarr; <b>GPT-6.3 Astra 1545</b></a></p>
+    </div>
+
+    <section class="lead">
+      <h2 id="the-read">The read</h2>
+      <ul>
+        <li>Popular skills can still pose risks. Malicious entries appeared in the skill rankings, so popularity should not determine what can be installed. <a class="xref" href="#t1">#1</a></li>
+        <li>Model scores cannot tell you the cost of delivery. Use the same set of real tasks to measure the pass rate, then calculate the total cost per passing result. <a class="xref" href="#t2">#2</a> <a class="xref" href="#t3">#3</a></li>
+        <li>Apps can access audio and video directly. Claude Artifacts can access the camera and microphone. When building an interactive prototype, first check whether the permission prompts are clear. </li>
+      </ul>
+    </section>
+
+    <p class="counts"><b>1</b> major &middot; <b>2</b> watch
+      &middot; <b>1</b> monitoring</p>
+
+    <article class="trend major" id="t1">
+      <p class="rank"><span class="tag">#1 MAJOR</span> <span>Safety &amp; governance</span></p>
+      <h2 id="popularity-in-agent-skill-directories-is-no-substitute-for-review">Popularity in agent skill directories is no substitute for review</h2>
+      <p class="stage"><b>High impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 1 independent, 2 press</span></p>
+      <p class="body">Thousands of malicious skills reportedly made it onto the skills.sh popularity rankings. Meanwhile, developers continue to release reusable coding skill packs.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>If your product lets agents install skills on their own, turn off automatic installation of unreviewed skills this week. Start with an allowlist of vetted sources and require confirmation for new permissions.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents.&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· why it matters</span>
+          <a href="https://ithome.com/1/046/031.htm" rel="nofollow noopener">ithome.com</a></p>
+        <p class="quote">&ldquo;约 9100 个恶意 AI 技能攻陷 Vercel skills.sh 热门榜单&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://github.com/HoangNguyen0403/agent-skills-standard" rel="nofollow noopener">github.com</a></p>
+        <p class="quote">&ldquo;A collection of Agent Skills Standard and Best Practice for Programming Languages, Frameworks&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t2">
+      <p class="rank"><span class="tag">#2 WATCH</span> <span>Enterprise deployment</span></p>
+      <h2 id="openai-and-minimax-bring-models-into-specialized-workflows">OpenAI and MiniMax bring models into specialized workflows</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>Well sourced &mdash; 2 company, 1 press</span></p>
+      <p class="body">OpenAI packaged GPT-6.3 Astra with search and filtering tools. MiniMax announced it would develop agents with four electronic design automation vendors.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Start with one frequent task and connect the model to the data and tools it needs. For acceptance testing, measure how often the results are correct and which steps people still have to do by hand. Do not rely on model Q&amp;A tests alone.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
+          <span class="used">· it happened</span>
+          <a href="https://openai.com/index/chatgpt-financial-services-updates" rel="nofollow noopener">openai.com</a></p>
+        <p class="quote">&ldquo;stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.&rdquo;</p>
+      </div>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
+          <span class="used">· why it matters</span>
+          <a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra" rel="nofollow noopener">openai.com</a></p>
+        <p class="quote">&ldquo;Hebbia gets the right answer in 40% fewer steps with GPT-6.3&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg" rel="nofollow noopener">mp.weixin.qq.com</a></p>
+        <p class="quote">&ldquo;MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业达成战略合作，共同研发芯片设计智能体。&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t3">
+      <p class="rank"><span class="tag">#3 WATCH</span> <span>Inference economics</span></p>
+      <h2 id="kimi-k32-flash-cheap-inputs-do-not-guarantee-cheap-tasks">Kimi K3.2 Flash: cheap inputs do not guarantee cheap tasks</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 2 independent, 2 press</span></p>
+      <p class="body">Kimi K3.2 Flash is pitched on price. The Decoder reported that it matched Pro on Intelligence Index, but averaged 277,000 output tokens per task in that evaluation.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Do not pick a default model based on input price. Compare Flash and Pro on your own tasks. Calculate the total cost per result that passes acceptance checks and check tail latency for long tasks.</p>
+      <details>
+        <summary>Evidence &middot; 4</summary>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://kimi.com/blog/kimi-k3-2-flash" rel="nofollow noopener">kimi.com</a></p>
+        <p class="quote">&ldquo;Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· why it matters</span>
+          <a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;Moonshot&#x27;s Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company&#x27;s Pro model.&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· why it matters</span>
+          <a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;Flash generates an average of 277,000 output tokens per task&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://zhidx.com/p/622602.html" rel="nofollow noopener">zhidx.com</a></p>
+        <p class="quote">&ldquo;这一模型主打速度、成本与性能的平衡&rdquo;</p>
+      </div>
+      </details>
+    </article>
+
+    <section class="mod">
+      <h3 id="on-the-radar">On the radar</h3>
+      <ul class="bullets">
+      <li><b>The US advances chip export bills and Huawei shows alternative computing hardware</b> &mdash; The US Congress has reportedly sent three chip export control bills to the president. Some models are also starting to demonstrate inference support on domestic Chinese chips.</li>
+      </ul>
+    </section>
+
+    <section class="mod">
+      <h3 id="since-last-issue">Since last issue</h3>
+      <ul class="bullets">
+        <li>Claude 5.6 is an upgrade at the same price, so cost per task is worth retesting. It did not make the list this issue.</li>
+        <li>Anthropic vulnerability disclosure deadline: 9 days left</li>
+        <li>LMArena (Chatbot Arena) Elo: Gemini 4 Carbon 1539 → GPT-6.3 Astra 1545</li>
+      </ul>
+    </section>
+
+
+    <section class="also">
+      <h3 id="also-worth-knowing">Also worth knowing &middot; 24</h3>
+      <p class="sub">Everything else that made the cut today but was not big enough to lead.
+      Grouped by desk, open only what you need.</p>
+      <details class="cat" id="deadlines">
+        <summary><span class="cname">Deadlines ahead</span><span class="cn">4</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><span class="dd">9d</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener">Anthropic vulnerability disclosure deadline</a> &middot; 2027-01-01</p><p class="n">The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">190d</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener">China&#x27;s L3/L4 national safety standard takes effect</a> &middot; 2027-07-01</p><p class="n">The mandatory national standard &quot;Intelligent connected vehicles: Safety requirements for automated driving systems&quot; is scheduled to take effect on July 1, 2027. The automated drivi</p></div>
+        <div class="r"><p class="t"><span class="dd">344d</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener">EU AI Act high-risk rules</a> &middot; 2027-12-02</p><p class="n">The first clearly specified date when the high-risk rules apply. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">344d</span> <a href="https://elevateconsult.com/insights/digital-omnibus-ai-act/" rel="nofollow noopener">New deadline for EU high-risk AI obligations</a> &middot; 2027-12-02</p><p class="n">December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source</p></div>
+        </div>
+      </details>
+      <details class="cat" id="pricing">
+        <summary><span class="cname">Pricing &amp; cost</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/" rel="nofollow noopener">Moonshot&#x27;s Kimi K3.2 Flash matches Pro in benchmar…</a></p><p class="n">Calculate output costs at Flash&#x27;s low prices</p><p class="m">The Decoder</p></div>
+        <div class="r"><p class="t"><a href="https://www.qbitai.com/2026/12/518770.html" rel="nofollow noopener">5系报价跌破23万？！宝马降价降出热搜了</a></p><p class="n">Follow up on BMW 5 Series quotes below 230,000</p><p class="m">QbitAI 量子位</p></div>
+        <div class="r"><p class="t"><a href="https://latent.space/p/ainews-claude-opus-sonnet-5-6/" rel="nofollow noopener">[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SO…</a></p><p class="n">Assess the tenfold drop in the cost of Claude&#x27;s intelligence</p><p class="m">Latent Space</p></div>
+        <div class="r"><p class="t"><a href="https://zhidx.com/p/622852.html" rel="nofollow noopener">Kimi终于听劝了！新模型价格只剩旗舰零头，速度快得不像Kimi</a></p><p class="n">Use Kimi Flash for frequent calls to flagship models</p><p class="m">智东西 Zhidx</p></div>
+        <div class="r"><p class="t"><a href="https://api-docs.deepseek.com/quick_start/pricing/" rel="nofollow noopener">Models &amp; Pricing | DeepSeek API Docs</a></p><p class="n">Compare DeepSeek&#x27;s new API pricing tiers</p><p class="m">Deepseek</p></div>
+        </div>
+      </details>
+      <details class="cat" id="media">
+        <summary><span class="cname">Audio, video &amp; speech</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new" rel="nofollow noopener">Why AI is creating a boom of new artists | Inside…</a></p><p class="n">Generate music with AI and design a retention loop</p><p class="m">Lenny&#x27;s Newsletter</p></div>
+        <div class="r"><p class="t"><a href="https://x.com/ClaudeDevs/status/2135482569533657371" rel="nofollow noopener">Claude artifacts 支持调用摄像头和麦克风构建交互应用</a></p><p class="n">Add camera and microphone access to Claude apps</p><p class="m">X: Claude Devs</p></div>
+        <div class="r"><p class="t"><a href="https://spectrum.ieee.org/recurrent-neural-network" rel="nofollow noopener">AI’s Next New Thing Could Be an Old Idea</a></p><p class="n">Assess whether RNNs could replace Transformers</p><p class="m">IEEE Spectrum</p></div>
+        <div class="r"><p class="t"><a href="https://zhidx.com/p/622794.html" rel="nofollow noopener">OpenAI、Anthropic杀疯了！大模型接管机器人，如何守住安全底线？</a></p><p class="n">Use large models to complete unfamiliar robotics tasks</p><p class="m">智东西 Zhidx</p></div>
+        <div class="r"><p class="t"><a href="https://x.com/petergyang/status/2135156368684495254" rel="nofollow noopener">Here are my favorite AI models for each use case a…</a></p><p class="n">Choose models for long coding and writing tasks</p><p class="m">@petergyang</p></div>
+        </div>
+      </details>
+      <details class="cat" id="incidents">
+        <summary><span class="cname">Failures, incidents &amp; red-team</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/" rel="nofollow noopener">European banks are getting hit with twice as many…</a></p><p class="n">Strengthen banks&#x27; cyber incident response procedures</p><p class="m">The Decoder</p></div>
+        <div class="r"><p class="t"><a href="https://tobias-weiss.org/content/ai/sovereigntech-eu-cloud-ai-development-act-2027" rel="nofollow noopener">SovereignTech Becomes Law: What the EU Cloud and A…</a></p><p class="n">Assess EU cloud AI sovereignty compliance risks</p><p class="m">Tobias-Weiss</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.35509v1" rel="nofollow noopener">Signals and Limits of Black-Box Text Watermark Det…</a></p><p class="n">Verify the reliability of black-box watermark detection</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.35473v1" rel="nofollow noopener">Multi-Agent Negotiation: Disentangling Role-Based…</a></p><p class="n">Check for role bias in multi-agent negotiations</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" rel="nofollow noopener">Grammarly settles lawsuit from authors over its AI…</a></p><p class="n">Prevent AI features from using experts&#x27; names without permission</p><p class="m">The Verge</p></div>
+        </div>
+      </details>
+      <details class="cat" id="tools">
+        <summary><span class="cname">Tools &amp; skills worth a look</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://github.com/code-yeongyu/oh-my-openagent" rel="nofollow noopener">code-yeongyu/oh-my-openagent</a></p><p class="n">Use prompts to orchestrate batch image workflows</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/sergebulaev/linkedin-skills" rel="nofollow noopener">sergebulaev/linkedin-skills</a></p><p class="n">Write LinkedIn content in batches from the terminal</p><p class="m">GitHub · topic:awesome-claude</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/KnowifyLab/Understand-Anything" rel="nofollow noopener">KnowifyLab/Understand-Anything</a></p><p class="n">Turn code into an interactive knowledge graph</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Claude Opus 5.6</a></p><p class="n">Build simulations and 3D visualizations with Claude</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">MotionUIKit</a></p><p class="n">Polish pages quickly with animation templates</p><p class="m">Product Hunt · AI</p></div>
+        </div>
+      </details>
+    </section>
+
+    <p class="tiefoot">Read 504 stories across
+      93 sources today and published 3.
+      <a href="/tie/archive">Archive</a> &middot;
+      <a href="/tie/2026-12-22.json">This issue as data</a> &middot;
+      <a href="/tie/sources">What it reads</a></p>
+  </article>
+
+    <aside class="rail">
+      <h2>AI Daily</h2>
+      <nav>
+        <a href="/tie/">Today&#x27;s issue</a>
+        <a href="/tie/archive">Archive</a>
+        <a href="/tie/how-it-works">How it works</a>
+        <a href="/tie/sources">What it reads</a>
+        <a href="/tie/data">Get it as data</a>
+        <a href="/tie/terms">Licence</a>
+      </nav>
+      <h2>On this page</h2>
+      <nav class="toc">
+        <a href="#the-read">The read</a>
+        <a href="#popularity-in-agent-skill-directories-is-no-substitute-for-review">Popularity in agent skill directories is no substitute for review</a>
+        <a href="#openai-and-minimax-bring-models-into-specialized-workflows">OpenAI and MiniMax bring models into specialized workflows</a>
+        <a href="#kimi-k32-flash-cheap-inputs-do-not-guarantee-cheap-tasks">Kimi K3.2 Flash: cheap inputs do not guarantee cheap tasks</a>
+        <a href="#on-the-radar">On the radar</a>
+        <a href="#since-last-issue">Since last issue</a>
+        <a href="#also-worth-knowing">Also worth knowing</a>
+      </nav>
+      <a class="back" href="/">&larr; aaronzhang.ai</a>
+    </aside>
+  </div>
+
+  <footer>
+    Aaron Zhang ·
+    <a href="/#writing">Writing</a> ·
+    <a href="/tie/">AI Daily</a> ·
+    <a href="/deck/">Talk</a> ·
+    <a href="/about/">About</a> ·
+    <a href="https://x.com/aaronzhang42">X</a> ·
+    <a href="https://github.com/aaronartistzhang-afk">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/aaronzhangai/">LinkedIn</a> ·
+    <a href="mailto:aaronartistzhang@gmail.com">Email</a> ·
+    <a href="/tie/feed.xml">RSS</a>
+  </footer>
+
+</main>
+<script>
+  // The menu is a <details>: it opens, closes and takes keyboard focus without
+  // this. All that is missing natively is click-away and Escape.
+  (function () {
+    var shut = function (skip) {
+      document.querySelectorAll('header.site .menu[open]').forEach(function (d) {
+        if (!skip || !d.contains(skip)) d.open = false;
+      });
+    };
+    document.addEventListener('click', function (e) { shut(e.target); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(null); });
+  })();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a693901685644241abd983662d731b5f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Mon, 21 Dec 2026 17:00:23 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:00:24 -0800</lastBuildDate>
+    <item>
+      <title>Popularity in agent skill directories is no substitute for review</title>
+      <link>https://aaronzhang.ai/tie/2026-12-22</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:24 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Popular skills can still pose risks. Malicious entries appeared in the skill rankings, so popularity should not determine what can be installed.&lt;/li&gt;&lt;li&gt;Model scores cannot tell you the cost of delivery. Use the same set of real tasks to measure the pass rate, then calculate the total cost per passing result.&lt;/li&gt;&lt;li&gt;Apps can access audio and video directly. Claude Artifacts can access the camera and microphone. When building an interactive prototype, first check whether the permission prompts are clear.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Claude 5.6 upgrades at the same price, and cost per task is worth retesting</title>
       <link>https://aaronzhang.ai/tie/2026-12-21</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 17:00:14 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Assistant interfaces are beginning to handle transactions: conversational products need to manage discovery, trust, and execution, while distribution entry points affect conversion&lt;/li&gt;&lt;li&gt;Model procurement needs replacement capabilities by design: listing pressure will bring supply stability and unit economics into product roadmaps&lt;/li&gt;&lt;li&gt;More cost signals: pricing changes have become direct inputs for feature trade-offs and user segmentation&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Claude Fable 5.2 and Mythos 5.2 released</title>
-      <link>https://aaronzhang.ai/tie/2026-11-09</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 17:00:17 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Model selection requires retesting task flows: end-to-end design demonstrations from new models bring single-ranking comparisons back to real task success rates and permission design&lt;/li&gt;&lt;li&gt;Inference procurement adds isolation constraints: memory bandwidth and confidential computing change actual deployment costs for long-context and sensitive-data products&lt;/li&gt;&lt;li&gt;Tool-call risks come into view: as the Agent framework ecosystem expands, key and execution boundaries must come before feature access&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
