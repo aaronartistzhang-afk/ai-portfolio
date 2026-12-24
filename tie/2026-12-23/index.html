@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>AI Daily — 2026-12-23</title>
+<meta name="description" content="OpenAI previewed editable animation, and its developer account disclosed audio generation and layering capabilities. Google Creative Lab released the GemJam mus">
+<link rel="canonical" href="https://aaronzhang.ai/tie/2026-12-23">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aaronzhang.ai">
+<meta property="og:title" content="AI Daily — 2026-12-23">
+<meta property="og:description" content="OpenAI previewed editable animation, and its developer account disclosed audio generation and layering capabilities. Google Creative Lab released the GemJam mus">
+<meta property="og:url" content="https://aaronzhang.ai/tie/2026-12-23">
+<meta property="og:image" content="https://aaronzhang.ai/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aaronzhang42">
+<meta name="twitter:creator" content="@aaronzhang42">
+<link rel="alternate" type="application/rss+xml" title="AI Daily" href="https://aaronzhang.ai/tie/feed.xml">
+<link rel="stylesheet" href="/tie/tie.css">
+</head>
+<body>
+<main>
+
+  <header class="site">
+    <a class="name" href="/">
+      <svg width="21" height="21" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+        <path d="M94.5 36.5C82.8 22.5 61.6 18.2 44.8 27.5C25.2 38.3 18.1 63 28.9 82.6C39.7 102.2 64.4 109.3 84 98.5C94.6 92.7 101.4 82.9 103.4 72.1" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="64" cy="64" r="13.5" fill="currentColor"/><circle cx="93.1" cy="34.9" r="8.5" fill="currentColor"/><circle cx="31.7" cy="87" r="8.5" fill="currentColor"/>
+        <circle cx="64" cy="64" r="31" stroke="currentColor" stroke-opacity="0.18" stroke-width="2"/>
+      </svg>
+      Aaron Zhang
+    </a>
+    <a href="/#writing">Writing</a>
+    <details class="menu">
+      <summary>AI Daily</summary>
+      <div class="menupanel">
+        <a href="/tie/?from=menu"><b>Today's issue</b><span>The three trends published this US weekday</span></a>
+        <a href="/tie/archive?from=menu"><b>Archive</b><span>Every issue so far, quiet days included</span></a>
+        <a href="/tie/how-it-works?from=menu"><b>How it works</b><span>How the sources become three trends, in two pictures</span></a>
+        <a href="/tie/sources?from=menu"><b>What it reads</b><span>Every source and how much weight it carries</span></a>
+        <a href="/tie/data?from=menu"><b>Get it as data</b><span>A JSON file per issue. No key, no rate limit</span></a>
+        <a href="/tie/terms?from=menu"><b>Licence</b><span>MIT, and what that lets you do with the data</span></a>
+      </div>
+    </details>
+    <a href="/deck/?from=nav">Talk</a>
+    <a href="/about/">About</a>
+  </header>
+
+  <div class="tiegrid">
+  <article class="tie">
+    <p class="crumb"><a href="/tie/">AI Daily</a><span class="sep">/</span><a href="/tie/archive">Archive</a><span class="sep">/</span><span class="here">Issue</span> <span class="sep">&middot;</span> 2026-12-23</p>
+    <h1>AI Daily</h1>
+    <p class="dek">Three trends a day, each bound to a quoted source. Machine-produced over
+    93 sources; nothing hand-picked. <a href="/tie/how-it-works">How it works</a>.</p>
+
+    <p class="runbar"><span class="live"></span> <b>~3 min read</b>
+      &middot; covering 20&ndash;23 December &middot; updated weekdays, 17:10 Pacific</p>
+
+    <div class="ribbon">
+      <p><span class="lbl">Deadlines</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener"><b>8d</b> Anthropic vulnerability disclosure deadline</a> <span class="sep">·</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener"><b>189d</b> China&#x27;s L3/L4 national safety standard takes effect</a> <span class="sep">·</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener"><b>343d</b> EU AI Act high-risk rules</a> <a class="more" href="#deadlines">see all 4 &rarr;</a></p>
+    </div>
+
+    <section class="lead">
+      <h2 id="the-read">The read</h2>
+      <ul>
+        <li>Deliverables can be checked in stages: check local edits in generated media and whether users can take over background tasks after an interruption. <a class="xref" href="#t1">#1</a> <a class="xref" href="#t3">#3</a></li>
+        <li>Completing a task does not mean a system is ready for production. Test what agent oversight misses and how much manual rework a model upgrade requires. <a class="xref" href="#t2">#2</a> <a class="xref" href="#t5">#5</a></li>
+        <li>There is already an example of a tool gateway operating at scale. PayPal&#x27;s MCP gateway handled 3.6 million tool calls, so gateway load is worth including in integration tests. </li>
+      </ul>
+    </section>
+
+    <p class="counts"><b>1</b> major &middot; <b>2</b> watch
+      &middot; <b>2</b> monitoring</p>
+
+    <article class="trend major" id="t1">
+      <p class="rank"><span class="tag">#1 MAJOR</span> <span>Audio video &amp; voice</span></p>
+      <h2 id="generative-media-tools-start-offering-editable-animation-and-layerable-audio">Generative media tools start offering editable animation and layerable audio</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>Well sourced &mdash; 1 company, 1 independent, 1 press</span></p>
+      <p class="body">OpenAI previewed editable animation, and its developer account disclosed audio generation and layering capabilities. Google Creative Lab released the GemJam music skill pack.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Make local edits a separate operation. First, test whether users can change one part while keeping the rest intact. Measure value by how long it takes to reach a deliverable version, rather than comparing initial output alone.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
+          <span class="used">· it happened</span>
+          <a href="https://openai.com/index/animating-worlds" rel="nofollow noopener">openai.com</a></p>
+        <p class="quote">&ldquo;A deeper preview of how artists can use AI to create and refine fully editable animations.&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://x.com/OpenAIDevs/status/2135893530501685493" rel="nofollow noopener">x.com</a></p>
+        <p class="quote">&ldquo;OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t2">
+      <p class="rank"><span class="tag">#2 WATCH</span> <span>Safety &amp; governance</span></p>
+      <h2 id="agent-oversight-tests-start-checking-whether-monitoring-itself-is-reliable">Agent oversight tests start checking whether monitoring itself is reliable</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>Well sourced &mdash; 1 company, 1 independent, 1 press</span></p>
+      <p class="body">METR reviewed Anthropic&#x27;s internal agent systems. Google DeepMind disclosed an early evaluation of real-time oversight, and Thinking Machines Lab published related safety evaluations.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Look beyond task completion rates. For agents authorized to take actions, separately measure how often monitoring misses actions that violate rules. Keep human approval for high-risk actions and check monitoring alerts against independent logs.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;Independent auditors at METR spent more than 10 weeks examining Anthropic&#x27;s internal AI systems&rdquo;</p>
+      </div>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
+          <span class="used">· it happened</span>
+          <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents" rel="nofollow noopener">deepmind.google</a></p>
+        <p class="quote">&ldquo;An early assessment of Google DeepMind’s built-in security oversight agent.&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://thinkingmachines.ai/blog/taming-reward-seeking" rel="nofollow noopener">thinkingmachines.ai</a></p>
+        <p class="quote">&ldquo;Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t3">
+      <p class="rank"><span class="tag">#3 WATCH</span> <span>Developer experience</span></p>
+      <h2 id="agents-for-long-running-tasks-start-offering-takeover-across-devices-and-memory-across-sessions">Agents for long-running tasks start offering takeover across devices and memory across sessions</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 1 independent, 2 press</span></p>
+      <p class="body">OpenAI reportedly offers a mode for long-running tasks, and Devin already supports assigning and reviewing tasks on a phone. claude-mem aims to retain context across sessions.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Start with a task page where users can check on tasks and take over after leaving the session. Clearly show when users need to step in. Use the success rate of resuming after an interruption to judge whether retaining state is useful.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://latent.space/p/openai-agentic-modes" rel="nofollow noopener">latent.space</a></p>
+        <p class="quote">&ldquo;with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agent&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad" rel="nofollow noopener">techcrunch.com</a></p>
+        <p class="quote">&ldquo;Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://github.com/thedotmack/claude-mem" rel="nofollow noopener">github.com</a></p>
+        <p class="quote">&ldquo;Persistent Context Across Sessions for Every Agent&rdquo;</p>
+      </div>
+      </details>
+    </article>
+
+    <section class="mod">
+      <h3 id="on-the-radar">On the radar</h3>
+      <ul class="bullets">
+      <li><b>Zhipu and Ant release weights for multimodal agent models</b> &mdash; Zhipu released the GLM-5.4 weights, and vLLM announced day-one support. Ant also released the Agent-Venus weights for tool use.</li>
+      <li><b>Claude 5.6 is out, and coding performance and judgment are worth testing separately</b> &mdash; Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same time. External testers praised the coding performance but had reservations about the judgment shown in the outputs.</li>
+      </ul>
+    </section>
+
+    <section class="mod">
+      <h3 id="since-last-issue">Since last issue</h3>
+      <ul class="bullets">
+        <li>Reviews of agent skill catalogs dropped off the main list.</li>
+        <li>The discussion of Kimi K3.2 Flash task costs dropped off the main list.</li>
+        <li>There are 8 days left until Anthropic&#x27;s vulnerability disclosure deadline.</li>
+      </ul>
+    </section>
+
+
+    <section class="also">
+      <h3 id="also-worth-knowing">Also worth knowing &middot; 19</h3>
+      <p class="sub">Everything else that made the cut today but was not big enough to lead.
+      Grouped by desk, open only what you need.</p>
+      <details class="cat" id="deadlines">
+        <summary><span class="cname">Deadlines ahead</span><span class="cn">4</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><span class="dd">8d</span> <a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines" rel="nofollow noopener">Anthropic vulnerability disclosure deadline</a> &middot; 2027-01-01</p><p class="n">The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">189d</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener">China&#x27;s L3/L4 national safety standard takes effect</a> &middot; 2027-07-01</p><p class="n">The mandatory national standard &quot;Intelligent and Connected Vehicles: Safety Requirements for Automated Driving Systems&quot; is proposed to take effect on July 1, 2027. The relevant aut</p></div>
+        <div class="r"><p class="t"><span class="dd">343d</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener">EU AI Act high-risk rules</a> &middot; 2027-12-02</p><p class="n">The first clear date when the high-risk rules apply. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">343d</span> <a href="https://elevateconsult.com/insights/digital-omnibus-ai-act/" rel="nofollow noopener">New deadline for EU obligations on high-risk AI</a> &middot; 2027-12-02</p><p class="n">December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source</p></div>
+        </div>
+      </details>
+      <details class="cat" id="media">
+        <summary><span class="cname">Audio, video &amp; speech</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/" rel="nofollow noopener">Google Creative Lab open-sources eight skills that…</a></p><p class="n">Generate controllable music and MIDI for agents</p><p class="m">The Decoder</p></div>
+        <div class="r"><p class="t"><a href="https://www.qbitai.com/2026/12/519067.html" rel="nofollow noopener">物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代</a></p><p class="n">Generate industrial-grade physics simulations across multiple domains</p><p class="m">QbitAI 量子位</p></div>
+        <div class="r"><p class="t"><a href="https://x.com/OpenAIDevs/status/2135893530501685493" rel="nofollow noopener">OpenAI 改进 ChatGPT 和 Codex 的声音生成能力</a></p><p class="n">Synthesize stereo audio assets for game videos</p><p class="m">X: OpenAI Developers</p></div>
+        <div class="r"><p class="t"><a href="https://www.infoq.cn/minibook/aTkbgptuHtNGT4ubyTte?utm_source=rss&amp;utm_medium=article" rel="nofollow noopener">讯飞开放平台语音测评产品白皮书</a></p><p class="n">Generate pronunciation assessments and feedback for spoken language</p><p class="m">InfoQ 中国</p></div>
+        <div class="r"><p class="t"><a href="https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses" rel="nofollow noopener">Meta is glasslighting me on smart glasses privacy</a></p><p class="n">Detect and obscure information about bystanders near the glasses</p><p class="m">The Verge</p></div>
+        </div>
+      </details>
+      <details class="cat" id="tools">
+        <summary><span class="cname">Tools &amp; skills worth a look</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://github.com/alchaincyf/huashu-design" rel="nofollow noopener">alchaincyf/huashu-design</a></p><p class="n">Generate a design ready to hand off from one sentence</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/3651809/llmestimator" rel="nofollow noopener">3651809/llmestimator</a></p><p class="n">Compare LLM prices and subscription allowances</p><p class="m">GitHub · topic:awesome-llm</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/things?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Things MCP</a></p><p class="n">Use AI to organize your inbox and calendar</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/Vincentwei1021/video-shotcraft" rel="nofollow noopener">Vincentwei1021/video-shotcraft</a></p><p class="n">Make editable product promo videos</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Devin for iPhone and iPad</a></p><p class="n">Start coding tasks and merge their changes from a phone</p><p class="m">Product Hunt · AI</p></div>
+        </div>
+      </details>
+      <details class="cat" id="frameworks">
+        <summary><span class="cname">Agent frameworks</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://www.infoq.cn/article/fshmOql2DkBuL9uUdLdV?utm_source=rss&amp;utm_medium=article" rel="nofollow noopener">PayPal MCP 网关处理近 200 台服务器 360 万次工具调用</a></p><p class="n">Schedule MCP tool calls at scale from one place</p><p class="m">InfoQ 中国</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/things?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Things MCP</a></p><p class="n">Use AI to organize your inbox and calendar</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/XinaTian/MROffice" rel="nofollow noopener">XinaTian/MROffice</a></p><p class="n">Move office editors into an AI workspace</p><p class="m">GitHub Trending</p></div>
+        <div class="r"><p class="t"><a href="https://x.com/amasad/status/2135570305913651466" rel="nofollow noopener">This is wild: Anthropic gave its internal agents r…</a></p><p class="n">Restrict root privileges on agent virtual machines</p><p class="m">@amasad</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">MotionUIKit</a></p><p class="n">Integrate an animation component library into frontend frameworks</p><p class="m">Product Hunt · AI</p></div>
+        </div>
+      </details>
+    </section>
+
+    <p class="tiefoot">Read 507 stories across
+      93 sources today and published 3.
+      <a href="/tie/archive">Archive</a> &middot;
+      <a href="/tie/2026-12-23.json">This issue as data</a> &middot;
+      <a href="/tie/sources">What it reads</a></p>
+  </article>
+
+    <aside class="rail">
+      <h2>AI Daily</h2>
+      <nav>
+        <a href="/tie/">Today&#x27;s issue</a>
+        <a href="/tie/archive">Archive</a>
+        <a href="/tie/how-it-works">How it works</a>
+        <a href="/tie/sources">What it reads</a>
+        <a href="/tie/data">Get it as data</a>
+        <a href="/tie/terms">Licence</a>
+      </nav>
+      <h2>On this page</h2>
+      <nav class="toc">
+        <a href="#the-read">The read</a>
+        <a href="#generative-media-tools-start-offering-editable-animation-and-layerable-audio">Generative media tools start offering editable animation and layerable audio</a>
+        <a href="#agent-oversight-tests-start-checking-whether-monitoring-itself-is-reliable">Agent oversight tests start checking whether monitoring itself is reliable</a>
+        <a href="#agents-for-long-running-tasks-start-offering-takeover-across-devices-and-memory-across-sessions">Agents for long-running tasks start offering takeover across devices and memory across sessions</a>
+        <a href="#on-the-radar">On the radar</a>
+        <a href="#since-last-issue">Since last issue</a>
+        <a href="#also-worth-knowing">Also worth knowing</a>
+      </nav>
+      <a class="back" href="/">&larr; aaronzhang.ai</a>
+    </aside>
+  </div>
+
+  <footer>
+    Aaron Zhang ·
+    <a href="/#writing">Writing</a> ·
+    <a href="/tie/">AI Daily</a> ·
+    <a href="/deck/">Talk</a> ·
+    <a href="/about/">About</a> ·
+    <a href="https://x.com/aaronzhang42">X</a> ·
+    <a href="https://github.com/aaronartistzhang-afk">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/aaronzhangai/">LinkedIn</a> ·
+    <a href="mailto:aaronartistzhang@gmail.com">Email</a> ·
+    <a href="/tie/feed.xml">RSS</a>
+  </footer>
+
+</main>
+<script>
+  // The menu is a <details>: it opens, closes and takes keyboard focus without
+  // this. All that is missing natively is click-away and Escape.
+  (function () {
+    var shut = function (skip) {
+      document.querySelectorAll('header.site .menu[open]').forEach(function (d) {
+        if (!skip || !d.contains(skip)) d.open = false;
+      });
+    };
+    document.addEventListener('click', function (e) { shut(e.target); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(null); });
+  })();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a693901685644241abd983662d731b5f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
