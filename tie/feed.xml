@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Wed, 23 Dec 2026 17:00:23 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:00:26 -0800</lastBuildDate>
+    <item>
+      <title>OpenAI adds controllable audio tracks, Kling makes video with native audio available</title>
+      <link>https://aaronzhang.ai/tie/2026-12-24</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:26 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;First-draft quotes exclude rework. This issue tracks per-minute prices and subscription quotas. When choosing a tool, convert both to cost per finished output that meets requirements.&lt;/li&gt;&lt;li&gt;Task success rates miss losses. Before agents get permission to execute, test separately for incorrect approvals and losses to third parties.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Generative media tools start offering editable animation and layerable audio</title>
       <link>https://aaronzhang.ai/tie/2026-12-23</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 17:00:24 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Low-cost agents enter default entry points, coding and meeting scenarios launched in the same week, so task-level model routing and human confirmation need to be productized at the same time&lt;/li&gt;&lt;li&gt;External inference needs rehearsable isolation, conversation data exposure incidents require products to predefine switching, rotation, and audit paths&lt;/li&gt;&lt;li&gt;Lightweight agent tools are gaining attention, five framework ecosystem signals have clustered, and containerized runtime approaches are worth tracking&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Grok Build apps exposed public data</title>
-      <link>https://aaronzhang.ai/tie/2026-11-11</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 17:00:27 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Verifiable delivery enters procurement metrics: delivery evaluations for high-risk code will place more weight on reproducible proofs than generation volume&lt;/li&gt;&lt;li&gt;Generative apps need release gates: default public configurations turn low-code development speed directly into data leak risk&lt;/li&gt;&lt;li&gt;Agent tools are still expanding: new signals for containerization and lightweight frameworks reached 5&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

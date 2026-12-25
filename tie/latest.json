@@ -1,506 +1,490 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-23",
-  "executed_at": "2026-12-24T01:00:23.526440Z",
-  "run_id": "2026-12-21-ai_industry",
+  "date": "2026-12-24",
+  "executed_at": "2026-12-25T01:00:26.759663Z",
+  "run_id": "2026-12-22-ai_industry",
   "domain": "ai_industry",
   "locale": "en",
   "window": {
-    "from": "2026-12-21T12:00:23.526358+11:00",
-    "to": "2026-12-24T12:00:23.526358+11:00",
+    "from": "2026-12-22T12:00:26.759631+11:00",
+    "to": "2026-12-25T12:00:26.759631+11:00",
     "timezone": "Australia/Sydney",
     "days": 3
   },
-  "generated_at": "2026-12-24T12:00:23.526358+11:00",
+  "generated_at": "2026-12-25T12:00:26.759631+11:00",
   "status": "ok",
   "status_detail": null,
   "trends": [
     {
-      "canonical_id": "faa9fc5f4129356d",
+      "canonical_id": "0f6297a55babb0d4",
       "run_trend_id": "GLOBAL_20261223_AUDIO_VIDEO_AND_VOICE_EDITABLE_MEDIA",
-      "name": "Generative media tools start offering editable animation and layerable audio",
+      "name": "OpenAI adds controllable audio tracks, Kling makes video with native audio available",
       "category": "audio_video_and_voice",
-      "primary_region": "全球",
-      "secondary_regions": [],
+      "primary_region": "GLOBAL",
+      "secondary_regions": [
+        "CN"
+      ],
       "lifecycle_stage": "emerging",
       "momentum": "stable",
       "impact_level": "medium",
       "opportunity_level": "medium",
       "confidence_level": "high",
-      "summary": "OpenAI previewed editable animation, and its developer account disclosed audio generation and layering capabilities. Google Creative Lab released the GemJam music skill pack.",
-      "attention_driver": "The ability to revise generated content is starting to set tools apart, alongside the quality of the finished output.",
+      "summary": "Prompts can control the timing and volume of layered audio tracks in ChatGPT and Codex. Kling 4.5 Preview offers video with native audio. The official price is $14.76 per minute.",
+      "attention_driver": "Layered generation and generating video with audio in a single pass offer two workflows. The difference is whether a local edit requires regenerating the whole clip.",
       "evidence": [
         {
-          "url": "https://openai.com/index/animating-worlds",
-          "quote": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-          "claim": "OpenAI previewed a workflow that uses AI to create and revise editable animations.",
+          "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
+          "quote": "Users can control timing and volume right in the prompt.",
+          "claim": "The report explicitly says users can control audio timing and volume in the prompt.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://x.com/Kling_ai/status/2135928273834295543",
+          "quote": "定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+          "claim": "Kling's official announcement summary states the price and duration of video with audio. It also says who has access.",
           "source_tier": "primary_release",
           "used_for": "existence"
         },
         {
-          "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
-          "quote": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音",
-          "claim": "The cited summary says ChatGPT and Codex support generating and layering different types of sounds.",
+          "url": "https://zhidx.com/p/623606.html",
+          "quote": "最近一个月， 国产视频大模型打得格外热闹 。Seedance 2.6、Kling 4.5 Preview、HappyWan、Vidu S3、PixVerse V7、MAGI",
+          "claim": "Industry coverage examines Kling 4.5 Preview in the context of competition among several video models from the same period.",
           "source_tier": "attention",
           "used_for": "existence"
         },
         {
-          "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
-          "quote": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-          "claim": "The Decoder reported that Google Creative Lab released eight music and browser audio skills for agents.",
-          "source_tier": "independent_validation",
+          "url": "https://openai.com/index/animating-worlds",
+          "quote": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "claim": "OpenAI previously previewed editable animation. The added audio track controls continue its investment in editing.",
+          "source_tier": "primary_release",
           "used_for": "existence"
         }
       ],
       "first_detected": "2026-12-23T00:00:00Z",
-      "last_signal_update": "2026-12-24T00:21:15Z",
-      "so_what": "Make local edits a separate operation. First, test whether users can change one part while keeping the rest intact. Measure value by how long it takes to reach a deliverable version, rather than comparing initial output alone."
+      "last_signal_update": "2026-12-24T13:47:07Z",
+      "so_what": "Compare layered editing and full-clip regeneration using the same set of revision requests. Record the time to delivery and the cost per finished output that meets requirements. Do not compare first-draft quality or per-minute quotes alone."
     },
     {
-      "canonical_id": "b4fd1da30fdf6d90",
-      "run_trend_id": "GLOBAL_20261219_SAFETY_AND_GOVERNANCE_AGENT_OVERSIGHT_MEASUREMENT",
-      "name": "Agent oversight tests start checking whether monitoring itself is reliable",
-      "category": "safety_and_governance",
-      "primary_region": "全球",
+      "canonical_id": "022b9812a4d01734",
+      "run_trend_id": "GLOBAL_20261224_DEVELOPER_EXPERIENCE_AGENT_APPROVAL_RIGHTS",
+      "name": "Greptile customers and Anthropic start giving agents code approval authority",
+      "category": "developer_experience",
+      "primary_region": "GLOBAL",
       "secondary_regions": [],
       "lifecycle_stage": "dormant",
       "momentum": "stable",
       "impact_level": "medium",
       "opportunity_level": "medium",
-      "confidence_level": "high",
-      "summary": "METR reviewed Anthropic's internal agent systems. Google DeepMind disclosed an early evaluation of real-time oversight, and Thinking Machines Lab published related safety evaluations.",
-      "attention_driver": "Independent reviews and vendor trials are making oversight mechanisms themselves a subject of evaluation.",
+      "confidence_level": "medium",
+      "summary": "Anthropic has reportedly let Claude approve some merge requests. Some Greptile customers have also given bots permission to merge. Neither case disclosed enough about the rate of incorrect approvals to judge reliability.",
+      "attention_driver": "Agents already have execution permissions on some teams. An error in an automated approval costs more than an error in a review suggestion.",
       "evidence": [
         {
-          "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not",
-          "quote": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems",
-          "claim": "The Decoder reported that METR independently reviewed Anthropic's internal AI systems for more than ten weeks.",
+          "url": "https://latent.space/p/greptile",
+          "quote": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did.",
+          "claim": "The interview says some Greptile customers have already given bots permission to merge.",
           "source_tier": "independent_validation",
           "used_for": "existence"
         },
         {
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "quote": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-          "claim": "Google DeepMind disclosed an early evaluation of built-in agents for safety oversight.",
-          "source_tier": "primary_release",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking",
-          "quote": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
-          "claim": "The cited summary says Thinking Machines Lab released four benchmarks related to reward-seeking behavior.",
-          "source_tier": "attention",
+          "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+          "quote": "At Anthropic, Claude now handles most code reviews and even approves pull requests.",
+          "claim": "The report says Claude reviews code and approves merge requests inside Anthropic.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-19T00:00:00",
-      "last_signal_update": "2026-12-23T11:25:58Z",
-      "so_what": "Look beyond task completion rates. For agents authorized to take actions, separately measure how often monitoring misses actions that violate rules. Keep human approval for high-risk actions and check monitoring alerts against independent logs."
+      "first_detected": "2026-12-24T15:01:33Z",
+      "last_signal_update": "2026-12-24T19:22:22Z",
+      "so_what": "Give recommendations their own permission. Keep approval and execution permissions separate from each other as well. In the pilot, have agents make approval decisions in the background. Use human review to measure the rate of incorrect approvals before deciding whether to enable automatic execution."
     },
     {
-      "canonical_id": "3c927ddd936af750",
-      "run_trend_id": "GLOBAL_20261208_DEVELOPER_EXPERIENCE_AGENT_OPERATIONS_INTERFACE",
-      "name": "Agents for long-running tasks start offering takeover across devices and memory across sessions",
-      "category": "developer_experience",
-      "primary_region": "全球",
+      "canonical_id": "0ce536cccb62bc72",
+      "run_trend_id": "GLOBAL_20261224_EVALUATION_FRAMEWORKS_AGENT_REAL_WORLD_CONTEXT",
+      "name": "Agent evaluations start accounting for work interruptions and costs to third parties",
+      "category": "evaluation_frameworks",
+      "primary_region": "GLOBAL",
       "secondary_regions": [],
-      "lifecycle_stage": "rising",
+      "lifecycle_stage": "dormant",
       "momentum": "stable",
       "impact_level": "medium",
       "opportunity_level": "medium",
       "confidence_level": "medium",
-      "summary": "OpenAI reportedly offers a mode for long-running tasks, and Devin already supports assigning and reviewing tasks on a phone. claude-mem aims to retain context across sessions.",
-      "attention_driver": "Background tasks can keep running without users having to stay in the original session window.",
+      "summary": "See2Work evaluates agents in realistic visual workspaces. Other research embeds tests in everyday tasks. Web evaluations are also starting to measure the costs that fulfilling a request imposes on third parties.",
+      "attention_driver": "Individual task success rates cannot capture interference between tasks. They also miss actions that appear to complete a task but cause problems for others.",
       "evidence": [
         {
-          "url": "https://latent.space/p/openai-agentic-modes",
-          "quote": "with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agent",
-          "claim": "Latent Space reported that GPT-6.3 Astra offers a persistent mode for long-running tasks.",
+          "url": "https://arxiv.org/abs/2612.39754v1",
+          "quote": "Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none.",
+          "claim": "The web agent benchmark evaluates conflicts between user goals and losses of third-party resources.",
           "source_tier": "independent_validation",
           "used_for": "existence"
         },
         {
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-          "quote": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu",
-          "claim": "TechCrunch reported that Devin's mobile app lets users keep assigning and reviewing tasks when they are away from their computers.",
-          "source_tier": "attention",
+          "url": "https://arxiv.org/abs/2612.39769v1",
+          "quote": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+          "claim": "The study embeds tests in everyday work rather than giving agents only isolated tasks.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         },
         {
-          "url": "https://github.com/thedotmack/claude-mem",
-          "quote": "Persistent Context Across Sessions for Every Agent",
-          "claim": "The claude-mem project page lists persistent context across sessions as a feature.",
-          "source_tier": "attention",
+          "url": "https://huggingface.co/papers/2612.39200",
+          "quote": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+          "claim": "See2Work evaluates agents in realistic visual workspaces.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-08T00:00:00",
-      "last_signal_update": "2026-12-24T00:47:34Z",
-      "so_what": "Start with a task page where users can check on tasks and take over after leaving the session. Clearly show when users need to step in. Use the success rate of resuming after an interruption to judge whether retaining state is useful."
+      "first_detected": "2026-12-23T00:00:00Z",
+      "last_signal_update": "2026-12-24T05:00:00Z",
+      "so_what": "Before launch, test whether agents can resume after a task is interrupted and whether fulfilling a request causes unnecessary losses to third parties. Make the second test a separate launch criterion so the average success rate cannot hide those losses."
     }
   ],
   "watch_list": [
     {
-      "canonical_id": "495bca64d8a99859",
-      "run_trend_id": "CN_20261222_OPEN_SOURCE_RELEASES_AGENT_MODEL_SERVING",
-      "name": "Zhipu and Ant release weights for multimodal agent models",
-      "category": "open_source_releases",
-      "primary_region": "中国",
-      "secondary_regions": [],
+      "canonical_id": "ab5aa44f0356a233",
+      "run_trend_id": "US_20261222_HARDWARE_AND_INFRA_CHIP_EXPORT_SUPPLY",
+      "name": "U.S. chip export controls draw attention, Kimi demonstrates inference support for Chinese chips",
+      "category": "hardware_and_infra",
+      "primary_region": "US",
+      "secondary_regions": [
+        "CN"
+      ],
       "lifecycle_stage": "emerging",
       "momentum": "stable",
       "impact_level": "medium",
       "opportunity_level": "medium",
       "confidence_level": "medium",
-      "summary": "Zhipu released the GLM-5.4 weights, and vLLM announced day-one support. Ant also released the Agent-Venus weights for tool use.",
-      "attention_driver": "The model weights and inference framework support arrived at the same time, making it easier for teams to start testing self-hosting.",
+      "summary": "Several outlets report that the U.S. Congress is advancing a package of chip export control measures. Around the same time, Kimi K3.2 Flash was reported to support inference on Ascend and T-Head chips.",
+      "attention_driver": "Export rules and local inference options can both affect regional deployments, but compatibility does not guarantee enough production capacity.",
       "evidence": [
         {
-          "url": "https://x.com/Zai_org/status/2135764857261838341",
-          "quote": "智谱 Z.ai 宣布 GLM-5.4 现已开放权重",
-          "claim": "The cited summary says Zhipu announced the release of the GLM-5.4 model weights.",
+          "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+          "quote": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+          "claim": "SemiAnalysis reported on a package of export control measures and listed several proposals in it.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+          "quote": "Congress calls it the “strongest package of export controls of all time.”",
+          "claim": "Ars Technica separately reported on what the U.S. Congress said about the export control package.",
           "source_tier": "attention",
           "used_for": "existence"
         },
         {
-          "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
-          "quote": "vLLM 实现 GLM-5.4 Day-0 支持",
-          "claim": "vLLM announced inference support on the day GLM-5.4 launched.",
+          "url": "https://zhidx.com/p/622602.html",
+          "quote": "Kimi首款Flash模型来了！华为昇腾、阿里平头哥芯片能跑，附一手实测",
+          "claim": "智东西 reported that Kimi K3.2 Flash supports inference deployments on two types of Chinese chips.",
           "source_tier": "attention",
           "used_for": "existence"
-        },
-        {
-          "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
-          "quote": "蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放",
-          "claim": "Ant's Venus team released an open-weight multimodal model for tool use.",
-          "source_tier": "primary_release",
-          "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-22T08:24:08Z",
-      "last_signal_update": "2026-12-23T15:49:57Z",
-      "so_what": "Compare self-hosting with a hosted API on the same set of real tasks, focusing on tool call success rates and total cost per successful task. Day-one support means the model can be deployed. It says nothing about whether deployment is cost-effective at high concurrency."
-    },
-    {
-      "canonical_id": "fdffb4621b29a690",
-      "run_trend_id": "GLOBAL_20261221_MODEL_RELEASES_CLAUDE_56",
-      "name": "Claude 5.6 is out, and coding performance and judgment are worth testing separately",
-      "category": "model_releases",
-      "primary_region": "全球",
-      "secondary_regions": [],
-      "lifecycle_stage": "emerging",
-      "momentum": "stable",
-      "impact_level": "medium",
-      "opportunity_level": "medium",
-      "confidence_level": "medium",
-      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same time. External testers praised the coding performance but had reservations about the judgment shown in the outputs.",
-      "attention_driver": "Third-party tools already support the new version, and hands-on tests are starting to identify differences beyond how well the models complete tasks technically.",
-      "evidence": [
-        {
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-          "quote": "Anthropic released two new models today",
-          "claim": "Simon Willison reported that both the Opus and Sonnet tiers of Claude 5.6 were released.",
-          "source_tier": "independent_validation",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "quote": "Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "claim": "The hands-on review praised both models' coding performance but criticized the taste reflected in their outputs.",
-          "source_tier": "independent_validation",
-          "used_for": "sentiment"
-        },
-        {
-          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
-          "quote": "Added models claude-opus-5.6 and claude-sonnet-5.6",
-          "claim": "llm-anthropic 0.32 added support for both Claude 5.6 models.",
-          "source_tier": "independent_validation",
-          "used_for": "existence"
-        }
-      ],
-      "first_detected": "2026-12-21T00:00:00",
-      "last_signal_update": "2026-12-22T23:53:09Z",
-      "so_what": "Before upgrading, use real examples to assess two things separately: whether the task was done correctly and whether the result is worth using. If the more expensive tier does not reduce manual rework, there is no need to switch everything over."
+      "first_detected": "2026-12-22T02:34:55Z",
+      "last_signal_update": "2026-12-23T14:03:11Z",
+      "so_what": "Teams that need to deploy across regions can use the same traffic sample to measure tail latency and cost per task on alternative hardware. They can then decide whether to make it an option they can switch to."
     }
   ],
   "trend_evolution": [],
   "coverage": {
     "sources_configured": 93,
-    "source_keys_reporting": 78,
-    "signals_raw": 524,
-    "signals_accepted": 507,
-    "clusters_total": 301,
-    "clusters_synthesized": 150,
+    "source_keys_reporting": 70,
+    "signals_raw": 485,
+    "signals_accepted": 470,
+    "clusters_total": 268,
+    "clusters_synthesized": 137,
     "by_source": {
-      "algorithmic_bridge": 1,
-      "amazon": 2,
       "ant_inclusion_ai": 1,
       "anthropic": 2,
-      "apple": 1,
       "apple_podcasts_a16z_podcast": 3,
       "apple_podcasts_ai_i": 1,
       "apple_podcasts_no_priors": 1,
-      "apple_podcasts_the_cognitive_revolution": 1,
-      "ars_technica_ai": 8,
+      "apple_podcasts_the_cognitive_revolution": 2,
+      "ars_technica_ai": 3,
       "arxiv": 20,
       "astral_codex_ten": 3,
-      "brave_search_ai": 103,
-      "crunchbase_news": 3,
+      "brave_search_ai": 104,
+      "crunchbase_news": 2,
       "deepmind": 1,
       "dwarkesh_blog": 1,
       "eetimes": 10,
-      "exponential_view": 3,
+      "exponential_view": 2,
       "gary_marcus": 3,
-      "github": 12,
+      "github": 14,
       "github_awesome_claude": 1,
-      "github_awesome_llm": 4,
-      "github_claude_skills": 16,
-      "github_cursor_rules": 4,
-      "google": 6,
-      "huggingface_blog": 2,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 13,
+      "github_cursor_rules": 6,
+      "google": 4,
       "huggingface_papers": 18,
-      "ieee_spectrum_ai": 3,
+      "ieee_spectrum_ai": 2,
+      "inclusionai_github": 1,
       "index_ventures": 1,
       "infoq_ai_zh": 20,
       "it": 3,
+      "kling": 1,
       "kr36_ai": 20,
       "latent_space": 5,
-      "lennys_newsletter": 4,
-      "meta": 3,
+      "lennys_newsletter": 2,
+      "meta": 1,
       "mistral": 1,
       "mit_tech_review_ai": 4,
-      "nextplatform": 5,
-      "one_useful_thing": 1,
-      "openai": 7,
+      "nextplatform": 4,
+      "openai": 4,
       "pragmatic_engineer": 2,
       "producthunt": 19,
-      "pytorch_blog": 1,
       "qbitai": 10,
       "semianalysis": 1,
       "servethehome": 3,
-      "simon_willison": 10,
-      "stratechery": 2,
-      "techcrunch_ai": 20,
-      "techcrunch_venture": 1,
+      "simon_willison": 7,
+      "stratechery": 1,
+      "techcrunch_ai": 13,
       "the_decoder": 10,
       "thinking_machines_lab": 1,
       "tldr_ai": 2,
       "verge_ai": 10,
       "vllm_rss": 1,
-      "wired_ai": 9,
+      "wired_ai": 6,
+      "x_ado_kukic_anthropic_claude_code_adocomplete": 1,
       "x_amasad": 3,
-      "x_arena_arena": 2,
+      "x_bcherny": 3,
       "x_elon_musk_elonmusk_xai": 1,
-      "x_garrytan": 1,
-      "x_googlelabs": 1,
-      "x_levie": 2,
-      "x_mattturck": 3,
+      "x_joshwoodward": 1,
+      "x_levie": 1,
       "x_mustafa_suleyman_microsoft_ai_ceo_mustafasuleyman": 1,
       "x_openai_developers_openaidevs": 1,
-      "x_openrouter_openrouter": 1,
-      "x_petergyang": 3,
+      "x_petergyang": 2,
       "x_rauchg": 1,
+      "x_realmadhuguru": 2,
       "x_rohan_paul_rohanpaul_ai": 1,
-      "x_swyx": 1,
-      "x_thenanyu": 1,
-      "x_thsottiaux": 1,
-      "x_trq212": 3,
+      "x_swyx": 3,
+      "x_thsottiaux": 3,
+      "x_trq212": 1,
       "x_z_ai_zai_org": 1,
-      "youtube_ai": 9,
+      "youtube_ai": 12,
       "zhidx": 20,
-      "zvi_mowshowitz": 3,
-      "zyphra_research": 1
+      "zvi_mowshowitz": 3
     }
   },
   "provenance": {
     "pipeline_version": "tie-0.2.0",
-    "config_hash": "22aa04d0a376df68",
-    "prompt_hash": "61c30454c03a966b"
+    "config_hash": "1bf464ed79adf6c5",
+    "prompt_hash": "23bee5df126231cc"
   },
   "insights": [
     {
-      "text": "Deliverables can be checked in stages: check local edits in generated media and whether users can take over background tasks after an interruption.",
-      "refs": [
-        1,
-        3
-      ]
+      "text": "First-draft quotes exclude rework. This issue tracks per-minute prices and subscription quotas. When choosing a tool, convert both to cost per finished output that meets requirements.",
+      "refs": []
     },
     {
-      "text": "Completing a task does not mean a system is ready for production. Test what agent oversight misses and how much manual rework a model upgrade requires.",
+      "text": "Task success rates miss losses. Before agents get permission to execute, test separately for incorrect approvals and losses to third parties.",
       "refs": [
         2,
-        5
+        3
       ]
-    },
-    {
-      "text": "There is already an example of a tool gateway operating at scale. PayPal's MCP gateway handled 3.6 million tool calls, so gateway load is worth including in integration tests.",
-      "refs": []
     }
   ],
   "since_last": [
-    "Reviews of agent skill catalogs dropped off the main list.",
-    "The discussion of Kimi K3.2 Flash task costs dropped off the main list.",
-    "There are 8 days left until Anthropic's vulnerability disclosure deadline."
+    "Cross-device handoff and cross-session memory for agents that handle long tasks did not make this issue's list.",
+    "There are 7 days left until Anthropic's vulnerability disclosure deadline."
   ],
   "countdowns": [
     {
       "title": "Anthropic vulnerability disclosure deadline",
       "kind": "Policy",
       "effective_date": "2027-01-01",
-      "days_left": 8,
-      "description": "The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source",
+      "days_left": 7,
+      "description": "The disclosure window for high and critical severity vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
     },
     {
       "title": "China's L3/L4 national safety standard takes effect",
       "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 189,
-      "description": "The mandatory national standard \"Intelligent and Connected Vehicles: Safety Requirements for Automated Driving Systems\" is proposed to take effect on July 1, 2027. The relevant automated driving products need to be ready for safety approval and compliance verification. Source",
+      "days_left": 188,
+      "description": "The mandatory national standard \"Intelligent connected vehicles: Safety requirements for automated driving systems\" is proposed to take effect on July 1, 2027. The automated driving products it covers need to prepare for safety approval and compliance verification. Source",
       "url": "https://www.ithome.com/0/985/665.htm"
     },
     {
       "title": "EU AI Act high-risk rules",
       "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 343,
-      "description": "The first clear date when the high-risk rules apply. Source",
+      "days_left": 342,
+      "description": "The first clear date on which the high-risk rules apply. Source",
       "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
     },
     {
-      "title": "New deadline for EU obligations on high-risk AI",
+      "title": "New EU deadline for high-risk AI obligations",
       "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 343,
-      "description": "December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source",
+      "days_left": 342,
+      "description": "December 2, 2027 is described as the date when the relevant obligations for standalone high-risk AI systems apply. Source",
       "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
     }
   ],
   "leaderboard": [],
   "sections": {
+    "pricing": [
+      {
+        "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+        "note": "Calculate the Kling video API cost per minute",
+        "source": "X: 可灵 Kling AI",
+        "why": "",
+        "url": "https://x.com/Kling_ai/status/2135928273834295543"
+      },
+      {
+        "title": "AI成了互联网“眼替”，腾讯拿下国内第一",
+        "note": "Assess the traffic impact of AI search replacing traditional search",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/623292.html"
+      },
+      {
+        "title": "3651809/llmestimator",
+        "note": "Compare LLM prices and quotas in real time",
+        "source": "github_awesome_llm",
+        "why": "",
+        "url": "https://github.com/3651809/llmestimator"
+      },
+      {
+        "title": "Kimi首款Flash模型来了！华为昇腾、阿里平头哥芯片能跑，附一手实测",
+        "note": "Assess inference costs for Flash models",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/622602.html"
+      },
+      {
+        "title": "海蓝之谜押注临床抗老，雅诗兰黛能否靠高端护肤重回增长？｜最前线",
+        "note": "Compare the room for pricing based on clinical efficacy",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4124850594042376?f=rss"
+      }
+    ],
     "media": [
       {
-        "title": "Google Creative Lab open-sources eight skills that…",
-        "note": "Generate controllable music and MIDI for agents",
+        "title": "ChatGPT and Codex now turn text prompts into layer…",
+        "note": "Generate layered stereo audio tracks",
         "source": "the_decoder",
         "why": "",
-        "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+        "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
       },
       {
-        "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-        "note": "Generate industrial-grade physics simulations across multiple domains",
-        "source": "qbitai",
+        "title": "The Geometry of Forgetting Depends on the Optimize…",
+        "note": "Analyze the spectrum of multimodal forgetting and interference",
+        "source": "arxiv",
         "why": "",
-        "url": "https://www.qbitai.com/2026/12/519067.html"
+        "url": "https://arxiv.org/abs/2612.39713v1"
       },
       {
-        "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
-        "note": "Synthesize stereo audio assets for game videos",
-        "source": "X: OpenAI Developers",
+        "title": "GPT-Ada 3D动画再封神！角色场景音效全能改，还能直接改编成游戏",
+        "note": "Edit 3D animations through chat and turn them into games",
+        "source": "zhidx",
         "why": "",
-        "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+        "url": "https://zhidx.com/p/623395.html"
       },
       {
-        "title": "讯飞开放平台语音测评产品白皮书",
-        "note": "Generate pronunciation assessments and feedback for spoken language",
-        "source": "infoq_ai_zh",
+        "title": "GitHub - scrolltide/ai-studio-skill: Free Claude s…",
+        "note": "Generate parallax scrolling effects for web pages",
+        "source": "Github",
         "why": "",
-        "url": "https://www.infoq.cn/minibook/aTkbgptuHtNGT4ubyTte?utm_source=rss&utm_medium=article"
+        "url": "https://github.com/scrolltide/ai-studio-skill"
       },
       {
-        "title": "Meta is glasslighting me on smart glasses privacy",
-        "note": "Detect and obscure information about bystanders near the glasses",
+        "title": "Video Editing is a Coding Problem: Editing Videos…",
+        "note": "Edit video with 3D scene programs",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.39604"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthro…",
+        "note": "Add execution approval for internet-connected agents",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-agent-oversight/"
+      },
+      {
+        "title": "A harness for evaluating coding agents that build…",
+        "note": "Test coding agents on building substitute models",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.39727v1"
+      },
+      {
+        "title": "Axisymmetry-informed Neural Operators",
+        "note": "Correct the symmetry assumption for spherical operators",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.39725v1"
+      },
+      {
+        "title": "Auditing language models trained to deny their beh…",
+        "note": "Audit behavior the model was trained to deny",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.39708v1"
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffi…",
+        "note": "Assess copyright risks when AI answers divert traffic",
         "source": "verge_ai",
         "why": "",
-        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
       }
     ],
     "tools": [
       {
-        "title": "alchaincyf/huashu-design",
-        "note": "Generate a design ready to hand off from one sentence",
+        "title": "tt-a1i/archify",
+        "note": "Generate an interactive architecture diagram from a codebase",
         "source": "github_claude_skills",
-        "why": "Popular GitHub repository under topic:claude-skills (32,746 ⭐), matches your interests in \"agent / claude / code\" · View",
-        "url": "https://github.com/alchaincyf/huashu-design"
+        "why": "Popular repository in GitHub topic:claude-skills (113,910 ⭐). Matches your interests: \"agent / claude / code\" · View",
+        "url": "https://github.com/tt-a1i/archify"
       },
       {
-        "title": "3651809/llmestimator",
-        "note": "Compare LLM prices and subscription allowances",
-        "source": "github_awesome_llm",
-        "why": "Early-stage GitHub repository under topic:awesome-llm (0 ⭐), matches your interests in \"claude / coding / cursor\" · View",
-        "url": "https://github.com/3651809/llmestimator"
-      },
-      {
-        "title": "Things MCP",
-        "note": "Use AI to organize your inbox and calendar",
-        "source": "producthunt_ai",
-        "why": "Product Hunt AI pick · 110 votes · 4 comments, matches your interests in \"chat / claude / code\" · View",
-        "url": "https://www.producthunt.com/products/things?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "Vincentwei1021/video-shotcraft",
-        "note": "Make editable product promo videos",
+        "title": "nanocoai/nanoclaw",
+        "note": "Self-host an always-on AI assistant for chat apps",
         "source": "github_claude_skills",
-        "why": "Popular GitHub repository under topic:claude-skills (28,658 ⭐), matches your interests in \"claude / code / ide\" · View",
-        "url": "https://github.com/Vincentwei1021/video-shotcraft"
+        "why": "Popular repository in GitHub topic:claude-skills (31,350 ⭐). Matches your interests: \"agent / claude / code\" · View",
+        "url": "https://github.com/nanocoai/nanoclaw"
       },
       {
-        "title": "Devin for iPhone and iPad",
-        "note": "Start coding tasks and merge their changes from a phone",
+        "title": "HoangNguyen0403/agent-skills-standard",
+        "note": "Apply skill specifications to coding agents",
+        "source": "github_cursor_rules",
+        "why": "Popular in GitHub topic:cursor-rules (601 ⭐). Matches your interests: \"agent / skill / skills\" · View",
+        "url": "https://github.com/HoangNguyen0403/agent-skills-standard"
+      },
+      {
+        "title": "21st",
+        "note": "Let coding agents learn design preferences",
         "source": "producthunt_ai",
-        "why": "Product Hunt AI pick · 127 votes · 4 comments, matches your interests in \"agent / coding\" · View",
-        "url": "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      }
-    ],
-    "frameworks": [
-      {
-        "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
-        "note": "Schedule MCP tool calls at scale from one place",
-        "source": "infoq_ai_zh",
-        "why": "",
-        "url": "https://www.infoq.cn/article/fshmOql2DkBuL9uUdLdV?utm_source=rss&utm_medium=article"
+        "why": "Featured in Product Hunt AI · 212 votes · 23 comments. Matches your interests: \"agent / claude / code\" · View",
+        "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       },
       {
-        "title": "Things MCP",
-        "note": "Use AI to organize your inbox and calendar",
+        "title": "n8n Werk",
+        "note": "Run agents in parallel and let them handle recurring tasks",
         "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/things?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "XinaTian/MROffice",
-        "note": "Move office editors into an AI workspace",
-        "source": "github_trending",
-        "why": "",
-        "url": "https://github.com/XinaTian/MROffice"
-      },
-      {
-        "title": "This is wild: Anthropic gave its internal agents r…",
-        "note": "Restrict root privileges on agent virtual machines",
-        "source": "@amasad",
-        "why": "",
-        "url": "https://x.com/amasad/status/2135570305913651466"
-      },
-      {
-        "title": "MotionUIKit",
-        "note": "Integrate an animation component library into frontend frameworks",
-        "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Featured in Product Hunt AI · 147 votes · 3 comments. Matches your interests: \"agent / agents / chat\" · View",
+        "url": "https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       }
     ]
   },
   "sections_missing": [
     "leaderboard",
-    "pricing",
-    "incidents"
+    "frameworks"
   ],
   "source_flags": [
-    "evidence_rewritten:GLOBAL_2-7e432941bea8c239",
-    "evidence_rewritten:GLOBAL_2-ba4bd2b301058a34",
-    "evidence_rewritten:GLOBAL_2-91deff1130d3562f",
-    "evidence_rewritten:GLOBAL_2-486a8950512f836a",
-    "critic_missed:cluster-7b194312df530245"
+    "evidence_rewritten:GLOBAL_2-22cd14099aed276f",
+    "evidence_rewritten:faa9fc5f-95ba133fb2700a04",
+    "evidence_rewritten:US_20261-97ba77b59cef4f72",
+    "critic_missed:cluster-b10ef8283a601d3a",
+    "critic_missed:cluster-e5b67950d6a93474",
+    "risk:regulatory_political:US_20261-97ba77b59cef4f72"
   ],
   "caveats": [],
   "license": "MIT",
