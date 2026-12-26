@@ -1,0 +1,521 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-25",
+  "executed_at": "2026-12-26T01:00:22.155093Z",
+  "run_id": "2026-12-23-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-23T12:00:22.155061+11:00",
+    "to": "2026-12-26T12:00:22.155061+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-26T12:00:22.155061+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "03a9317da3465f00",
+      "run_trend_id": "GLOBAL_20261208_DEVELOPER_EXPERIENCE_AGENT_OPERATIONS_INTERFACE",
+      "name": "Long-running agents add cross-session resumption and human approval",
+      "category": "developer_experience",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "rising",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "OpenAI offers a mode for long-running tasks. Pushary is trying to bring users back when approval is needed. Open-source tools are also starting to offer cross-session memory.",
+      "attention_driver": "After a user leaves a session, the task may keep running or pause where confirmation is needed.",
+      "evidence": [
+        {
+          "url": "https://latent.space/p/openai-agentic-modes",
+          "quote": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "claim": "Latent Space reported on how OpenAI's long-running task mode is used in practice.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://producthunt.com/products/pushary",
+          "quote": "Bring users back when your AI agent needs their OK.",
+          "claim": "Pushary's product description focuses on bringing users back when an agent needs confirmation.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://github.com/thedotmack/claude-mem",
+          "quote": "compresses it with AI, and injects relevant context back into future sessions.",
+          "claim": "The claude-mem project description says it compresses session history and restores relevant context in later sessions.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://github.com/flohoeller/affectui",
+          "quote": "agent trees, tool calls, traces, handoffs and approvals",
+          "claim": "Affectui provides interface components for agent operations such as execution tracing and approval.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-08T00:00:00Z",
+      "last_signal_update": "2026-12-26T00:59:13Z",
+      "so_what": "Make task state recoverable and send notifications only when the user has to make a decision. In the pilot, measure approval wait times and recovery rates after interruptions. Model response speed alone is insufficient."
+    },
+    {
+      "canonical_id": "1baba735c19d55e7",
+      "run_trend_id": "GLOBAL_20261224_RESEARCH_BREAKTHROUGHS_EDITABLE_3D_SCENES",
+      "name": "Generative 3D starts delivering editable scenes",
+      "category": "research_breakthroughs",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Nvidia open-sourced a tool that generates Blender scenes. Its race car demo reportedly took 33 hours and cost about 4500 dollars. WorldShop studies how to edit interactive scenes after they have been generated.",
+      "attention_driver": "Several demos and studies are testing whether parts of generated content can be edited.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+          "quote": "A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce.",
+          "claim": "Nvidia's single race car demo reportedly used 515 agents. It took 33 hours and cost about 4500 dollars.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.41455v1",
+          "quote": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+          "claim": "WorldShop studies how to edit interactive scenes without additional training.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://zhidx.com/p/623395.html",
+          "quote": "创作者可以通过对话单独修改动画中的角色、场景、灯光和镜头",
+          "claim": "智东西 reported that OpenAI's GPT-Ada animation demo lets users edit individual scene elements through conversation.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-24T05:23:32Z",
+      "last_signal_update": "2026-12-25T18:45:28Z",
+      "so_what": "Include the time needed for local rework and the total cost of delivery in the acceptance criteria for generative products. When changing one object, first verify that the rest can stay unchanged, then decide whether replacing the current workflow is worthwhile."
+    },
+    {
+      "canonical_id": "a97d00bb5726f71c",
+      "run_trend_id": "GLOBAL_20261219_SAFETY_AND_GOVERNANCE_AGENT_OVERSIGHT_MEASUREMENT",
+      "name": "Anthropic brings in on-site evaluators and OpenAI tightens conditions for retesting an experimental model",
+      "category": "safety_and_governance",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [
+        "US"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "METR spent more than two months on site at Anthropic and submitted two reports. OpenAI says it has resumed EIM-1 testing under stricter conditions.",
+      "attention_driver": "External evaluation reports and restricted retesting put the conditions under which agents run at the center of evaluation.",
+      "evidence": [
+        {
+          "url": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report",
+          "quote": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two reports.",
+          "claim": "The report says METR submitted two reports after spending more than two months on site at Anthropic.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "claim": "The Verge reported that evaluators warned about the reliability of oversight for Anthropic's internal models.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "quote": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\"",
+          "claim": "The Verge reported that OpenAI has resumed EIM-1 testing under stricter conditions.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-23T11:25:58Z",
+      "last_signal_update": "2026-12-25T12:57:27Z",
+      "so_what": "When evaluating agents, set separate release requirements for permission boundaries and a way for humans to stop execution. Keep replayable logs so independent reviewers can check whether agents followed the constraints when they completed tasks successfully."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "95d1f5685a671965",
+      "run_trend_id": "GLOBAL_20261224_EVALUATION_FRAMEWORKS_AGENT_REAL_WORLD_CONTEXT",
+      "name": "Agent evaluations start testing whether agents ask follow-up questions and deliver results",
+      "category": "evaluation_frameworks",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [
+        "CN",
+        "US"
+      ],
+      "lifecycle_stage": "dormant",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "medium",
+      "summary": "The top model on MultiVerse has a success rate of about 70%. The report identifies failure to ask for more information as one reason for failure. Omni-CoWork asks agents to edit files based on meeting videos. Even the best model fails almost every time.",
+      "attention_driver": "The new evaluations from Google DeepMind and Alibaba require agents to deliver results beyond answering questions.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+          "quote": "GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information.",
+          "claim": "The top model on MultiVerse reportedly has a success rate of about 70%. The evaluation exposed a failure to ask users for more information.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
+          "quote": "Even the best models failed almost every time, while humans completed most tasks.",
+          "claim": "Even the best model fails almost every time on the Omni-CoWork task of editing files based on meeting videos.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://huggingface.co/papers/2612.41291",
+          "quote": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+          "claim": "3DGameAgentBench includes multiple rounds of requirement changes in its evaluation of coding agents.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://producthunt.com/products/langchain",
+          "quote": "Evaluate agent trajectories with answers tied to evidence.",
+          "claim": "The LangChain raven-1 product description emphasizes using evidence to evaluate how agents carry out tasks.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-24T05:00:00Z",
+      "last_signal_update": "2026-12-25T10:15:53Z",
+      "so_what": "Before launch, use your own tasks to test two things: whether agents ask follow-up questions when information is missing and whether the final output meets acceptance criteria. Set thresholds for automatic execution by task type. Do not substitute overall leaderboard scores for acceptance tests."
+    },
+    {
+      "canonical_id": "495bca64d8a99859",
+      "run_trend_id": "CN_20261222_OPEN_SOURCE_RELEASES_AGENT_MODEL_SERVING",
+      "name": "Zhipu and Tencent release model weights, adding self-hosting options",
+      "category": "open_source_releases",
+      "primary_region": "CN",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Zhipu offers GLM-5.4 weights in two precisions. Tencent released Hy4.1 flash, an open-weight multimodal model with a stated context capacity of one million tokens.",
+      "attention_driver": "Both Zhipu's flagship model and Tencent's Flash model now offer self-hosting options.",
+      "evidence": [
+        {
+          "url": "https://zhidx.com/p/623352.html",
+          "quote": "智谱正式开放旗舰模型 GLM-5.4 的模型权重，提供MXFP8和BF16两个开源版本。",
+          "claim": "智东西 reported that GLM-5.4 released weights in two formats, MXFP8 and BF16.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://x.com/Zai_org/status/2135764857261838341",
+          "quote": "模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署",
+          "claim": "An excerpt from Zhipu's announcement lists four deployment tools that GLM-5.4 supports.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://zhidx.com/p/623438.html",
+          "quote": "腾讯正式发布并开源新一代 多模态模型Hy4.1 flash ，总参数量2200亿，激活参数量约120亿，支持100万Token上下文。",
+          "claim": "智东西 reported that Tencent released the open-weight Hy4.1 flash with a stated context capacity of one million tokens.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-23T15:49:57Z",
+      "last_signal_update": "2026-12-24T07:32:56Z",
+      "so_what": "Use the same set of tasks to compare a hosted API with self-hosting. Measure tail latency under concurrent load alongside the total cost per successful task. One million tokens is a capacity limit. It does not establish that long-running tasks can be completed reliably."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 68,
+    "signals_raw": 456,
+    "signals_accepted": 443,
+    "clusters_total": 261,
+    "clusters_synthesized": 122,
+    "by_source": {
+      "anthropic": 1,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "ars_technica_ai": 3,
+      "arxiv": 20,
+      "astral_codex_ten": 2,
+      "brave_search_ai": 104,
+      "crunchbase_news": 1,
+      "eetimes": 6,
+      "exponential_view": 1,
+      "gary_marcus": 1,
+      "github": 10,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 14,
+      "github_cursor_rules": 7,
+      "google": 2,
+      "hn": 20,
+      "huggingface_papers": 16,
+      "ieee_spectrum_ai": 1,
+      "inclusionai_github": 1,
+      "infoq_ai_zh": 20,
+      "it": 3,
+      "kimi": 1,
+      "kling": 1,
+      "kr36_ai": 20,
+      "latent_space": 4,
+      "lennys_newsletter": 1,
+      "meta": 1,
+      "mistral": 1,
+      "mit_tech_review_ai": 3,
+      "nextplatform": 2,
+      "not_boring": 1,
+      "pragmatic_engineer": 1,
+      "producthunt": 20,
+      "qbitai": 10,
+      "semianalysis": 1,
+      "servethehome": 3,
+      "simon_willison": 5,
+      "techcrunch_ai": 8,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "verge_ai": 10,
+      "wired_ai": 3,
+      "x_ado_kukic_anthropic_claude_code_adocomplete": 1,
+      "x_alexalbert__": 1,
+      "x_amasad": 2,
+      "x_arena_arena": 1,
+      "x_claude_devs_claudedevs": 1,
+      "x_elon_musk_elonmusk_xai": 1,
+      "x_garrytan": 3,
+      "x_levie": 1,
+      "x_mattturck": 1,
+      "x_mustafa_suleyman_microsoft_ai_ceo_mustafasuleyman": 1,
+      "x_openai_developers_openaidevs": 1,
+      "x_openrouter_openrouter": 1,
+      "x_petergyang": 3,
+      "x_rauchg": 3,
+      "x_realmadhuguru": 1,
+      "x_rohan_paul_rohanpaul_ai": 1,
+      "x_swyx": 3,
+      "x_trq212": 1,
+      "x_z_ai_zai_org": 1,
+      "x_zarazhangrui": 1,
+      "youtube_ai": 10,
+      "zhidx": 16,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "1bf464ed79adf6c5",
+    "prompt_hash": "11472a3ee3710c9a"
+  },
+  "insights": [
+    {
+      "text": "Test whether long-running tasks can pause and resume. In a single trial, check whether the task pauses at the approval point after the user leaves and resumes once approved.",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "text": "Successful generation does not mean the output is ready for delivery. For editable scenes, check whether local edits meet acceptance criteria. For agents, check whether they complete the requested file edits.",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "text": "Voice input can work without switching apps. The Doubao input method works without leaving the current app and supports mixed Chinese and English input. In a trial, measure how many fewer times users switch interfaces.",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "Controllable audio tracks and video with native audio are off the priority list.",
+    "There are 6 days left until the Anthropic vulnerability disclosure deadline."
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 6,
+      "description": "The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "China's national L3/L4 safety standard takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 187,
+      "description": "The mandatory national standard \"Intelligent and connected vehicles: Safety requirements for automated driving systems\" is proposed to take effect on July 1, 2027. The automated driving products it covers need to prepare for safety approval and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 341,
+      "description": "The first clearly defined date when the high-risk rules apply. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 341,
+      "description": "December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "media": [
+      {
+        "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+        "note": "Dictate code in any input field",
+        "source": "qbitai",
+        "why": "",
+        "url": "https://www.qbitai.com/2026/12/519374.html"
+      },
+      {
+        "title": "Models - Gemini API | Google AI Studio",
+        "note": "Build apps quickly with a Flash model",
+        "source": "Google",
+        "why": "",
+        "url": "https://aistudio.google.com/docs/models"
+      },
+      {
+        "title": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活",
+        "note": "Listen and watch while carrying out multimodal tasks",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/623948.html"
+      },
+      {
+        "title": "阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲",
+        "note": "Generate and fine-tune ten-minute songs",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/624044.html"
+      },
+      {
+        "title": "World2Code: Rethinking the Role of Video Diffusion…",
+        "note": "Use code to keep virtual worlds consistent",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.41084"
+      }
+    ],
+    "tools": [
+      {
+        "title": "thedotmack/claude-mem",
+        "note": "Keep agent memory across sessions",
+        "source": "github_claude_skills",
+        "why": "Popular repository under GitHub topic:claude-skills (124,151 ⭐). Matches your interests: agent / claude / code. View",
+        "url": "https://github.com/thedotmack/claude-mem"
+      },
+      {
+        "title": "griddynamics/rosetta",
+        "note": "Standardize AI coding rules and guardrails",
+        "source": "github_cursor_rules",
+        "why": "Growing repository under GitHub topic:cursor-rules (387 ⭐). Worth a look early. Matches your interests: agent / agents / claude. View",
+        "url": "https://github.com/griddynamics/rosetta"
+      },
+      {
+        "title": "coreyhaines31/marketingskills",
+        "note": "Have agents carry out growth marketing tasks",
+        "source": "github_claude_skills",
+        "why": "Product Hunt AI pick with 68,474 ⭐. Matches your interests: agent / agents / claude. View",
+        "url": "https://github.com/coreyhaines31/marketingskills"
+      },
+      {
+        "title": "LangChain raven-1",
+        "note": "Evaluate agent traces and trace the evidence",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI pick with 114 votes and 2 comments. Matches your interests: agent / agents / eval. View",
+        "url": "https://www.producthunt.com/products/langchain?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Apps in ElevenCreative",
+        "note": "Turn repetitive creative workflows into one-click tools",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI pick with 105 votes and 6 comments. Matches your interests: agent / ide / tool. View",
+        "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+        "note": "Bring models and agents under common governance, including MCP",
+        "source": "qbitai",
+        "why": "",
+        "url": "https://www.qbitai.com/2026/12/519436.html"
+      },
+      {
+        "title": "Cross-Carrier Composition Attacks: A Novel Attack…",
+        "note": "Guard against attacks that combine components",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.41397v1"
+      },
+      {
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness…",
+        "note": "Improve the runtime scaffolding for long-running agents",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.41368v1"
+      },
+      {
+        "title": "flohoeller/affectui",
+        "note": "Visualize agent trees and tool calls",
+        "source": "github_trending",
+        "why": "",
+        "url": "https://github.com/flohoeller/affectui"
+      },
+      {
+        "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+        "note": "Use MCP to coordinate automated mobile testing",
+        "source": "infoq_ai_zh",
+        "why": "",
+        "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "pricing",
+    "incidents"
+  ],
+  "source_flags": [
+    "evidence_rewritten:0ce536cc-c705227f4bf819cc",
+    "evidence_rewritten:GLOBAL_2-7e432941bea8c239",
+    "evidence_rewritten:GLOBAL_2-39edbc555304b575",
+    "evidence_rewritten:GLOBAL_2-ba4bd2b301058a34",
+    "critic_missed:cluster-963e410dd6293cd5",
+    "critic_missed:cluster-e92d122caeb1d485"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}
