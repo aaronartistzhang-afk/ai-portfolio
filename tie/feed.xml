@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Fri, 25 Dec 2026 17:00:22 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:00:22 -0800</lastBuildDate>
+    <item>
+      <title>Gemini adds cryptography safety guardrails</title>
+      <link>https://aaronzhang.ai/tie/2026-12-28</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:22 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;The ability to execute does not guarantee readiness for production. A model may refuse a compliant task, and a third-party platform may deny access. Handle the two failures separately.&lt;/li&gt;&lt;li&gt;Short requirements belong in acceptance tests too. Giving only the goal without specifying which code to change is closer to how users actually assign tasks.&lt;/li&gt;&lt;li&gt;Open-source video generation does not guarantee low costs. MAGI-2 is open source, but teams choosing a model still need to measure what it costs to generate a usable video.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Long-running agents add cross-session resumption and human approval</title>
       <link>https://aaronzhang.ai/tie/2026-12-25</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 17:00:15 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Agent products center on execution control: once cross-system operations enter workflows, approvals, rollback, and auditing determine the boundaries of use.&lt;/li&gt;&lt;li&gt;Model routing needs task-based pricing: as lower-cost flagship models increase, success rate and latency should enter routing rules alongside price.&lt;/li&gt;&lt;li&gt;The tool ecosystem is still expanding: there are 5 agent framework-related signals, and the scope of product integration continues to widen.&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Agent payments move into the product execution layer</title>
-      <link>https://aaronzhang.ai/tie/2026-11-13</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 17:00:22 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Agents are beginning to handle transactions: payments and ad procurement are entering product experiments, and permission design will directly affect whether tasks can launch&lt;/li&gt;&lt;li&gt;Cross-site proxy task success rates are under pressure: service-provider refusals and identity verification will become independent variables in task completion rates&lt;/li&gt;&lt;li&gt;Agent tools continue to expand: protocols, frameworks, and observability are showing new signals at the same time, and products need to reserve integration points&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
