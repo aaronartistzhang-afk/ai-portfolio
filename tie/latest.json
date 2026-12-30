@@ -1,269 +1,236 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-28",
-  "executed_at": "2026-12-29T01:00:22.874946Z",
-  "run_id": "2026-12-26-ai_industry",
+  "date": "2026-12-29",
+  "executed_at": "2026-12-30T01:00:20.383964Z",
+  "run_id": "2026-12-27-ai_industry",
   "domain": "ai_industry",
   "locale": "en",
   "window": {
-    "from": "2026-12-26T12:00:22.874909+11:00",
-    "to": "2026-12-29T12:00:22.874909+11:00",
+    "from": "2026-12-27T12:00:20.383932+11:00",
+    "to": "2026-12-30T12:00:20.383932+11:00",
     "timezone": "Australia/Sydney",
     "days": 3
   },
-  "generated_at": "2026-12-29T12:00:22.874909+11:00",
+  "generated_at": "2026-12-30T12:00:20.383932+11:00",
   "status": "ok",
   "status_detail": null,
   "trends": [
     {
-      "canonical_id": "52b3c6387b47e3f1",
-      "run_trend_id": "GLOBAL_20261227_SAFETY_AND_GOVERNANCE_GEMINI_CRYPTOGRAPHY_SAFEGUARDS",
-      "name": "Gemini adds cryptography safety guardrails",
-      "category": "safety_and_governance",
-      "primary_region": "全球",
+      "canonical_id": "edb612b5c6dbb6a9",
+      "run_trend_id": "GLOBAL_20261228_AUDIO_VIDEO_AND_VOICE_DUPLEX_DIALOGUE_LATENCY",
+      "name": "More open-source full-duplex speech models appear as evaluations start measuring wait time",
+      "category": "audio_video_and_voice",
+      "primary_region": "GLOBAL",
       "secondary_regions": [],
       "lifecycle_stage": "emerging",
       "momentum": "stable",
-      "impact_level": "high",
+      "impact_level": "medium",
       "opportunity_level": "medium",
-      "confidence_level": "high",
-      "summary": "Google DeepMind announced dedicated cryptography guardrails for Gemini. The available materials do not quantify the false refusal rate for legitimate tasks.",
-      "attention_driver": "The official announcement and media reports point to the same change: what the model refuses will change as safety policies are updated.",
+      "confidence_level": "medium",
+      "summary": "OMNIVIA and LLaDA3.0-Live disclosed open-source full-duplex approaches. A separate evaluation of questions asked in meetings looks at how long the system stays silent before giving a correct answer.",
+      "attention_driver": "A long silence can interrupt a real-time conversation even when the answer is correct.",
       "evidence": [
         {
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "quote": "Dedicated cryptanalysis safeguards for Gemini",
-          "claim": "Google DeepMind officially announced dedicated cryptography safety guardrails for Gemini.",
-          "source_tier": "primary_release",
+          "url": "https://huggingface.co/papers/2612.45296",
+          "quote": "open-source Russian omni-modal system for real-time full-duplex dialogue",
+          "claim": "The OMNIVIA technical report describes an open-source system for real-time full-duplex conversation in Russian.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         },
         {
-          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
-          "quote": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon",
-          "claim": "The Decoder reports that the new measures are rolling out to Gemini Carbon and Neon.",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "quote": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model",
+          "claim": "The LLaDA3.0-Live paper describes another open-source full-duplex speech-to-speech model.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://latent.space/p/dailygram",
+          "quote": "It finds the right session and gives you the right room number. How long did you spend listening to dead air?",
+          "claim": "Latent Space uses an example of a question asked in a meeting to show why speech evaluations need to measure more than answer accuracy.",
           "source_tier": "independent_validation",
           "used_for": "impact"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-          "quote": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "claim": "TechCrunch reported on Google's statement that it was adding guardrails.",
-          "source_tier": "attention",
-          "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-27T14:50:31Z",
-      "last_signal_update": "2026-12-27T19:32:22Z",
-      "so_what": "Teams that rely on Gemini for math or security engineering tasks should run regression tests on compliant use cases before the next release and put a human handoff process in place for false refusals."
+      "first_detected": "2026-12-28T00:00:00Z",
+      "last_signal_update": "2026-12-29T21:57:06Z",
+      "so_what": "When choosing a real-time speech system, set separate thresholds for task success and user wait time. Verify both with recordings of real interactions rather than relying on model demos alone."
     },
     {
-      "canonical_id": "7b9cef80d2022bb8",
-      "run_trend_id": "GLOBAL_20261227_REGULATION_AND_POLICY_AGENT_ACCESS_PERMISSIONS",
-      "name": "Agent access faces platform approval and data permission requirements",
-      "category": "regulation_and_policy",
-      "primary_region": "全球",
-      "secondary_regions": [
-        "美国",
-        "英国"
-      ],
+      "canonical_id": "bc37a3908b649d7f",
+      "run_trend_id": "GLOBAL_20261228_SAFETY_AND_GOVERNANCE_CLAUDE_DESKTOP_TELEMETRY",
+      "name": "Claude Desktop removes an undisclosed device verification module",
+      "category": "safety_and_governance",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
       "lifecycle_stage": "expired",
       "momentum": "stable",
       "impact_level": "medium",
       "opportunity_level": "medium",
       "confidence_level": "medium",
-      "summary": "Google Ad Manager will reportedly require agents to obtain permission to access the platform rather than ban them outright. The UK financial regulator warned users against giving agents their bank login details.",
-      "attention_driver": "Platform permission to access the service and user consent to share data are two separate things to verify before launching automation.",
+      "summary": "Media outlets reported that Claude Desktop removed an undisclosed device verification module. Anthropic is reportedly deleting the data it collected.",
+      "attention_driver": "After users found the module, the device data collection drew attention from media outlets and creators.",
       "evidence": [
         {
-          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
-          "quote": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager.",
-          "claim": "The Decoder reports that Google Ad Manager will require access permission for agents and autonomous browsers in January 2027. The summary does not give an exact date.",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+          "quote": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected.",
+          "claim": "The Decoder reported on the backlash over the module and the steps Anthropic took to delete the data.",
           "source_tier": "independent_validation",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://36kr.com/newsflashes/4132580165478151?f=rss",
-          "quote": "英国金融监管机构周二警告消费者，切勿与AI智能体分享银行密码或登录信息。",
-          "claim": "36Kr reports that the UK financial regulator issued a consumer warning about sharing bank credentials with agents.",
-          "source_tier": "companion",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
-          "quote": "MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-          "claim": "InfoQ notes that tools may return more data by default than the current task requires.",
-          "source_tier": "attention",
           "used_for": "impact"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic removes Claude feature that silently scanned your devices",
+          "claim": "The Verge separately reported that Anthropic had removed the device scanning feature.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://youtube.com/watch?v=X0w_iz7OM_o",
+          "quote": "What Anthropic Hid Inside Claude Desktop",
+          "claim": "The video's title shows that creators have started discussing the incident.",
+          "source_tier": "attention",
+          "used_for": "creator_relevance"
         }
       ],
-      "first_detected": "2026-12-27T10:00:00Z",
-      "last_signal_update": "2026-12-29T00:50:39Z",
-      "so_what": "When planning features that take actions on third-party platforms, first check whether the platform offers an approved authorization method. Do not rely on users handing over their usernames and passwords for access. Keep a manual option for actions that have not been authorized."
+      "first_detected": "2026-12-28T15:38:17Z",
+      "last_signal_update": "2026-12-29T16:13:51Z",
+      "so_what": "Require data collection disclosures and verification of data deletion before launching client-side experiments. When assessing fraud prevention benefits, also check whether core features still work for users who decline data collection."
     },
     {
-      "canonical_id": "a9ca96606bc4bdbb",
-      "run_trend_id": "GLOBAL_20261224_EVALUATION_FRAMEWORKS_AGENT_REAL_WORLD_CONTEXT",
-      "name": "Agent benchmarks include incomplete requirements",
-      "category": "evaluation_frameworks",
-      "primary_region": "全球",
+      "canonical_id": "79d82c5438673732",
+      "run_trend_id": "GLOBAL_20261228_DEVELOPER_EXPERIENCE_CODEX_CLOUD_APP_PREVIEWS",
+      "name": "Codex Cloud supports browser previews of iPhone and iPad apps",
+      "category": "developer_experience",
+      "primary_region": "GLOBAL",
       "secondary_regions": [],
-      "lifecycle_stage": "dormant",
+      "lifecycle_stage": "emerging",
       "momentum": "stable",
       "impact_level": "medium",
-      "opportunity_level": "high",
+      "opportunity_level": "medium",
       "confidence_level": "medium",
-      "summary": "Senior SWE-bench tests coding agents with short requirements. Claude Fable 5 ranks first at 34.6% when both correctness and code quality are assessed.",
-      "attention_driver": "The task descriptions do not point directly to a location in the code, which is closer to how users state a goal without specifying what to change.",
+      "summary": "Codex Cloud reportedly lets users interact with previews of iPhone and iPad apps in a browser without setting up Xcode. Installing an app on a physical device still requires a Mac with Xcode.",
+      "attention_driver": "Users without a local development environment can try out prototypes.",
       "evidence": [
         {
-          "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
-          "quote": "Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
-          "claim": "The report gives the top Senior SWE-bench score when both correctness and code quality are assessed.",
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+          "quote": "Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
+          "claim": "The Decoder reported that certain plans support interactive previews without requiring Xcode setup.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+          "quote": "you'll still need a Mac with Xcode to install",
+          "claim": "The Decoder noted that installation still requires a Mac with Xcode.",
           "source_tier": "independent_validation",
           "used_for": "impact"
         },
         {
-          "url": "https://github.com/jjakimoto/research-issues/issues/241",
-          "quote": "instructions have no direct code references",
-          "claim": "The benchmark's methodology summary says the task instructions do not refer directly to the code.",
-          "source_tier": "attention",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://llmbenchmarks.io/guides",
-          "quote": "the primary comparison uses one uniform minimal agent harness.",
-          "claim": "The benchmark guide says its main SWE-bench Verified comparison uses the same minimal agent harness for all runs.",
-          "source_tier": "attention",
+          "url": "https://qbitai.com/2026/12/520014.html",
+          "quote": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+          "claim": "QbitAI also reported on how users can access Codex Cloud from an iPhone to develop apps.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-25T10:15:53Z",
-      "last_signal_update": "2026-12-28T23:22:48Z",
-      "so_what": "Use real short requirements in acceptance testing. Record separately whether the agent asks the right questions and whether the final deliverable meets the requirements. When choosing an agent, do not use leaderboard scores from detailed instructions as a substitute for performance in real workflows."
+      "first_detected": "2026-12-28T19:41:18Z",
+      "last_signal_update": "2026-12-29T09:35:14Z",
+      "so_what": "Add interactive previews to generated output so users can check core workflows before setting up their environment. Measure the benefit by how long it takes until users can first try the app. Do not count a successful preview as a successful delivery."
     }
   ],
   "watch_list": [
     {
       "canonical_id": "3dde9b37443bca91",
-      "run_trend_id": "US_20261222_HARDWARE_AND_INFRA_CHIP_EXPORT_SUPPLY",
-      "name": "Status of the US bill on advanced AI chip export controls",
-      "category": "hardware_and_infra",
-      "primary_region": "美国",
-      "secondary_regions": [
-        "中国"
-      ],
+      "run_trend_id": "GLOBAL_20261228_INFERENCE_ECONOMICS_ADAPTIVE_MODEL_ROUTING",
+      "name": "Model routing research tests when to call a stronger model for each request",
+      "category": "inference_economics",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
       "lifecycle_stage": "rising",
-      "momentum": "stable",
-      "impact_level": "medium",
-      "opportunity_level": "medium",
-      "confidence_level": "medium",
-      "summary": "Several outlets report that the US president does not intend to sign the bill tightening chip export controls. The Verge says he will still let the bill become law.",
-      "attention_driver": "Declining to sign is different from vetoing the bill. Current reports do not establish its final scope or when it will be enforced.",
-      "evidence": [
-        {
-          "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack",
-          "quote": "Trump says he won't sign the Export Controls Modernization Act",
-          "claim": "The Decoder reports that the US president said he would not sign the export control bill.",
-          "source_tier": "independent_validation",
-          "used_for": "existence"
-        },
-        {
-          "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "quote": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "claim": "The Verge reports that declining to sign does not mean the president will block the bill from becoming law.",
-          "source_tier": "attention",
-          "used_for": "existence"
-        }
-      ],
-      "first_detected": "2026-12-23T14:03:11Z",
-      "last_signal_update": "2026-12-28T15:13:10Z",
-      "so_what": "Teams planning deployments across regions can start by identifying which workloads can run only on specific chips or in specific cloud regions. Budget for the measured costs of alternative instances, but do not change commitments based on an unconfirmed effective date."
-    },
-    {
-      "canonical_id": "cd5fc17b11b7e42c",
-      "run_trend_id": "GLOBAL_20261228_MODEL_RELEASES_LIGHTWEIGHT_DOCUMENT_OCR",
-      "name": "Lightweight document OCR gets more deployment options",
-      "category": "model_releases",
-      "primary_region": "全球",
-      "secondary_regions": [
-        "中国"
-      ],
-      "lifecycle_stage": "emerging",
       "momentum": "stable",
       "impact_level": "low",
       "opportunity_level": "medium",
       "confidence_level": "low",
-      "summary": "Ant Digital Technologies released a lightweight OCR model for structured documents, while Datalab's Indra is designed to run on a CPU. There is no independent comparison of the two using the same criteria.",
-      "attention_driver": "The new options make it possible to use different deployment configurations for routine text recognition and complex layout parsing.",
+      "summary": "JiuwenRouter reported cost savings in its evaluation. Another study uses a router to decide for each request whether to call a larger model.",
+      "attention_driver": "Teams can compare the cost of routing each request with the cost of always using a stronger model, using the same quality threshold.",
       "evidence": [
         {
-          "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
-          "quote": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
-          "claim": "Release information indicates that Ant Digital Technologies launched a document recognition model with 0.8B parameters.",
-          "source_tier": "primary_release",
-          "used_for": "existence"
+          "url": "https://qbitai.com/2026/12/519915.html",
+          "quote": "成本节省率最高达66.5%",
+          "claim": "QbitAI reported the highest savings rate JiuwenRouter achieved under the test conditions. That rate cannot be extrapolated to average savings in production.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
         },
         {
-          "url": "https://github.com/datalab-to/indra",
-          "quote": "1M param OCR model - runs on CPU",
-          "claim": "The Indra repository says the million-parameter OCR model can run on a CPU.",
-          "source_tier": "attention",
+          "url": "https://arxiv.org/abs/2612.45373v1",
+          "quote": "As the queries stream in, a router decides whether the teacher model is needed for each query.",
+          "claim": "The preprint proposes deciding for each request whether to call a larger teacher model.",
+          "source_tier": "independent_validation",
           "used_for": "existence"
         }
       ],
-      "first_detected": "2026-12-28T06:04:19Z",
-      "last_signal_update": "2026-12-28T19:49:54Z",
-      "so_what": "Use your own documents to measure recognition quality and cost per page separately. Reserve more expensive parsing for complex pages only if the lightweight model meets your requirements on routine samples."
+      "first_detected": "2026-12-28T07:02:16Z",
+      "last_signal_update": "2026-12-29T05:00:00Z",
+      "so_what": "Start by replaying real requests to test routing. Compare the total cost per result that meets the quality threshold and the failure rate on difficult requests. Do not budget based on the highest savings rate on the leaderboard."
     }
   ],
   "trend_evolution": [],
   "coverage": {
     "sources_configured": 93,
-    "source_keys_reporting": 52,
-    "signals_raw": 346,
-    "signals_accepted": 341,
-    "clusters_total": 191,
-    "clusters_synthesized": 99,
+    "source_keys_reporting": 62,
+    "signals_raw": 431,
+    "signals_accepted": 419,
+    "clusters_total": 256,
+    "clusters_synthesized": 112,
     "by_source": {
-      "algorithmic_bridge": 1,
       "ant_inclusion_ai": 1,
       "anthropic": 1,
-      "apple_podcasts_a16z_podcast": 1,
+      "apple_podcasts_a16z_podcast": 2,
+      "apple_podcasts_the_cognitive_revolution": 1,
       "ars_technica_ai": 1,
+      "arxiv": 20,
       "astral_codex_ten": 1,
       "brave_search_ai": 103,
-      "crunchbase_news": 1,
+      "crunchbase_news": 2,
       "deepmind": 1,
-      "eetimes": 2,
-      "exponential_view": 3,
-      "gary_marcus": 2,
-      "github": 10,
-      "github_awesome_llm": 4,
-      "github_claude_skills": 14,
-      "github_cursor_rules": 7,
-      "google": 2,
+      "eetimes": 6,
+      "exponential_view": 2,
+      "gary_marcus": 3,
+      "github": 9,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 5,
+      "github_claude_skills": 16,
+      "github_cursor_rules": 6,
+      "google": 4,
+      "google_blog_ai_rss": 1,
       "hacker_news_ai": 1,
-      "ieee_spectrum_ai": 2,
-      "infoq_ai_zh": 19,
-      "it": 3,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 3,
+      "index_ventures": 1,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 1,
+      "it": 4,
       "kr36_ai": 20,
-      "latent_space": 2,
+      "latent_space": 3,
       "lennys_newsletter": 2,
       "meta": 2,
       "mistral": 1,
-      "producthunt": 18,
+      "producthunt": 17,
+      "pytorch_blog": 1,
       "qbitai": 10,
-      "rundown_ai": 1,
-      "servethehome": 3,
+      "rundown_ai": 2,
+      "seed": 1,
+      "servethehome": 2,
       "simon_willison": 4,
-      "techcrunch_ai": 8,
+      "techcrunch_ai": 11,
+      "techcrunch_venture": 1,
       "the_decoder": 10,
-      "tldr_ai": 1,
+      "tldr_ai": 2,
       "unknown": 1,
-      "verge_ai": 4,
+      "verge_ai": 9,
       "wired_ai": 6,
       "x_amasad": 1,
-      "x_danshipper": 1,
       "x_elon_musk_elonmusk_xai": 1,
       "x_greg_brockman_gdb": 2,
       "x_levie": 1,
@@ -271,252 +238,218 @@
       "x_rauchg": 2,
       "x_sand_ai_sandai_hq": 1,
       "x_swyx": 3,
+      "x_thenanyu": 3,
       "x_thsottiaux": 1,
+      "x_trq212": 3,
       "x_waymo_waymo": 1,
       "x_zarazhangrui": 3,
-      "youtube_ai": 11,
-      "zhidx": 8,
+      "youtube_ai": 10,
+      "zhidx": 9,
       "zvi_mowshowitz": 3
     }
   },
   "provenance": {
     "pipeline_version": "tie-0.2.0",
     "config_hash": "1bf464ed79adf6c5",
-    "prompt_hash": "abd59b5608ef7275"
+    "prompt_hash": "c67faa0d8d779092"
   },
   "insights": [
     {
-      "text": "The ability to execute does not guarantee readiness for production. A model may refuse a compliant task, and a third-party platform may deny access. Handle the two failures separately.",
+      "text": "Measure correctness and usability separately. A correct voice answer can still keep users waiting too long, and an app that can be previewed may still be impossible to install.",
       "refs": [
         1,
-        2
-      ]
-    },
-    {
-      "text": "Short requirements belong in acceptance tests too. Giving only the goal without specifying which code to change is closer to how users actually assign tasks.",
-      "refs": [
         3
       ]
     },
     {
-      "text": "Open-source video generation does not guarantee low costs. MAGI-2 is open source, but teams choosing a model still need to measure what it costs to generate a usable video.",
+      "text": "The ability to grant permission is different from having control. Users need to be able to refuse device data collection and stop an agent while it is running.",
       "refs": []
     }
   ],
   "since_last": [
-    "Agents for long-running tasks add cross-session resumption and human approval. They did not make this edition's list.",
-    "3 days remain before Anthropic's vulnerability disclosure deadline",
-    "Senior SWE-bench: Claude Opus 4.8 + Mini-SWE-Agent 24.0% → Claude Fable 5 34.6 percent"
+    "Gemini adds cryptographic safety guardrails. It did not make the list this issue.",
+    "2 days remain until Anthropic's vulnerability disclosure deadline",
+    "Arena: GPT-6.3 Astra (Max) 1545.2 → GPT-6.3 Astra (Max) 1546.8"
   ],
   "countdowns": [
     {
       "title": "Anthropic vulnerability disclosure deadline",
       "kind": "Policy",
       "effective_date": "2027-01-01",
-      "days_left": 3,
-      "description": "The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source",
+      "days_left": 2,
+      "description": "The disclosure window for high-severity and critical vulnerabilities drops to 30 days for vulnerabilities reported on or after that date. Source",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
     },
     {
       "title": "China's national L3/L4 safety standard takes effect",
       "kind": "Policy",
       "effective_date": "2027-07-01",
-      "days_left": 184,
-      "description": "The mandatory national standard \"Intelligent and connected vehicles: Safety requirements for automated driving systems\" is scheduled to take effect on July 1, 2027. Affected automated driving products need to prepare for safety approval and compliance verification. Source",
+      "days_left": 183,
+      "description": "The mandatory national standard \"Intelligent and Connected Vehicles: Safety Requirements for Automated Driving Systems\" is set to take effect on July 1, 2027. Automated driving products covered by the standard need to prepare for safety approval and compliance verification. Source",
       "url": "https://www.ithome.com/0/985/665.htm"
     },
     {
       "title": "EU AI Act high-risk rules",
       "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 338,
+      "days_left": 337,
       "description": "The first clearly specified date when the high-risk rules apply. Source",
       "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "EU obligations for Annex III high-risk AI systems take effect",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 337,
+      "description": "Secondary compliance sources list this as the date when obligations for high-risk systems under Annex III of the EU AI Act apply. Official legal sources determine the exact scope. Source",
+      "url": "https://www.digisoter.com/ai-act"
     },
     {
       "title": "New deadline for EU high-risk AI obligations",
       "kind": "Policy",
       "effective_date": "2027-12-02",
-      "days_left": 338,
-      "description": "The obligations for standalone high-risk AI systems are described as applying from December 2, 2027. Source",
+      "days_left": 337,
+      "description": "December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source",
       "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
     }
   ],
   "leaderboard": [
     {
-      "benchmark": "Senior SWE-bench",
-      "from": "Claude Opus 4.8 + Mini-SWE-Agent 24.0%",
-      "to": "Claude Fable 5 34.6 percent",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
-    },
-    {
-      "benchmark": "LLM Arena",
-      "from": "GPT-6.3 Astra (Max) 1546.0",
-      "to": "GPT-6.3 Astra (Max) 1547.5",
+      "benchmark": "Arena",
+      "from": "GPT-6.3 Astra (Max) 1545.2",
+      "to": "GPT-6.3 Astra (Max) 1546.8",
       "url": "https://benchlm.ai/llm-leaderboard-history"
     }
   ],
   "sections": {
-    "pricing": [
-      {
-        "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
-        "note": "Adapt IoT frameworks for lightweight AI",
-        "source": "zhidx",
-        "why": "",
-        "url": "https://zhidx.com/p/624355.html"
-      },
-      {
-        "title": "中信证券：看好2027年上半年硅片板块主升行情",
-        "note": "Track when silicon wafer price increases take effect",
-        "source": "kr36_ai",
-        "why": "",
-        "url": "https://36kr.com/newsflashes/4132595415279364?f=rss"
-      },
-      {
-        "title": "Hy4.1-flash",
-        "note": "Assess inference costs for open-weight models",
-        "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "在平安夜，聊聊创业、增长和自由｜Page0 Table Vol.01",
-        "note": "Pick topics for startup growth retrospectives",
-        "source": "kr36_ai",
-        "why": "",
-        "url": "https://36kr.com/p/4131260652283399?f=rss"
-      },
-      {
-        "title": "梁圣送圣诞惊喜，DeepSeek API能图搜了！曝V5进入最后训练",
-        "note": "Compare same-price billing for image search APIs",
-        "source": "zhidx",
-        "why": "",
-        "url": "https://zhidx.com/p/624167.html"
-      }
-    ],
     "media": [
       {
-        "title": "AI Media in 2026: The Rise of AI Entertainment and…",
-        "note": "Generate AI short dramas and interactive entertainment",
+        "title": "The Future of Computing Is a Conversation — Kwindl…",
+        "note": "Generate conversational voice guidance for navigating a venue",
         "source": "latent_space",
         "why": "",
-        "url": "https://latent.space/p/ai-media-2026/"
+        "url": "https://latent.space/p/dailygram/"
       },
       {
-        "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
-        "note": "Generate video with synchronized audio",
-        "source": "X: Sand.ai",
+        "title": "Datasette video advent calendar retrospective",
+        "note": "Produce short feature demos for daily publication",
+        "source": "simon_willison",
         "why": "",
-        "url": "https://x.com/SandAI_HQ/status/2137579376325886436"
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
       },
       {
-        "title": "Brain-Like Computing Is Coming to Consumers in 202…",
-        "note": "Build low-power neuromorphic consumer devices",
-        "source": "ieee_spectrum_ai",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Ag…",
+        "note": "Recursively optimize code-driven video generation",
+        "source": "arxiv",
         "why": "",
-        "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+        "url": "https://arxiv.org/abs/2612.45391v1"
       },
       {
-        "title": "手搓“豆包手机”iPhone版！40B模型本地可跑",
-        "note": "Use voice commands to have AI operate an iPhone",
+        "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipeline…",
+        "note": "Evaluate quality across the full code-to-video process",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.45348v1"
+      },
+      {
+        "title": "齐俊元做中国版Skydive！实测嘴控电脑打王者，AI帮我谈恋爱",
+        "note": "Control computer tasks in real time by voice",
         "source": "zhidx",
         "why": "",
-        "url": "https://zhidx.com/p/624338.html"
+        "url": "https://zhidx.com/p/624565.html"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "Hacker steals code from two of Google's Gemini AI…",
+        "note": "Investigate how a credential vulnerability led to a model code leak",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
       },
       {
-        "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
-        "note": "Adapt IoT frameworks for lightweight AI",
-        "source": "zhidx",
+        "title": "Users could be liable for what AI agents do, even…",
+        "note": "Clarify where user responsibility ends when an agent goes out of control",
+        "source": "the_decoder",
         "why": "",
-        "url": "https://zhidx.com/p/624355.html"
+        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+      },
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "note": "Identify the risk of misuse of red-team skills",
+        "source": "github_claude_skills",
+        "why": "",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "title": "EvilBench:Benchmarking Autonomous Red-Team Agents…",
+        "note": "Assess how much damage attack agents could do to a business",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.45258"
+      },
+      {
+        "title": "Code2Pref: Visual Code as an Interface for Constru…",
+        "note": "Watch for alignment bias introduced by synthetic preference data",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.45136"
       }
     ],
     "tools": [
       {
-        "title": "OthmanAdi/planning-with-files",
-        "note": "Resume coding plans with Markdown",
-        "source": "github_claude_skills",
-        "why": "Popular GitHub repository under topic:claude-skills (28,854 ⭐). Matches your interests: \"agent / agents / claude\". View",
-        "url": "https://github.com/OthmanAdi/planning-with-files"
-      },
-      {
-        "title": "paperclipai/paperclip",
-        "note": "Manage workplace AI agents in one place",
-        "source": "github_claude_skills",
-        "why": "Popular GitHub repository under topic:claude-skills (125,031 ⭐). Matches your interests: \"agent / agents\". View",
-        "url": "https://github.com/paperclipai/paperclip"
-      },
-      {
-        "title": "bubu-brain-com/skills",
-        "note": "Browse and apply for agent skill packs",
+        "title": "danielvm-git/bigpowers",
+        "note": "Use engineering methods to set limits on autonomous development agents",
         "source": "github_cursor_rules",
-        "why": "Growing GitHub repository under topic:cursor-rules (355 ⭐). Worth a look early. Matches your interests: \"agent / mcp / skill\". View",
-        "url": "https://github.com/bubu-brain-com/skills"
+        "why": "GitHub topic:cursor-rules is growing (300 ⭐) and worth a look now. Matches your interests: \"agent / skill / skills\" · View",
+        "url": "https://github.com/danielvm-git/bigpowers"
       },
       {
-        "title": "Conjuro",
-        "note": "Turn commitments into tasks and add them to invoices",
-        "source": "producthunt_ai",
-        "why": "Product Hunt AI pick. 174 votes and 46 comments. Matches your interests: \"claude / code / ide\". View",
-        "url": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      },
-      {
-        "title": "World Model for Agentic Commerce",
-        "note": "Simulate agent shopping and checkout before launch",
-        "source": "producthunt_ai",
-        "why": "Product Hunt AI pick. 169 votes and 24 comments. Matches your interests: \"agent / agents / ide\". View",
-        "url": "https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
-      }
-    ],
-    "frameworks": [
-      {
-        "title": "bubu-brain-com/skills",
-        "note": "Browse and apply for agent skill packs",
+        "title": "Moreiramarilyn/cursor-rules",
+        "note": "Set lasting project rules for Cursor agents",
         "source": "github_cursor_rules",
-        "why": "",
-        "url": "https://github.com/bubu-brain-com/skills"
+        "why": "GitHub topic:cursor-rules is popular (509 ⭐). Matches your interests: \"agent / agents / code\" · View",
+        "url": "https://github.com/Moreiramarilyn/cursor-rules"
       },
       {
-        "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
-        "note": "Adapt IoT frameworks for lightweight AI",
-        "source": "zhidx",
-        "why": "",
-        "url": "https://zhidx.com/p/624355.html"
+        "title": "mvanhorn/last30days-skill",
+        "note": "Track how topics have developed across social media over the past 30 days",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills is a standout repository (88,753 ⭐). Matches your interests: \"agent / skill / youtube\" · View",
+        "url": "https://github.com/mvanhorn/last30days-skill"
       },
       {
-        "title": "Conjuro",
-        "note": "Turn commitments into tasks and add them to invoices",
+        "title": "NVIDIA Open Computer Agent (NOCA)",
+        "note": "Run desktop automation in an isolated environment",
         "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI pick · 138 votes · 4 comments. Matches your interests: \"agent / agents / automation\" · View",
+        "url": "https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       },
       {
-        "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-        "note": "Limit the sensitive records MCP returns by default",
-        "source": "infoq_ai_zh",
-        "why": "",
-        "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article"
-      },
-      {
-        "title": "Reverse API Engineer",
-        "note": "Generate typed clients from website traffic",
+        "title": "Perplexity Guardian 1 Decider",
+        "note": "Detect security threats quickly with yes-or-no checks",
         "source": "producthunt_ai",
-        "why": "",
-        "url": "https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+        "why": "Product Hunt AI pick · 115 votes · 1 comment. Matches your interests: \"agent / ide / model\" · View",
+        "url": "https://www.producthunt.com/products/perplexity-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
       }
     ]
   },
   "sections_missing": [
-    "incidents"
+    "pricing",
+    "frameworks"
   ],
   "source_flags": [
-    "evidence_rewritten:GLOBAL_2-15f7b4a2f6e8be12",
-    "evidence_rewritten:GLOBAL_2-f92573cad68421bc",
-    "evidence_rewritten:GLOBAL_2-d0ebced876f6f2f4",
-    "evidence_rewritten:US_20261-97ba77b59cef4f72",
-    "critic_missed:cluster-7259a44671902e21",
-    "critic_missed:cluster-f0b70439922d7329",
-    "risk:regulatory_political:US_20261-97ba77b59cef4f72"
+    "batch_outage_suspected:5",
+    "dead_source:amazon_science",
+    "dead_source:huggingface_blog",
+    "dead_source:meta_newsroom",
+    "dead_source:openai_blog",
+    "dead_source:stratechery",
+    "evidence_rewritten:GLOBAL_2-1c4d2ea6bd82a968",
+    "evidence_rewritten:GLOBAL_2-68e107c12602d2d4",
+    "evidence_rewritten:GLOBAL_2-4b7be0e164b0e72c",
+    "evidence_rewritten:GLOBAL_2-e3516d69b870a4bb",
+    "critic_missed:cluster-a3624b8c2c6213a8"
   ],
   "caveats": [],
   "license": "MIT",
@@ -525,6 +458,6 @@
     "url": "https://aaronzhang.ai"
   },
   "style_flags": [
-    "trend 3.evidence.claim: AI vocabulary 'harness'"
+    "section row 1.note: AI vocabulary 'navigating'"
   ]
 }

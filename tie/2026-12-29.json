@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-29",
+  "executed_at": "2026-12-30T01:00:20.383964Z",
+  "run_id": "2026-12-27-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-27T12:00:20.383932+11:00",
+    "to": "2026-12-30T12:00:20.383932+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2026-12-30T12:00:20.383932+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "edb612b5c6dbb6a9",
+      "run_trend_id": "GLOBAL_20261228_AUDIO_VIDEO_AND_VOICE_DUPLEX_DIALOGUE_LATENCY",
+      "name": "More open-source full-duplex speech models appear as evaluations start measuring wait time",
+      "category": "audio_video_and_voice",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "OMNIVIA and LLaDA3.0-Live disclosed open-source full-duplex approaches. A separate evaluation of questions asked in meetings looks at how long the system stays silent before giving a correct answer.",
+      "attention_driver": "A long silence can interrupt a real-time conversation even when the answer is correct.",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/papers/2612.45296",
+          "quote": "open-source Russian omni-modal system for real-time full-duplex dialogue",
+          "claim": "The OMNIVIA technical report describes an open-source system for real-time full-duplex conversation in Russian.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://huggingface.co/papers/2612.44721",
+          "quote": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model",
+          "claim": "The LLaDA3.0-Live paper describes another open-source full-duplex speech-to-speech model.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://latent.space/p/dailygram",
+          "quote": "It finds the right session and gives you the right room number. How long did you spend listening to dead air?",
+          "claim": "Latent Space uses an example of a question asked in a meeting to show why speech evaluations need to measure more than answer accuracy.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-28T00:00:00Z",
+      "last_signal_update": "2026-12-29T21:57:06Z",
+      "so_what": "When choosing a real-time speech system, set separate thresholds for task success and user wait time. Verify both with recordings of real interactions rather than relying on model demos alone."
+    },
+    {
+      "canonical_id": "bc37a3908b649d7f",
+      "run_trend_id": "GLOBAL_20261228_SAFETY_AND_GOVERNANCE_CLAUDE_DESKTOP_TELEMETRY",
+      "name": "Claude Desktop removes an undisclosed device verification module",
+      "category": "safety_and_governance",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Media outlets reported that Claude Desktop removed an undisclosed device verification module. Anthropic is reportedly deleting the data it collected.",
+      "attention_driver": "After users found the module, the device data collection drew attention from media outlets and creators.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+          "quote": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected.",
+          "claim": "The Decoder reported on the backlash over the module and the steps Anthropic took to delete the data.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic removes Claude feature that silently scanned your devices",
+          "claim": "The Verge separately reported that Anthropic had removed the device scanning feature.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://youtube.com/watch?v=X0w_iz7OM_o",
+          "quote": "What Anthropic Hid Inside Claude Desktop",
+          "claim": "The video's title shows that creators have started discussing the incident.",
+          "source_tier": "attention",
+          "used_for": "creator_relevance"
+        }
+      ],
+      "first_detected": "2026-12-28T15:38:17Z",
+      "last_signal_update": "2026-12-29T16:13:51Z",
+      "so_what": "Require data collection disclosures and verification of data deletion before launching client-side experiments. When assessing fraud prevention benefits, also check whether core features still work for users who decline data collection."
+    },
+    {
+      "canonical_id": "79d82c5438673732",
+      "run_trend_id": "GLOBAL_20261228_DEVELOPER_EXPERIENCE_CODEX_CLOUD_APP_PREVIEWS",
+      "name": "Codex Cloud supports browser previews of iPhone and iPad apps",
+      "category": "developer_experience",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Codex Cloud reportedly lets users interact with previews of iPhone and iPad apps in a browser without setting up Xcode. Installing an app on a physical device still requires a Mac with Xcode.",
+      "attention_driver": "Users without a local development environment can try out prototypes.",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+          "quote": "Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
+          "claim": "The Decoder reported that certain plans support interactive previews without requiring Xcode setup.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+          "quote": "you'll still need a Mac with Xcode to install",
+          "claim": "The Decoder noted that installation still requires a Mac with Xcode.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://qbitai.com/2026/12/520014.html",
+          "quote": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+          "claim": "QbitAI also reported on how users can access Codex Cloud from an iPhone to develop apps.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-28T19:41:18Z",
+      "last_signal_update": "2026-12-29T09:35:14Z",
+      "so_what": "Add interactive previews to generated output so users can check core workflows before setting up their environment. Measure the benefit by how long it takes until users can first try the app. Do not count a successful preview as a successful delivery."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "3dde9b37443bca91",
+      "run_trend_id": "GLOBAL_20261228_INFERENCE_ECONOMICS_ADAPTIVE_MODEL_ROUTING",
+      "name": "Model routing research tests when to call a stronger model for each request",
+      "category": "inference_economics",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "rising",
+      "momentum": "stable",
+      "impact_level": "low",
+      "opportunity_level": "medium",
+      "confidence_level": "low",
+      "summary": "JiuwenRouter reported cost savings in its evaluation. Another study uses a router to decide for each request whether to call a larger model.",
+      "attention_driver": "Teams can compare the cost of routing each request with the cost of always using a stronger model, using the same quality threshold.",
+      "evidence": [
+        {
+          "url": "https://qbitai.com/2026/12/519915.html",
+          "quote": "成本节省率最高达66.5%",
+          "claim": "QbitAI reported the highest savings rate JiuwenRouter achieved under the test conditions. That rate cannot be extrapolated to average savings in production.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.45373v1",
+          "quote": "As the queries stream in, a router decides whether the teacher model is needed for each query.",
+          "claim": "The preprint proposes deciding for each request whether to call a larger teacher model.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-28T07:02:16Z",
+      "last_signal_update": "2026-12-29T05:00:00Z",
+      "so_what": "Start by replaying real requests to test routing. Compare the total cost per result that meets the quality threshold and the failure rate on difficult requests. Do not budget based on the highest savings rate on the leaderboard."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 62,
+    "signals_raw": 431,
+    "signals_accepted": 419,
+    "clusters_total": 256,
+    "clusters_synthesized": 112,
+    "by_source": {
+      "ant_inclusion_ai": 1,
+      "anthropic": 1,
+      "apple_podcasts_a16z_podcast": 2,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "ars_technica_ai": 1,
+      "arxiv": 20,
+      "astral_codex_ten": 1,
+      "brave_search_ai": 103,
+      "crunchbase_news": 2,
+      "deepmind": 1,
+      "eetimes": 6,
+      "exponential_view": 2,
+      "gary_marcus": 3,
+      "github": 9,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 5,
+      "github_claude_skills": 16,
+      "github_cursor_rules": 6,
+      "google": 4,
+      "google_blog_ai_rss": 1,
+      "hacker_news_ai": 1,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 3,
+      "index_ventures": 1,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 1,
+      "it": 4,
+      "kr36_ai": 20,
+      "latent_space": 3,
+      "lennys_newsletter": 2,
+      "meta": 2,
+      "mistral": 1,
+      "producthunt": 17,
+      "pytorch_blog": 1,
+      "qbitai": 10,
+      "rundown_ai": 2,
+      "seed": 1,
+      "servethehome": 2,
+      "simon_willison": 4,
+      "techcrunch_ai": 11,
+      "techcrunch_venture": 1,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "unknown": 1,
+      "verge_ai": 9,
+      "wired_ai": 6,
+      "x_amasad": 1,
+      "x_elon_musk_elonmusk_xai": 1,
+      "x_greg_brockman_gdb": 2,
+      "x_levie": 1,
+      "x_petergyang": 3,
+      "x_rauchg": 2,
+      "x_sand_ai_sandai_hq": 1,
+      "x_swyx": 3,
+      "x_thenanyu": 3,
+      "x_thsottiaux": 1,
+      "x_trq212": 3,
+      "x_waymo_waymo": 1,
+      "x_zarazhangrui": 3,
+      "youtube_ai": 10,
+      "zhidx": 9,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "1bf464ed79adf6c5",
+    "prompt_hash": "c67faa0d8d779092"
+  },
+  "insights": [
+    {
+      "text": "Measure correctness and usability separately. A correct voice answer can still keep users waiting too long, and an app that can be previewed may still be impossible to install.",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "text": "The ability to grant permission is different from having control. Users need to be able to refuse device data collection and stop an agent while it is running.",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "Gemini adds cryptographic safety guardrails. It did not make the list this issue.",
+    "2 days remain until Anthropic's vulnerability disclosure deadline",
+    "Arena: GPT-6.3 Astra (Max) 1545.2 → GPT-6.3 Astra (Max) 1546.8"
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": 2,
+      "description": "The disclosure window for high-severity and critical vulnerabilities drops to 30 days for vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "China's national L3/L4 safety standard takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 183,
+      "description": "The mandatory national standard \"Intelligent and Connected Vehicles: Safety Requirements for Automated Driving Systems\" is set to take effect on July 1, 2027. Automated driving products covered by the standard need to prepare for safety approval and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 337,
+      "description": "The first clearly specified date when the high-risk rules apply. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "EU obligations for Annex III high-risk AI systems take effect",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 337,
+      "description": "Secondary compliance sources list this as the date when obligations for high-risk systems under Annex III of the EU AI Act apply. Official legal sources determine the exact scope. Source",
+      "url": "https://www.digisoter.com/ai-act"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 337,
+      "description": "December 2, 2027 is given as the date when the relevant obligations for standalone high-risk AI systems apply. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [
+    {
+      "benchmark": "Arena",
+      "from": "GPT-6.3 Astra (Max) 1545.2",
+      "to": "GPT-6.3 Astra (Max) 1546.8",
+      "url": "https://benchlm.ai/llm-leaderboard-history"
+    }
+  ],
+  "sections": {
+    "media": [
+      {
+        "title": "The Future of Computing Is a Conversation — Kwindl…",
+        "note": "Generate conversational voice guidance for navigating a venue",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/dailygram/"
+      },
+      {
+        "title": "Datasette video advent calendar retrospective",
+        "note": "Produce short feature demos for daily publication",
+        "source": "simon_willison",
+        "why": "",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      },
+      {
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Ag…",
+        "note": "Recursively optimize code-driven video generation",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.45391v1"
+      },
+      {
+        "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipeline…",
+        "note": "Evaluate quality across the full code-to-video process",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.45348v1"
+      },
+      {
+        "title": "齐俊元做中国版Skydive！实测嘴控电脑打王者，AI帮我谈恋爱",
+        "note": "Control computer tasks in real time by voice",
+        "source": "zhidx",
+        "why": "",
+        "url": "https://zhidx.com/p/624565.html"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "Hacker steals code from two of Google's Gemini AI…",
+        "note": "Investigate how a credential vulnerability led to a model code leak",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+      },
+      {
+        "title": "Users could be liable for what AI agents do, even…",
+        "note": "Clarify where user responsibility ends when an agent goes out of control",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+      },
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "note": "Identify the risk of misuse of red-team skills",
+        "source": "github_claude_skills",
+        "why": "",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "title": "EvilBench:Benchmarking Autonomous Red-Team Agents…",
+        "note": "Assess how much damage attack agents could do to a business",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.45258"
+      },
+      {
+        "title": "Code2Pref: Visual Code as an Interface for Constru…",
+        "note": "Watch for alignment bias introduced by synthetic preference data",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.45136"
+      }
+    ],
+    "tools": [
+      {
+        "title": "danielvm-git/bigpowers",
+        "note": "Use engineering methods to set limits on autonomous development agents",
+        "source": "github_cursor_rules",
+        "why": "GitHub topic:cursor-rules is growing (300 ⭐) and worth a look now. Matches your interests: \"agent / skill / skills\" · View",
+        "url": "https://github.com/danielvm-git/bigpowers"
+      },
+      {
+        "title": "Moreiramarilyn/cursor-rules",
+        "note": "Set lasting project rules for Cursor agents",
+        "source": "github_cursor_rules",
+        "why": "GitHub topic:cursor-rules is popular (509 ⭐). Matches your interests: \"agent / agents / code\" · View",
+        "url": "https://github.com/Moreiramarilyn/cursor-rules"
+      },
+      {
+        "title": "mvanhorn/last30days-skill",
+        "note": "Track how topics have developed across social media over the past 30 days",
+        "source": "github_claude_skills",
+        "why": "GitHub topic:claude-skills is a standout repository (88,753 ⭐). Matches your interests: \"agent / skill / youtube\" · View",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "title": "NVIDIA Open Computer Agent (NOCA)",
+        "note": "Run desktop automation in an isolated environment",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI pick · 138 votes · 4 comments. Matches your interests: \"agent / agents / automation\" · View",
+        "url": "https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Perplexity Guardian 1 Decider",
+        "note": "Detect security threats quickly with yes-or-no checks",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI pick · 115 votes · 1 comment. Matches your interests: \"agent / ide / model\" · View",
+        "url": "https://www.producthunt.com/products/perplexity-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ]
+  },
+  "sections_missing": [
+    "pricing",
+    "frameworks"
+  ],
+  "source_flags": [
+    "batch_outage_suspected:5",
+    "dead_source:amazon_science",
+    "dead_source:huggingface_blog",
+    "dead_source:meta_newsroom",
+    "dead_source:openai_blog",
+    "dead_source:stratechery",
+    "evidence_rewritten:GLOBAL_2-1c4d2ea6bd82a968",
+    "evidence_rewritten:GLOBAL_2-68e107c12602d2d4",
+    "evidence_rewritten:GLOBAL_2-4b7be0e164b0e72c",
+    "evidence_rewritten:GLOBAL_2-e3516d69b870a4bb",
+    "critic_missed:cluster-a3624b8c2c6213a8"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": [
+    "section row 1.note: AI vocabulary 'navigating'"
+  ]
+}
