@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Wed, 30 Dec 2026 17:00:14 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:00:17 -0800</lastBuildDate>
+    <item>
+      <title>Grok 5 beta enters consideration for engineering tasks</title>
+      <link>https://aaronzhang.ai/tie/2026-12-31</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 17:00:17 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Overall scores can hide regressions on individual tasks. Before switching models, compare key tasks one by one. Do not substitute an overall leaderboard score for release criteria.&lt;/li&gt;&lt;li&gt;Starting to speak quickly does not mean stopping quickly. Once a voice assistant can listen and speak at the same time, measure separately how long it takes to stop playback after the user interrupts.&lt;/li&gt;&lt;li&gt;Tool integration and authorization to act should be separate. MCP and framework integrations can be verified separately. A working tool connection is not enough to approve automatic execution.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Google and Mistral security incidents show differences in how AI vendors respond</title>
       <link>https://aaronzhang.ai/tie/2026-12-30</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 17:00:22 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Agent delivery is stuck at the control plane: as execution capability improves, permission boundaries and review queues become default product workflows&lt;/li&gt;&lt;li&gt;Model procurement will include financial constraints: after frontier labs list, supply stability and per-task cost need to enter product selection&lt;/li&gt;&lt;li&gt;More cost-routing signals: 5 pricing and cost signals this period indicate that products need to continuously calibrate model invocation strategies&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Gemini 4 Neon launches and enters multiple channels</title>
-      <link>https://aaronzhang.ai/tie/2026-11-18</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 17:00:16 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Model routing becomes a necessity: new models are launching in quick succession and entering multi-channel distribution, so default models should switch based on real tasks&lt;/li&gt;&lt;li&gt;Independent evaluation becomes a delivery requirement: agents connected to tools or sensitive data need reviewable execution records&lt;/li&gt;&lt;li&gt;Per-task costs will continue to fluctuate: 5 pricing and cost signals suggest that high-frequency agent features must be calculated by task&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

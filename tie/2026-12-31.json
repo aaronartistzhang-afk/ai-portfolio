@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-31",
+  "executed_at": "2027-01-01T01:00:17.211473Z",
+  "run_id": "2026-12-29-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-29T12:00:17.211434+11:00",
+    "to": "2027-01-01T12:00:17.211434+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2027-01-01T12:00:17.211434+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "0b2d411e81db81d5",
+      "run_trend_id": "GLOBAL_20261231_MODEL_RELEASES_GROK_5_BETA",
+      "name": "Grok 5 beta enters consideration for engineering tasks",
+      "category": "model_releases",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "high",
+      "summary": "The Grok 5 beta focuses on engineering and coding. Artificial Analysis gives it a score of 60, but the overall score cannot verify the vendor's claim that it leads on internal engineering tasks.",
+      "attention_driver": "The vendor's engineering benchmarks and the third-party overall evaluation offer two different bases for comparison.",
+      "evidence": [
+        {
+          "url": "https://spacexsi.com/news/grok-5",
+          "quote": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+          "claim": "The release materials confirm that Grok 5 launched in beta and is aimed in part at engineering and coding.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+          "quote": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+          "claim": "Artificial Analysis reports an overall index score of 60 for Grok 5 and does not claim it holds the top spot outright.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+          "quote": "just announced Grok 5",
+          "claim": "Simon Willison independently reported on the Grok 5 release.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-31T00:00:00Z",
+      "last_signal_update": "2026-12-31T23:33:36Z",
+      "so_what": "If you are choosing a model for engineering, blind-test Grok 5 and your current option on the same set of tasks. Record the first-pass rate and the cost of rework. Do not switch the default model based on the overall score."
+    },
+    {
+      "canonical_id": "614af4ee7141de88",
+      "run_trend_id": "GLOBAL_20261228_AUDIO_VIDEO_AND_VOICE_DUPLEX_DIALOGUE_LATENCY",
+      "name": "Full-duplex voice assistants are now available to try locally",
+      "category": "audio_video_and_voice",
+      "primary_region": "全球",
+      "secondary_regions": [
+        "中国"
+      ],
+      "lifecycle_stage": "rising",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "high",
+      "confidence_level": "high",
+      "summary": "Ant's inclusionAI offers LLaDA3.0-Live weights that can run locally. ModelBest released MiniCPM-o 5.5 and a desktop assistant. The available materials do not provide a latency comparison under the same conditions.",
+      "attention_driver": "Users can interrupt the assistant while it is speaking without waiting for it to finish.",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+          "quote": "支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复",
+          "claim": "InclusionAI offers real-time voice weights that can run locally and says the model can respond to interruptions during playback.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://zhidx.com/p/624896.html",
+          "quote": "该模型支持 边听边说 ，能够在输出语音的同时持续接收用户输入",
+          "claim": "Zhidx reported that LLaDA3.0-Live can send and receive audio simultaneously, but the excerpt does not provide independent latency tests.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+          "quote": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+          "claim": "ModelBest released another full-duplex multimodal model.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://producthunt.com/products/minicpm-4-0",
+          "quote": "Talk to your AI agent while it works. CPM-o Desktop is an open-source AI assistant that pairs MiniCPM-o 5.5",
+          "claim": "CPM-o Desktop brings MiniCPM-o 5.5 into a desktop interface that lets users talk with the assistant while they work.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-29T12:06:33Z",
+      "last_signal_update": "2026-12-30T08:43:41Z",
+      "so_what": "Compare local and cloud options on the same set of tasks. Focus on how long the assistant takes to stop playback after the user interrupts and how long it takes to resume the task. A fast first packet does not mean the whole conversation runs smoothly."
+    },
+    {
+      "canonical_id": "09ca9ab4ef5a9a1b",
+      "run_trend_id": "GLOBAL_20261229_ENTERPRISE_DEPLOYMENT_ASSISTANT_TASK_HANDOFF",
+      "name": "Claude puts chat and task delegation in one interface",
+      "category": "enterprise_deployment",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "recurring",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Anthropic staff say Chat and Cowork are combined in one conversation, where Claude can choose tools based on the goal. The product page also lists task delegation as a selling point.",
+      "attention_driver": "Users can start by describing the result they want and leave it to the assistant to decide how to get there.",
+      "evidence": [
+        {
+          "url": "https://x.com/adocomplete/status/2138726896280191485",
+          "quote": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+          "claim": "An update from Anthropic staff says chat and task execution are combined in one conversation, with tools selected based on the goal.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://claude.com/product/overview",
+          "quote": "Hand off tasks, turn ideas into decks, spreadsheets and",
+          "claim": "The Claude product page lists delegating tasks and producing work deliverables as uses for the product.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "quote": "Claude’s office suite is a logical step toward workplace slopification",
+          "claim": "The Verge commented on Claude's features for producing office work, but did not verify how widely the unified conversation was available.",
+          "source_tier": "attention",
+          "used_for": "sentiment"
+        }
+      ],
+      "first_detected": "2026-12-29T13:00:00Z",
+      "last_signal_update": "2026-12-31T20:00:02Z",
+      "so_what": "A prototype can use a single chat interface, but it should clearly distinguish suggestions from actions the assistant takes. Check the task completion rate and when the assistant needs user confirmation."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "995ea7c4475850b9",
+      "run_trend_id": "CN_20261229_HARDWARE_AND_INFRA_MIXED_ACCELERATOR_STACKS",
+      "name": "Reports surface of DeepSeek training on mixed chips",
+      "category": "hardware_and_infra",
+      "primary_region": "中国",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Reports say DeepSeek V4.1 Flash was trained on a mix of Huawei and NVIDIA chips. Moore Threads has separate data on running DeepSeek, but the two cannot be compared directly.",
+      "attention_driver": "Huawei and NVIDIA appear in reports about the training of the same model, but the actual cost is still unclear.",
+      "evidence": [
+        {
+          "url": "https://ithome.com/1/049/101.htm",
+          "quote": "其中 DeepSeek 的 V4.1 Flash 训练环节同时使用英伟达和华为芯片",
+          "claim": "ITHome relayed a Nikkei report that DeepSeek V4.1 Flash was trained on hardware from two chip suppliers.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://newagebd.net/post/telecom/329522/deepseek-trains-ai-model-using-huawei-nvidia-chips",
+          "quote": "New Age | DeepSeek trains AI model using Huawei, Nvidia chips",
+          "claim": "New Age also reported on the mixed-chip training, but overlapping coverage does not amount to independent replication.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+          "quote": "摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s",
+          "claim": "InfoQ reported DeepSeek throughput figures on a different chip, but the headline did not give enough detail on test conditions for a direct comparison.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-29T06:59:24.183000Z",
+      "last_signal_update": "2026-12-31T17:38:02Z",
+      "so_what": "Reports of training on mixed chips do not mean inference can move between chips without disruption. When evaluating alternative hardware, use the same model and workload to compare cost per successful request and tail latency."
+    },
+    {
+      "canonical_id": "0ce536cccb62bc72",
+      "run_trend_id": "GLOBAL_20261229_EVALUATION_FRAMEWORKS_AGENT_TASK_LEVEL_RETESTS",
+      "name": "Agent evaluations start checking whether changes work task by task",
+      "category": "evaluation_frameworks",
+      "primary_region": "全球",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "EviMap retests changes to agent runtime configurations. A separate SWE-bench Verified analysis matched two results with the same score task by task.",
+      "attention_driver": "The overall score does not show which tasks improved or whether the changes actually worked.",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/papers/2612.48915",
+          "quote": "When an agent solves a task after an edit to its harness, would it have succeeded anyway?",
+          "claim": "EviMap looks at whether retesting can distinguish the effects of changes to agent runtime configurations from chance successes.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://llmrumors.com/news/swe-bench-gpt-52-glm-5-same-score-different-fixes",
+          "quote": "We matched 500 archived SWE-bench Verified results by issue ID. <strong>Both runs scored 72.8%</strong>.",
+          "claim": "The analysis matched 500 historical results task by task. Both runs had an overall score of 72.8%.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-29T16:39:36Z",
+      "last_signal_update": "2026-12-30T00:00:00Z",
+      "so_what": "When switching models or changing runtime configurations, keep a per-task baseline and rerun tasks whose outcomes flipped. Before release, check for regressions on key tasks rather than relying on the average pass rate alone."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 69,
+    "signals_raw": 460,
+    "signals_accepted": 444,
+    "clusters_total": 264,
+    "clusters_synthesized": 124,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "ant_inclusion_ai": 2,
+      "anthropic": 1,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_latent_space": 1,
+      "apple_podcasts_lex_fridman_podcast": 1,
+      "apple_podcasts_the_cognitive_revolution": 2,
+      "arxiv": 20,
+      "astral_codex_ten": 1,
+      "brave_search_ai": 104,
+      "crunchbase_news": 2,
+      "eetimes": 9,
+      "exponential_view": 1,
+      "fireworks_ai": 1,
+      "gary_marcus": 3,
+      "github": 10,
+      "github_awesome_claude": 1,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 13,
+      "github_cursor_rules": 5,
+      "google": 3,
+      "hn": 17,
+      "huggingface_blog": 1,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 4,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "interconnects_lambert": 1,
+      "it": 2,
+      "kr36_ai": 20,
+      "latent_space": 6,
+      "meta": 1,
+      "minicpm": 1,
+      "mistral": 1,
+      "pragmatic_engineer": 1,
+      "producthunt": 20,
+      "pytorch_blog": 2,
+      "qbitai": 10,
+      "qwen": 1,
+      "redwood_research_blog_rss": 1,
+      "rundown_ai": 3,
+      "servethehome": 3,
+      "simon_willison": 6,
+      "techcrunch_ai": 8,
+      "techcrunch_venture": 1,
+      "the_decoder": 10,
+      "tldr_ai": 2,
+      "unknown": 1,
+      "verge_ai": 9,
+      "wired_ai": 5,
+      "x_ado_kukic_anthropic_claude_code_adocomplete": 1,
+      "x_amasad": 1,
+      "x_artificial_analysis_artificialanlys": 1,
+      "x_danshipper": 1,
+      "x_levie": 1,
+      "x_mattturck": 1,
+      "x_nikunj": 1,
+      "x_petergyang": 3,
+      "x_qwen_alibaba_qwen": 2,
+      "x_rauchg": 3,
+      "x_realmadhuguru": 1,
+      "x_swyx": 3,
+      "x_thsottiaux": 1,
+      "x_zarazhangrui": 3,
+      "xai": 1,
+      "youtube_ai": 6,
+      "zhidx": 11,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "1bf464ed79adf6c5",
+    "prompt_hash": "869f5268b7d0d21e"
+  },
+  "insights": [
+    {
+      "text": "Overall scores can hide regressions on individual tasks. Before switching models, compare key tasks one by one. Do not substitute an overall leaderboard score for release criteria.",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "text": "Starting to speak quickly does not mean stopping quickly. Once a voice assistant can listen and speak at the same time, measure separately how long it takes to stop playback after the user interrupts.",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "text": "Tool integration and authorization to act should be separate. MCP and framework integrations can be verified separately. A working tool connection is not enough to approve automatic execution.",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "The Google and Mistral security incidents from the last issue are not among this issue's main stories.",
+    "Editable world models are not among this issue's main stories.",
+    "There are 0 days left until the Anthropic vulnerability disclosure deadline."
+  ],
+  "countdowns": [
+    {
+      "title": "Anthropic vulnerability disclosure deadline",
+      "kind": "Policy",
+      "effective_date": "2027-01-01",
+      "days_left": null,
+      "description": "The disclosure window for high-severity and critical vulnerabilities is shortened to 30 days. This applies to vulnerabilities reported on or after that date. Source",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+    },
+    {
+      "title": "China's L3/L4 national safety standard takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 181,
+      "description": "The mandatory national standard \"Intelligent and Connected Vehicles: Safety Requirements for Automated Driving Systems\" is proposed to take effect on July 1, 2027. The automated driving products it covers need to prepare for safety approval and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act high-risk rules",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 335,
+      "description": "The first clear date when the high-risk rules apply. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "First EU rules for high-risk AI take effect",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 335,
+      "description": "DigiSôter links this date to high-risk systems under Annex III. Check the official legal text before setting a schedule. Source",
+      "url": "https://www.digisoter.com/ai-act"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 335,
+      "description": "The relevant obligations for standalone high-risk AI systems are described as applying from December 2, 2027. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [],
+  "sections": {
+    "pricing": [
+      {
+        "title": "Two-week free access is here! WorkBuddy simultaneo…",
+        "note": "Try the new model free for a limited time",
+        "source": "Aibase",
+        "why": "",
+        "url": "https://news.aibase.com/news/43209"
+      },
+      {
+        "title": "盒马成了这届年轻人的「仪式感供应商」",
+        "note": "Watch how retail shoppers spend on a sense of occasion",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4135772565415688?f=rss"
+      },
+      {
+        "title": "200元/盒的国产流感新药，比想象中降价更快",
+        "note": "Track price cuts for domestically produced flu medicines",
+        "source": "kr36_ai",
+        "why": "",
+        "url": "https://36kr.com/p/4134576327943681?f=rss"
+      },
+      {
+        "title": "AI will get cheaper to use, and pricier to build,…",
+        "note": "Assess falling AI usage costs",
+        "source": "techcrunch_ai",
+        "why": "",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      },
+      {
+        "title": "Models - DeepSeek AI Guide",
+        "note": "Check current DeepSeek API pricing",
+        "source": "Deepseekai",
+        "why": "",
+        "url": "https://deepseekai.guide/models/page/2/"
+      }
+    ],
+    "media": [
+      {
+        "title": "Grok 5 and River-1-Base",
+        "note": "Test the new model's generation capabilities",
+        "source": "simon_willison",
+        "why": "",
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      },
+      {
+        "title": "[AINews] Alibaba ships the #3 Image model (and the…",
+        "note": "Generate high-quality images and speech",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+      },
+      {
+        "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听…",
+        "note": "Run real-time voice conversations locally",
+        "source": "蚂蚁 inclusionAI: HuggingFace 新模型",
+        "why": "",
+        "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF"
+      },
+      {
+        "title": "Unsloth Creative Studio",
+        "note": "Generate images, video and audio locally",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "I want to say that we’re sorry.  The amount of stu…",
+        "note": "Try native audio and video understanding",
+        "source": "@thsottiaux",
+        "why": "",
+        "url": "https://x.com/thsottiaux/status/2138488687654748540"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "Optimizing Differentially Private Inference for He…",
+        "note": "Heterogeneous privacy-preserving inference has efficiency limits",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.49124v1"
+      },
+      {
+        "title": "Learning When to Forget at Long Contexts",
+        "note": "Information far back in a long context is forgotten",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.49109v1"
+      },
+      {
+        "title": "Asking or Confirming? How People and Simulated Use…",
+        "note": "Watch for clarifying questions that steer choices",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.49042"
+      },
+      {
+        "title": "SLTC: A Provenance-Labelled Corpus of Sri Lankan T…",
+        "note": "Identify bias in Tamil corpora",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.48813"
+      },
+      {
+        "title": "Google’s Gemini AI code breach is being investigat…",
+        "note": "Investigate the Gemini code leak",
+        "source": "verge_ai",
+        "why": "",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      }
+    ],
+    "tools": [
+      {
+        "title": "VoltAgent/claude-code-skills",
+        "note": "Reuse a thousand coding agent skills",
+        "source": "github_claude_skills",
+        "why": "Popular repository under GitHub topic:claude-skills (38,749 ⭐). Matches your interests: agent / claude / code. View",
+        "url": "https://github.com/VoltAgent/claude-code-skills"
+      },
+      {
+        "title": "alirezarezvani/claude-skills",
+        "note": "Install agent plugins for multiple use cases",
+        "source": "github_claude_skills",
+        "why": "Popular repository under GitHub topic:claude-skills (31,818 ⭐). Matches your interests: agent / agents / claude. View",
+        "url": "https://github.com/alirezarezvani/claude-skills"
+      },
+      {
+        "title": "3651809/llmestimator",
+        "note": "Track LLM prices and quotas",
+        "source": "github_awesome_llm",
+        "why": "Early-stage repository under GitHub topic:awesome-llm (0 ⭐). Matches your interests: claude / coding / cursor. View",
+        "url": "https://github.com/3651809/llmestimator"
+      },
+      {
+        "title": "Firecrawl People Search",
+        "note": "Find professional contacts in a chat tool",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI pick · 210 votes · 17 comments. Matches your interests: chat / claude / ide. View",
+        "url": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "0security",
+        "note": "Automatically find and fix security vulnerabilities",
+        "source": "producthunt_ai",
+        "why": "Product Hunt AI pick · 170 votes · 15 comments. Matches your interests: agent / agents / code. View",
+        "url": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ]
+  },
+  "sections_missing": [
+    "leaderboard",
+    "frameworks"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-4b7be0e164b0e72c",
+    "evidence_rewritten:GLOBAL_2-2f58846d715c8fd7",
+    "evidence_rewritten:CN_20261-3b946aa38c833d73",
+    "evidence_rewritten:GLOBAL_2-af9a28f9ca843a43",
+    "evidence_rewritten:GLOBAL_2-28bfc2011e6523f7",
+    "critic_missed:cluster-389e831842d5ceb1"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}
