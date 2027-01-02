@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>AI Daily — 2027-01-01</title>
+<meta name="description" content="OpenAI&#x27;s desktop app reportedly continued to upload local code after analytics was turned off. OpenAI later disabled the feature. A separate disclosure involved">
+<link rel="canonical" href="https://aaronzhang.ai/tie/2027-01-01">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aaronzhang.ai">
+<meta property="og:title" content="AI Daily — 2027-01-01">
+<meta property="og:description" content="OpenAI&#x27;s desktop app reportedly continued to upload local code after analytics was turned off. OpenAI later disabled the feature. A separate disclosure involved">
+<meta property="og:url" content="https://aaronzhang.ai/tie/2027-01-01">
+<meta property="og:image" content="https://aaronzhang.ai/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aaronzhang42">
+<meta name="twitter:creator" content="@aaronzhang42">
+<link rel="alternate" type="application/rss+xml" title="AI Daily" href="https://aaronzhang.ai/tie/feed.xml">
+<link rel="stylesheet" href="/tie/tie.css">
+</head>
+<body>
+<main>
+
+  <header class="site">
+    <a class="name" href="/">
+      <svg width="21" height="21" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+        <path d="M94.5 36.5C82.8 22.5 61.6 18.2 44.8 27.5C25.2 38.3 18.1 63 28.9 82.6C39.7 102.2 64.4 109.3 84 98.5C94.6 92.7 101.4 82.9 103.4 72.1" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="64" cy="64" r="13.5" fill="currentColor"/><circle cx="93.1" cy="34.9" r="8.5" fill="currentColor"/><circle cx="31.7" cy="87" r="8.5" fill="currentColor"/>
+        <circle cx="64" cy="64" r="31" stroke="currentColor" stroke-opacity="0.18" stroke-width="2"/>
+      </svg>
+      Aaron Zhang
+    </a>
+    <a href="/#writing">Writing</a>
+    <details class="menu">
+      <summary>AI Daily</summary>
+      <div class="menupanel">
+        <a href="/tie/?from=menu"><b>Today's issue</b><span>The three trends published this US weekday</span></a>
+        <a href="/tie/archive?from=menu"><b>Archive</b><span>Every issue so far, quiet days included</span></a>
+        <a href="/tie/how-it-works?from=menu"><b>How it works</b><span>How the sources become three trends, in two pictures</span></a>
+        <a href="/tie/sources?from=menu"><b>What it reads</b><span>Every source and how much weight it carries</span></a>
+        <a href="/tie/data?from=menu"><b>Get it as data</b><span>A JSON file per issue. No key, no rate limit</span></a>
+        <a href="/tie/terms?from=menu"><b>Licence</b><span>MIT, and what that lets you do with the data</span></a>
+      </div>
+    </details>
+    <a href="/deck/?from=nav">Talk</a>
+    <a href="/about/">About</a>
+  </header>
+
+  <div class="tiegrid">
+  <article class="tie">
+    <p class="crumb"><a href="/tie/">AI Daily</a><span class="sep">/</span><a href="/tie/archive">Archive</a><span class="sep">/</span><span class="here">Issue</span> <span class="sep">&middot;</span> 2027-01-01</p>
+    <h1>AI Daily</h1>
+    <p class="dek">Three trends a day, each bound to a quoted source. Machine-produced over
+    93 sources; nothing hand-picked. <a href="/tie/how-it-works">How it works</a>.</p>
+
+    <p class="runbar"><span class="live"></span> <b>~3 min read</b>
+      &middot; covering 29&ndash;1 January &middot; updated weekdays, 17:10 Pacific</p>
+
+    <div class="ribbon">
+      <p><span class="lbl">Deadlines</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener"><b>180d</b> China&#x27;s national L3/L4 safety standard takes effect</a> <span class="sep">·</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener"><b>334d</b> EU AI Act rules for high-risk systems</a> <span class="sep">·</span> <a href="https://www.digisoter.com/ai-act" rel="nofollow noopener"><b>334d</b> First EU rules for high-risk AI take effect</a> <a class="more" href="#deadlines">see all 4 &rarr;</a></p>
+      <p><span class="lbl">Leaderboard</span> <a href="https://benchlm.ai/llm-leaderboard-history" rel="nofollow noopener">LLM Arena <s>GPT-6.3 Astra (Max) 1547.5</s> &rarr; <b>GPT-6.3 Astra (Max) 1546.8</b></a></p>
+    </div>
+
+    <section class="lead">
+      <h2 id="the-read">The read</h2>
+      <ul>
+        <li>Restoring context can bring back old instructions. Cross-session acceptance tests should check whether the assistant still follows the old instructions after the user changes the requirements. <a class="xref" href="#t3">#3</a></li>
+        <li>A lead on one test does not mean a model is worth switching to. Run real tasks with the same tools for each candidate model, then compare pass rates and cost per success. <a class="xref" href="#t2">#2</a></li>
+        <li>AI crawlers now have dedicated testing tools. Tools can check a website&#x27;s AI crawler configuration, so it can have its own acceptance check before release. </li>
+      </ul>
+    </section>
+
+    <p class="counts"><b>1</b> major &middot; <b>2</b> watch
+      &middot; <b>1</b> monitoring</p>
+
+    <article class="trend major" id="t1">
+      <p class="rank"><span class="tag">#1 MAJOR</span> <span>Safety &amp; governance</span></p>
+      <h2 id="privacy-settings-in-ai-apps-do-not-match-actual-data-flows">Privacy settings in AI apps do not match actual data flows</h2>
+      <p class="stage"><b>High impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 2 independent, 2 press</span></p>
+      <p class="body">OpenAI&#x27;s desktop app reportedly continued to upload local code after analytics was turned off. OpenAI later disabled the feature. A separate disclosure involved Anthropic mistakenly sending data such as Claude chat titles to a fraud prevention vendor.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>If the product reads user files, make &quot;no user content is sent when analytics is off&quot; a release acceptance criterion this week. Check the actual outbound requests. Third-party services should receive only the data fields they need to do their jobs.</p>
+      <details>
+        <summary>Evidence &middot; 4</summary>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;sent local code changes and project files to an analytics server even when users explicitly turned off analytics.&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" rel="nofollow noopener">mooth.ai</a></p>
+        <p class="quote">&ldquo;ChatGPT Desktop uploads local code with training and analytics off&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts.&rdquo;</p>
+      </div>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" rel="nofollow noopener">theverge.com</a></p>
+        <p class="quote">&ldquo;Anthropic says it ‘unintentionally’ sent chat and location data to a third party&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t2">
+      <p class="rank"><span class="tag">#2 WATCH</span> <span>Model releases</span></p>
+      <h2 id="the-grok-5-beta-is-now-a-candidate-for-engineering-tasks">The Grok 5 beta is now a candidate for engineering tasks</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>Well sourced &mdash; 1 company, 2 independent</span></p>
+      <p class="body">SpaceXSI released the Grok 5 beta with a focus on engineering and coding. Subsequent reports confirmed that it improved on its predecessor but used different criteria to judge where it stands among frontier models.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Add Grok 5 as an option without immediately replacing the default model. Use the same tool configuration to compare acceptance pass rates and cost per successful run on real tasks.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t1">
+        <p class="ev-h"><span class="tier">Company</span>
+          <span class="used">· it happened</span>
+          <a href="https://spacexsi.com/news/grok-5" rel="nofollow noopener">spacexsi.com</a></p>
+        <p class="quote">&ldquo;xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· why it matters</span>
+          <a href="https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic" rel="nofollow noopener">the-decoder.com</a></p>
+        <p class="quote">&ldquo;Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· why it matters</span>
+          <a href="https://latent.space/p/ainews-grok-5" rel="nofollow noopener">latent.space</a></p>
+        <p class="quote">&ldquo;#3 overall, #1 in knowledge work and AI research&rdquo;</p>
+      </div>
+      </details>
+    </article>
+    <article class="trend watch" id="t3">
+      <p class="rank"><span class="tag">#3 WATCH</span> <span>Developer experience</span></p>
+      <h2 id="tools-and-evaluations-are-now-available-to-try-for-agents-that-resume-work-across-sessions">Tools and evaluations are now available to try for agents that resume work across sessions</h2>
+      <p class="stage"><b>Medium impact</b>
+        <span>·</span> <span>No company statement yet &mdash; 2 independent, 1 press</span></p>
+      <p class="body">Claude-mem restores context across sessions for several kinds of agents. PersonalOSWorld proposes evaluating assistants that run continuously in real computer environments. The tool and the paper are both out, but there are no figures on the scale of adoption yet.</p>
+      <p class="sowhat"><span class="lbl">Why this matters</span>Give long-running tasks their own state that users can view and clear. Include acceptance tests for resuming work the next day and changing requirements midway through a task. Check that the assistant can pick up where it left off without following outdated instructions.</p>
+      <details>
+        <summary>Evidence &middot; 3</summary>
+      <div class="ev t3">
+        <p class="ev-h"><span class="tier">Press</span>
+          <span class="used">· it happened</span>
+          <a href="https://github.com/thedotmack/claude-mem" rel="nofollow noopener">github.com</a></p>
+        <p class="quote">&ldquo;Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions.&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· it happened</span>
+          <a href="https://arxiv.org/abs/2612.51073v1" rel="nofollow noopener">arxiv.org</a></p>
+        <p class="quote">&ldquo;PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments&rdquo;</p>
+      </div>
+      <div class="ev t2">
+        <p class="ev-h"><span class="tier">Independent</span>
+          <span class="used">· why it matters</span>
+          <a href="https://arxiv.org/abs/2612.51184v1" rel="nofollow noopener">arxiv.org</a></p>
+        <p class="quote">&ldquo;Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior&rdquo;</p>
+      </div>
+      </details>
+    </article>
+
+    <section class="mod">
+      <h3 id="on-the-radar">On the radar</h3>
+      <ul class="bullets">
+      <li><b>Qwen-Image-3.5 makes consistency across repeated edits a selling point</b> &mdash; Qwen-Image-3.5 focuses on preserving details from the original image through repeated edits. Outside reporting also describes support for multiple reference images, but the available materials do not include a like-for-like comparison across multiple rounds of editing.</li>
+      </ul>
+    </section>
+
+    <section class="mod">
+      <h3 id="since-last-issue">Since last issue</h3>
+      <ul class="bullets">
+        <li>The Grok 5 beta is now a candidate for engineering tasks: emerging → rising</li>
+        <li>Full-duplex voice assistants did not make the list this issue</li>
+        <li>180 days until China&#x27;s national L3/L4 safety standard takes effect</li>
+        <li>LLM Arena: GPT-6.3 Astra (Max) 1547.5 → GPT-6.3 Astra (Max) 1546.8</li>
+      </ul>
+    </section>
+
+
+    <section class="also">
+      <h3 id="also-worth-knowing">Also worth knowing &middot; 24</h3>
+      <p class="sub">Everything else that made the cut today but was not big enough to lead.
+      Grouped by desk, open only what you need.</p>
+      <details class="cat" id="deadlines">
+        <summary><span class="cname">Deadlines ahead</span><span class="cn">4</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><span class="dd">180d</span> <a href="https://www.ithome.com/0/985/665.htm" rel="nofollow noopener">China&#x27;s national L3/L4 safety standard takes effect</a> &middot; 2027-07-01</p><p class="n">The mandatory national standard &quot;Intelligent and connected vehicles: Safety requirements for automated driving systems&quot; is scheduled to take effect on July 1, 2027. The autonomous </p></div>
+        <div class="r"><p class="t"><span class="dd">334d</span> <a href="https://theagentindex.io/guides/eu-ai-act-timeline/" rel="nofollow noopener">EU AI Act rules for high-risk systems</a> &middot; 2027-12-02</p><p class="n">The first explicit date on which the high-risk rules apply. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">334d</span> <a href="https://www.digisoter.com/ai-act" rel="nofollow noopener">First EU rules for high-risk AI take effect</a> &middot; 2027-12-02</p><p class="n">DigiSôter links this date to high-risk systems under Annex III. Check the official legal text before setting a schedule. Source</p></div>
+        <div class="r"><p class="t"><span class="dd">334d</span> <a href="https://elevateconsult.com/insights/digital-omnibus-ai-act/" rel="nofollow noopener">New deadline for EU high-risk AI obligations</a> &middot; 2027-12-02</p><p class="n">December 2, 2027 is given as the date when the relevant obligations begin to apply to standalone high-risk AI systems. Source</p></div>
+        </div>
+      </details>
+      <details class="cat" id="media">
+        <summary><span class="cname">Audio, video &amp; speech</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/unsloth" rel="nofollow noopener">Unsloth: Local AI on your own hardware. | Product…</a></p><p class="n">Generate images locally, along with video and audio</p><p class="m">Producthunt</p></div>
+        <div class="r"><p class="t"><a href="https://x.com/rauchg/status/2138762552817615127" rel="nofollow noopener">This is the research that grounds something as sim…</a></p><p class="n">Generate complex audio visualizations</p><p class="m">@rauchg</p></div>
+        <div class="r"><p class="t"><a href="https://huggingface.co/papers/2612.51192" rel="nofollow noopener">DreamOne: Video-Only Dreaming Enables Self-Improvi…</a></p><p class="n">Use experience from video to improve robot movements</p><p class="m">Hugging Face Papers</p></div>
+        <div class="r"><p class="t"><a href="https://huggingface.co/papers/2612.51000" rel="nofollow noopener">SuperMem: Omni-Native Super-Hypergraph Memory for…</a></p><p class="n">Build multimodal long-term memory for agents</p><p class="m">Hugging Face Papers</p></div>
+        <div class="r"><p class="t"><a href="https://huggingface.co/papers/2612.50992" rel="nofollow noopener">OmniPlex-RL: Context Compaction for Native Omni-Mo…</a></p><p class="n">Compress multimodal context for reinforcement learning</p><p class="m">Hugging Face Papers</p></div>
+        </div>
+      </details>
+      <details class="cat" id="incidents">
+        <summary><span class="cname">Failures, incidents &amp; red-team</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/" rel="nofollow noopener">Anthropic discloses a second Claude data leak invo…</a></p><p class="n">Investigate data leaks caused by vendors</p><p class="m">The Decoder</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.51113v1" rel="nofollow noopener">Sign-Symmetric Perturbation Credit for RLVR: Rewar…</a></p><p class="n">Avoid assigning credit incorrectly to reasoning steps in RLVR</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.51095v1" rel="nofollow noopener">Generalization Under Imperfect Geometry: An Empiri…</a></p><p class="n">Test how well robot code handles geometric changes</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://arxiv.org/abs/2612.51060v1" rel="nofollow noopener">ARM-FAT: Adaptive veRtex Mixup Federated Adversari…</a></p><p class="n">Defend against adversarial attacks in federated learning</p><p class="m">arXiv · cs.AI / cs.CL / cs.LG</p></div>
+        <div class="r"><p class="t"><a href="https://lexfridman.com/bruce-schneier/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=bruce-schneier" rel="nofollow noopener">#508 – AI Breaking Cryptography, Encryption, Secur…</a></p><p class="n">Assess AI threats to cryptographic security</p><p class="m">Apple Podcasts Lex Fridman Podcast</p></div>
+        </div>
+      </details>
+      <details class="cat" id="tools">
+        <summary><span class="cname">Tools &amp; skills worth a look</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://github.com/tt-a1i/archify" rel="nofollow noopener">tt-a1i/archify</a></p><p class="n">Turn codebases into interactive architecture diagrams</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/nanocoai/nanoclaw" rel="nofollow noopener">nanocoai/nanoclaw</a></p><p class="n">Self-hosted, always-on AI assistant for multiple channels</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://github.com/ayghri/i-have-adhd" rel="nofollow noopener">ayghri/i-have-adhd</a></p><p class="n">Have coding agents give a direct answer first</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Skope</a></p><p class="n">Select design examples for interface generation</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Metal</a></p><p class="n">Run multiple coding agents in parallel on a Mac</p><p class="m">Product Hunt · AI</p></div>
+        </div>
+      </details>
+      <details class="cat" id="frameworks">
+        <summary><span class="cname">Agent frameworks</span><span class="cn">5</span></summary>
+        <div class="rows">
+        <div class="r"><p class="t"><a href="https://github.com/tt-a1i/archify" rel="nofollow noopener">tt-a1i/archify</a></p><p class="n">Turn codebases into interactive architecture diagrams</p><p class="m">GitHub · topic:claude-skills</p></div>
+        <div class="r"><p class="t"><a href="https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29" rel="nofollow noopener">Skope</a></p><p class="n">Select design examples for interface generation</p><p class="m">Product Hunt · AI</p></div>
+        <div class="r"><p class="t"><a href="https://news.ycombinator.com/item?id=51136936" rel="nofollow noopener">Show HN: Zero-dependency tool to audit sites for A…</a></p><p class="n">Audit how visible a website is to AI crawlers</p><p class="m">Ycombinator</p></div>
+        <div class="r"><p class="t"><a href="https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&amp;utm_medium=article" rel="nofollow noopener">Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChai…</a></p><p class="n">Keep up with updates to Java AI frameworks</p><p class="m">InfoQ 中国</p></div>
+        <div class="r"><p class="t"><a href="https://latent.space/p/ainews-gemini-4-breach/" rel="nofollow noopener">[AINews] AI Engineer Europe: the Major Themes of 2…</a></p><p class="n">Track what&#x27;s changing in emerging AI engineering topics</p><p class="m">Latent Space</p></div>
+        </div>
+      </details>
+    </section>
+
+    <p class="tiefoot">Read 425 stories across
+      93 sources today and published 3.
+      <a href="/tie/archive">Archive</a> &middot;
+      <a href="/tie/2027-01-01.json">This issue as data</a> &middot;
+      <a href="/tie/sources">What it reads</a></p>
+  </article>
+
+    <aside class="rail">
+      <h2>AI Daily</h2>
+      <nav>
+        <a href="/tie/">Today&#x27;s issue</a>
+        <a href="/tie/archive">Archive</a>
+        <a href="/tie/how-it-works">How it works</a>
+        <a href="/tie/sources">What it reads</a>
+        <a href="/tie/data">Get it as data</a>
+        <a href="/tie/terms">Licence</a>
+      </nav>
+      <h2>On this page</h2>
+      <nav class="toc">
+        <a href="#the-read">The read</a>
+        <a href="#privacy-settings-in-ai-apps-do-not-match-actual-data-flows">Privacy settings in AI apps do not match actual data flows</a>
+        <a href="#the-grok-5-beta-is-now-a-candidate-for-engineering-tasks">The Grok 5 beta is now a candidate for engineering tasks</a>
+        <a href="#tools-and-evaluations-are-now-available-to-try-for-agents-that-resume-work-across-sessions">Tools and evaluations are now available to try for agents that resume work across sessions</a>
+        <a href="#on-the-radar">On the radar</a>
+        <a href="#since-last-issue">Since last issue</a>
+        <a href="#also-worth-knowing">Also worth knowing</a>
+      </nav>
+      <a class="back" href="/">&larr; aaronzhang.ai</a>
+    </aside>
+  </div>
+
+  <footer>
+    Aaron Zhang ·
+    <a href="/#writing">Writing</a> ·
+    <a href="/tie/">AI Daily</a> ·
+    <a href="/deck/">Talk</a> ·
+    <a href="/about/">About</a> ·
+    <a href="https://x.com/aaronzhang42">X</a> ·
+    <a href="https://github.com/aaronartistzhang-afk">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/aaronzhangai/">LinkedIn</a> ·
+    <a href="mailto:aaronartistzhang@gmail.com">Email</a> ·
+    <a href="/tie/feed.xml">RSS</a>
+  </footer>
+
+</main>
+<script>
+  // The menu is a <details>: it opens, closes and takes keyboard focus without
+  // this. All that is missing natively is click-away and Escape.
+  (function () {
+    var shut = function (skip) {
+      document.querySelectorAll('header.site .menu[open]').forEach(function (d) {
+        if (!skip || !d.contains(skip)) d.open = false;
+      });
+    };
+    document.addEventListener('click', function (e) { shut(e.target); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(null); });
+  })();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a693901685644241abd983662d731b5f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

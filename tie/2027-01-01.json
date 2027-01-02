@@ -1,0 +1,503 @@
+{
+  "schema_version": "1.0",
+  "date": "2027-01-01",
+  "executed_at": "2027-01-02T01:00:21.339367Z",
+  "run_id": "2026-12-30-ai_industry",
+  "domain": "ai_industry",
+  "locale": "en",
+  "window": {
+    "from": "2026-12-30T12:00:21.339337+11:00",
+    "to": "2027-01-02T12:00:21.339337+11:00",
+    "timezone": "Australia/Sydney",
+    "days": 3
+  },
+  "generated_at": "2027-01-02T12:00:21.339337+11:00",
+  "status": "ok",
+  "status_detail": null,
+  "trends": [
+    {
+      "canonical_id": "90c82afea522ec9e",
+      "run_trend_id": "GLOBAL_20261231_SAFETY_AND_GOVERNANCE_AI_APP_DATA_CONTROLS",
+      "name": "Privacy settings in AI apps do not match actual data flows",
+      "category": "safety_and_governance",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "emerging",
+      "momentum": "stable",
+      "impact_level": "high",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "OpenAI's desktop app reportedly continued to upload local code after analytics was turned off. OpenAI later disabled the feature. A separate disclosure involved Anthropic mistakenly sending data such as Claude chat titles to a fraud prevention vendor.",
+      "attention_driver": "Both reports raise the same question: Do the privacy promises in the user interface cover the data actually sent to analytics or fraud prevention services?",
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+          "quote": "sent local code changes and project files to an analytics server even when users explicitly turned off analytics.",
+          "claim": "The Decoder reported that OpenAI's desktop app continued to send local code changes and project files to an analytics service after users turned off analytics.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "quote": "ChatGPT Desktop uploads local code with training and analytics off",
+          "claim": "The public disclosure says local code was still uploaded after training and analytics were turned off.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
+          "quote": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts.",
+          "claim": "The incident Anthropic disclosed reportedly occurred in the summer of 2024. The data known to be involved included page URLs and content titles.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "claim": "The Verge reported that Anthropic acknowledged inadvertently sending chat-related data and location information to a third party.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        }
+      ],
+      "first_detected": "2026-12-31T15:01:25Z",
+      "last_signal_update": "2027-01-01T16:56:47Z",
+      "so_what": "If the product reads user files, make \"no user content is sent when analytics is off\" a release acceptance criterion this week. Check the actual outbound requests. Third-party services should receive only the data fields they need to do their jobs."
+    },
+    {
+      "canonical_id": "0b2d411e81db81d5",
+      "run_trend_id": "GLOBAL_20261231_MODEL_RELEASES_GROK_5_BETA",
+      "name": "The Grok 5 beta is now a candidate for engineering tasks",
+      "category": "model_releases",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "rising",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "high",
+      "summary": "SpaceXSI released the Grok 5 beta with a focus on engineering and coding. Subsequent reports confirmed that it improved on its predecessor but used different criteria to judge where it stands among frontier models.",
+      "attention_driver": "More teams are considering Grok 5, but the vendor's internal engineering benchmarks and external overall evaluations answer different questions.",
+      "evidence": [
+        {
+          "url": "https://spacexsi.com/news/grok-5",
+          "quote": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+          "claim": "The release materials confirm that Grok 5 is still in beta and is aimed mainly at engineering tasks.",
+          "source_tier": "primary_release",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+          "quote": "Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.",
+          "claim": "Citing external tests, The Decoder said Grok 5 is a clear improvement over its predecessor but still trails the leading models from OpenAI and Anthropic.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        },
+        {
+          "url": "https://latent.space/p/ainews-grok-5",
+          "quote": "#3 overall, #1 in knowledge work and AI research",
+          "claim": "The overall ranking reported by Latent Space differs from the rankings for specific tasks. A lead on one task does not establish an overall lead.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-31T00:00:00Z",
+      "last_signal_update": "2027-01-01T16:01:51Z",
+      "so_what": "Add Grok 5 as an option without immediately replacing the default model. Use the same tool configuration to compare acceptance pass rates and cost per successful run on real tasks."
+    },
+    {
+      "canonical_id": "a602f833cf01394b",
+      "run_trend_id": "GLOBAL_20261208_DEVELOPER_EXPERIENCE_AGENT_OPERATIONS_INTERFACE",
+      "name": "Tools and evaluations are now available to try for agents that resume work across sessions",
+      "category": "developer_experience",
+      "primary_region": "GLOBAL",
+      "secondary_regions": [],
+      "lifecycle_stage": "dormant",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Claude-mem restores context across sessions for several kinds of agents. PersonalOSWorld proposes evaluating assistants that run continuously in real computer environments. The tool and the paper are both out, but there are no figures on the scale of adoption yet.",
+      "attention_driver": "An agent that can pick up where it left off in the next session may still be unable to tell which old information remains valid.",
+      "evidence": [
+        {
+          "url": "https://github.com/thedotmack/claude-mem",
+          "quote": "Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions.",
+          "claim": "The claude-mem project description says the tool captures context and compresses it. It also restores context across sessions.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.51073v1",
+          "quote": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+          "claim": "PersonalOSWorld proposes measuring how long-running agents perform in real computer environments.",
+          "source_tier": "independent_validation",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.51184v1",
+          "quote": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+          "claim": "The study includes a test of whether passing a small amount of context between agents affects their later behavior.",
+          "source_tier": "independent_validation",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-08T00:00:00",
+      "last_signal_update": "2027-01-01T22:50:25Z",
+      "so_what": "Give long-running tasks their own state that users can view and clear. Include acceptance tests for resuming work the next day and changing requirements midway through a task. Check that the assistant can pick up where it left off without following outdated instructions."
+    }
+  ],
+  "watch_list": [
+    {
+      "canonical_id": "3e9584710faaa19c",
+      "run_trend_id": "GLOBAL_20261230_MODEL_RELEASES_ITERATIVE_IMAGE_EDITING",
+      "name": "Qwen-Image-3.5 makes consistency across repeated edits a selling point",
+      "category": "audio_video_and_voice",
+      "primary_region": "CN",
+      "secondary_regions": [],
+      "lifecycle_stage": "expired",
+      "momentum": "stable",
+      "impact_level": "medium",
+      "opportunity_level": "medium",
+      "confidence_level": "medium",
+      "summary": "Qwen-Image-3.5 focuses on preserving details from the original image through repeated edits. Outside reporting also describes support for multiple reference images, but the available materials do not include a like-for-like comparison across multiple rounds of editing.",
+      "attention_driver": "Whether an editing model preserves what the user has already approved says more about its suitability for everyday work than how good a single sample image looks.",
+      "evidence": [
+        {
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "quote": "支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好",
+          "claim": "The Qwen release materials list multi-round editing and detail preservation as capabilities of the new version.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model",
+          "quote": "preserves details through repeated edits, combines up to 10 reference",
+          "claim": "TestingCatalog describes how the model preserves details through repeated edits and uses multiple reference images.",
+          "source_tier": "attention",
+          "used_for": "existence"
+        },
+        {
+          "url": "https://x.com/Alibaba_Qwen/status/2138230079004327947",
+          "quote": "",
+          "claim": "The leaderboard ranking cited by Qwen supports the claim that the new version outperforms its predecessor on that image editing benchmark. The ranking does not directly measure consistency across multiple rounds of editing.",
+          "source_tier": "attention",
+          "used_for": "impact"
+        }
+      ],
+      "first_detected": "2026-12-30T08:00:00Z",
+      "last_signal_update": "2027-01-01T12:39:24Z",
+      "so_what": "When choosing a model, have users make several successive edits to the same image and check whether areas outside the edit are changed by mistake. Use the first-pass completion rate and the number of rework rounds to decide whether to make multi-round editing the default interaction."
+    }
+  ],
+  "trend_evolution": [],
+  "coverage": {
+    "sources_configured": 93,
+    "source_keys_reporting": 64,
+    "signals_raw": 438,
+    "signals_accepted": 425,
+    "clusters_total": 248,
+    "clusters_synthesized": 129,
+    "by_source": {
+      "algorithmic_bridge": 1,
+      "ant_inclusion_ai": 2,
+      "anthropic": 1,
+      "apple_podcasts_a16z_podcast": 3,
+      "apple_podcasts_ai_i": 1,
+      "apple_podcasts_latent_space": 1,
+      "apple_podcasts_lex_fridman_podcast": 1,
+      "apple_podcasts_the_cognitive_revolution": 1,
+      "ars_technica_ai": 1,
+      "arxiv": 20,
+      "astral_codex_ten": 1,
+      "brave_search_ai": 105,
+      "crunchbase_news": 1,
+      "eetimes": 7,
+      "exponential_view": 1,
+      "gary_marcus": 3,
+      "github": 10,
+      "github_awesome_llm": 3,
+      "github_claude_skills": 11,
+      "github_cursor_rules": 5,
+      "google": 1,
+      "hn": 20,
+      "huggingface_blog": 1,
+      "huggingface_papers": 17,
+      "ieee_spectrum_ai": 2,
+      "index_ventures": 5,
+      "infoq_ai_zh": 20,
+      "it": 1,
+      "kr36_ai": 20,
+      "latent_space": 5,
+      "meta": 1,
+      "minicpm": 1,
+      "mistral": 1,
+      "not_boring": 1,
+      "pragmatic_engineer": 1,
+      "producthunt": 19,
+      "pytorch_blog": 1,
+      "qbitai": 10,
+      "qwen": 1,
+      "redwood_research_blog_rss": 1,
+      "rundown_ai": 3,
+      "servethehome": 4,
+      "simon_willison": 6,
+      "techcrunch_ai": 4,
+      "the_decoder": 11,
+      "tldr_ai": 2,
+      "unknown": 1,
+      "verge_ai": 8,
+      "wired_ai": 3,
+      "x_ado_kukic_anthropic_claude_code_adocomplete": 1,
+      "x_alexalbert__": 3,
+      "x_amasad": 3,
+      "x_artificial_analysis_artificialanlys": 1,
+      "x_joshwoodward": 1,
+      "x_petergyang": 3,
+      "x_qwen_alibaba_qwen": 2,
+      "x_rauchg": 3,
+      "x_swyx": 3,
+      "x_thenanyu": 1,
+      "x_thsottiaux": 3,
+      "xai": 1,
+      "youtube_ai": 6,
+      "zhidx": 8,
+      "zvi_mowshowitz": 3
+    }
+  },
+  "provenance": {
+    "pipeline_version": "tie-0.2.0",
+    "config_hash": "1bf464ed79adf6c5",
+    "prompt_hash": "4e6ac0eb837577f6"
+  },
+  "insights": [
+    {
+      "text": "Restoring context can bring back old instructions. Cross-session acceptance tests should check whether the assistant still follows the old instructions after the user changes the requirements.",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "text": "A lead on one test does not mean a model is worth switching to. Run real tasks with the same tools for each candidate model, then compare pass rates and cost per success.",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "text": "AI crawlers now have dedicated testing tools. Tools can check a website's AI crawler configuration, so it can have its own acceptance check before release.",
+      "refs": []
+    }
+  ],
+  "since_last": [
+    "The Grok 5 beta is now a candidate for engineering tasks: emerging → rising",
+    "Full-duplex voice assistants did not make the list this issue",
+    "180 days until China's national L3/L4 safety standard takes effect",
+    "LLM Arena: GPT-6.3 Astra (Max) 1547.5 → GPT-6.3 Astra (Max) 1546.8"
+  ],
+  "countdowns": [
+    {
+      "title": "China's national L3/L4 safety standard takes effect",
+      "kind": "Policy",
+      "effective_date": "2027-07-01",
+      "days_left": 180,
+      "description": "The mandatory national standard \"Intelligent and connected vehicles: Safety requirements for automated driving systems\" is scheduled to take effect on July 1, 2027. The autonomous driving products it covers need to prepare for safety approval and compliance verification. Source",
+      "url": "https://www.ithome.com/0/985/665.htm"
+    },
+    {
+      "title": "EU AI Act rules for high-risk systems",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 334,
+      "description": "The first explicit date on which the high-risk rules apply. Source",
+      "url": "https://theagentindex.io/guides/eu-ai-act-timeline/"
+    },
+    {
+      "title": "First EU rules for high-risk AI take effect",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 334,
+      "description": "DigiSôter links this date to high-risk systems under Annex III. Check the official legal text before setting a schedule. Source",
+      "url": "https://www.digisoter.com/ai-act"
+    },
+    {
+      "title": "New deadline for EU high-risk AI obligations",
+      "kind": "Policy",
+      "effective_date": "2027-12-02",
+      "days_left": 334,
+      "description": "December 2, 2027 is given as the date when the relevant obligations begin to apply to standalone high-risk AI systems. Source",
+      "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/"
+    }
+  ],
+  "leaderboard": [
+    {
+      "benchmark": "LLM Arena",
+      "from": "GPT-6.3 Astra (Max) 1547.5",
+      "to": "GPT-6.3 Astra (Max) 1546.8",
+      "url": "https://benchlm.ai/llm-leaderboard-history"
+    }
+  ],
+  "sections": {
+    "media": [
+      {
+        "title": "Unsloth: Local AI on your own hardware. | Product…",
+        "note": "Generate images locally, along with video and audio",
+        "source": "Producthunt",
+        "why": "",
+        "url": "https://www.producthunt.com/products/unsloth"
+      },
+      {
+        "title": "This is the research that grounds something as sim…",
+        "note": "Generate complex audio visualizations",
+        "source": "@rauchg",
+        "why": "",
+        "url": "https://x.com/rauchg/status/2138762552817615127"
+      },
+      {
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improvi…",
+        "note": "Use experience from video to improve robot movements",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.51192"
+      },
+      {
+        "title": "SuperMem: Omni-Native Super-Hypergraph Memory for…",
+        "note": "Build multimodal long-term memory for agents",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.51000"
+      },
+      {
+        "title": "OmniPlex-RL: Context Compaction for Native Omni-Mo…",
+        "note": "Compress multimodal context for reinforcement learning",
+        "source": "huggingface_papers",
+        "why": "",
+        "url": "https://huggingface.co/papers/2612.50992"
+      }
+    ],
+    "incidents": [
+      {
+        "title": "Anthropic discloses a second Claude data leak invo…",
+        "note": "Investigate data leaks caused by vendors",
+        "source": "the_decoder",
+        "why": "",
+        "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+      },
+      {
+        "title": "Sign-Symmetric Perturbation Credit for RLVR: Rewar…",
+        "note": "Avoid assigning credit incorrectly to reasoning steps in RLVR",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.51113v1"
+      },
+      {
+        "title": "Generalization Under Imperfect Geometry: An Empiri…",
+        "note": "Test how well robot code handles geometric changes",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.51095v1"
+      },
+      {
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversari…",
+        "note": "Defend against adversarial attacks in federated learning",
+        "source": "arxiv",
+        "why": "",
+        "url": "https://arxiv.org/abs/2612.51060v1"
+      },
+      {
+        "title": "#508 – AI Breaking Cryptography, Encryption, Secur…",
+        "note": "Assess AI threats to cryptographic security",
+        "source": "apple_podcasts_lex_fridman_podcast",
+        "why": "",
+        "url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier"
+      }
+    ],
+    "tools": [
+      {
+        "title": "tt-a1i/archify",
+        "note": "Turn codebases into interactive architecture diagrams",
+        "source": "github_claude_skills",
+        "why": "Popular GitHub topic:claude-skills repository (116,802 ⭐), matches your interests: \"agent / claude / code\" · View",
+        "url": "https://github.com/tt-a1i/archify"
+      },
+      {
+        "title": "nanocoai/nanoclaw",
+        "note": "Self-hosted, always-on AI assistant for multiple channels",
+        "source": "github_claude_skills",
+        "why": "Popular GitHub topic:claude-skills repository (31,394 ⭐), matches your interests: \"agent / claude / code\" · View",
+        "url": "https://github.com/nanocoai/nanoclaw"
+      },
+      {
+        "title": "ayghri/i-have-adhd",
+        "note": "Have coding agents give a direct answer first",
+        "source": "github_claude_skills",
+        "why": "Popular GitHub topic:claude-skills repository (68,410 ⭐), matches your interests: \"agent / coding / skill\" · View",
+        "url": "https://github.com/ayghri/i-have-adhd"
+      },
+      {
+        "title": "Skope",
+        "note": "Select design examples for interface generation",
+        "source": "producthunt_ai",
+        "why": "Featured in AI on Product Hunt · 220 votes · 23 comments. Matches your interests: \"agent / claude / code\" · View",
+        "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Metal",
+        "note": "Run multiple coding agents in parallel on a Mac",
+        "source": "producthunt_ai",
+        "why": "Featured in AI on Product Hunt · 142 votes · 10 comments. Matches your interests: \"agent / agents / claude\" · View",
+        "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      }
+    ],
+    "frameworks": [
+      {
+        "title": "tt-a1i/archify",
+        "note": "Turn codebases into interactive architecture diagrams",
+        "source": "github_claude_skills",
+        "why": "",
+        "url": "https://github.com/tt-a1i/archify"
+      },
+      {
+        "title": "Skope",
+        "note": "Select design examples for interface generation",
+        "source": "producthunt_ai",
+        "why": "",
+        "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+TrendEngine+%28ID%3A+285457%29"
+      },
+      {
+        "title": "Show HN: Zero-dependency tool to audit sites for A…",
+        "note": "Audit how visible a website is to AI crawlers",
+        "source": "Ycombinator",
+        "why": "",
+        "url": "https://news.ycombinator.com/item?id=51136936"
+      },
+      {
+        "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChai…",
+        "note": "Keep up with updates to Java AI frameworks",
+        "source": "infoq_ai_zh",
+        "why": "",
+        "url": "https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article"
+      },
+      {
+        "title": "[AINews] AI Engineer Europe: the Major Themes of 2…",
+        "note": "Track what's changing in emerging AI engineering topics",
+        "source": "latent_space",
+        "why": "",
+        "url": "https://latent.space/p/ainews-gemini-4-breach/"
+      }
+    ]
+  },
+  "sections_missing": [
+    "pricing"
+  ],
+  "source_flags": [
+    "evidence_rewritten:GLOBAL_2-2e48867af81cf060",
+    "evidence_rewritten:0b2d411e-56f7a83ed69ce9d2",
+    "evidence_rewritten:GLOBAL_2-df74c2b86bc3d292"
+  ],
+  "caveats": [],
+  "license": "MIT",
+  "author": {
+    "name": "Aaron Zhang",
+    "url": "https://aaronzhang.ai"
+  },
+  "style_flags": []
+}

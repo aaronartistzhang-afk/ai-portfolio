@@ -7,7 +7,14 @@
     <description>Three trends a day, each bound to a quoted source. Machine-produced over 93 sources; nothing hand-picked.</description>
     <language>en</language>
     <managingEditor>aaronartistzhang@gmail.com (Aaron Zhang)</managingEditor>
-    <lastBuildDate>Thu, 31 Dec 2026 17:00:17 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:00:21 -0800</lastBuildDate>
+    <item>
+      <title>Privacy settings in AI apps do not match actual data flows</title>
+      <link>https://aaronzhang.ai/tie/2027-01-01</link>
+      <guid isPermaLink="true">https://aaronzhang.ai/tie/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:21 -0800</pubDate>
+      <description>&lt;ul&gt;&lt;li&gt;Restoring context can bring back old instructions. Cross-session acceptance tests should check whether the assistant still follows the old instructions after the user changes the requirements.&lt;/li&gt;&lt;li&gt;A lead on one test does not mean a model is worth switching to. Run real tasks with the same tools for each candidate model, then compare pass rates and cost per success.&lt;/li&gt;&lt;li&gt;AI crawlers now have dedicated testing tools. Tools can check a website&amp;#x27;s AI crawler configuration, so it can have its own acceptance check before release.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Grok 5 beta enters consideration for engineering tasks</title>
       <link>https://aaronzhang.ai/tie/2026-12-31</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 17:00:25 -0800</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Model integration needs task-based replacement: competition among new models is concentrated in tool retrieval and long-chain execution, so products cannot select models solely by general leaderboards&lt;/li&gt;&lt;li&gt;Local deployment is becoming a procurement condition: offline operation, sensitive context and per-task cost will directly affect enterprise deployment choices&lt;/li&gt;&lt;li&gt;Cost signals are still accumulating: 5 pricing and infrastructure signals suggest that inference costs should be included in feature pricing design&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic&#x27;s listing puts frontier model commercialization under public scrutiny</title>
-      <link>https://aaronzhang.ai/tie/2026-11-19</link>
-      <guid isPermaLink="true">https://aaronzhang.ai/tie/2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 17:00:22 -0800</pubDate>
-      <description>&lt;ul&gt;&lt;li&gt;Agent delivery is stuck at the control plane: as execution capability improves, permission boundaries and review queues become default product workflows&lt;/li&gt;&lt;li&gt;Model procurement will include financial constraints: after frontier labs list, supply stability and per-task cost need to enter product selection&lt;/li&gt;&lt;li&gt;More cost-routing signals: 5 pricing and cost signals this period indicate that products need to continuously calibrate model invocation strategies&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
